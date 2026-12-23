@@ -1,0 +1,651 @@
+route_id,origin,destination,distance_nm,transit_days,transshipments,route_type,base_freight_usd
+R0001,Chennai,Rotterdam,4794,16,1,Standard,1251
+R0002,Chennai,Rotterdam,5032,16,2,Alternative,1376
+R0003,Chennai,Rotterdam,5512,16,1,Alternative,1568
+R0004,Chennai,Rotterdam,5742,17,2,Alternative,1679
+R0005,Chennai,Rotterdam,6126,21,3,Alternative,1838
+R0006,Chennai,Hamburg,4540,13,1,Standard,1309
+R0007,Chennai,Hamburg,5018,15,2,Alternative,1541
+R0008,Chennai,Hamburg,5282,17,1,Alternative,1425
+R0009,Chennai,Hamburg,5584,17,2,Alternative,1493
+R0010,Chennai,Hamburg,5879,19,3,Alternative,1806
+R0011,Chennai,Antwerp,4818,17,1,Standard,1287
+R0012,Chennai,Antwerp,5096,17,2,Alternative,1573
+R0013,Chennai,Antwerp,5402,17,1,Alternative,1516
+R0014,Chennai,Antwerp,5836,18,2,Alternative,1473
+R0015,Chennai,Antwerp,6194,21,3,Alternative,1645
+R0016,Chennai,Felixstowe,4936,16,1,Standard,1411
+R0017,Chennai,Felixstowe,5295,18,2,Alternative,1452
+R0018,Chennai,Felixstowe,5579,16,1,Alternative,1393
+R0019,Chennai,Felixstowe,5986,18,2,Alternative,1576
+R0020,Chennai,Felixstowe,6300,20,3,Alternative,1621
+R0021,Chennai,Genoa,4570,13,1,Standard,1399
+R0022,Chennai,Genoa,4915,16,2,Alternative,1398
+R0023,Chennai,Genoa,5246,16,1,Alternative,1395
+R0024,Chennai,Genoa,5431,17,2,Alternative,1556
+R0025,Chennai,Genoa,5941,18,3,Alternative,1750
+R0026,Chennai,Barcelona,4967,15,1,Standard,1217
+R0027,Chennai,Barcelona,5185,16,2,Alternative,1557
+R0028,Chennai,Barcelona,5560,16,1,Alternative,1595
+R0029,Chennai,Barcelona,6054,20,2,Alternative,1494
+R0030,Chennai,Barcelona,6289,21,3,Alternative,1769
+R0031,Chennai,Dubai,1807,6,1,Standard,866
+R0032,Chennai,Dubai,1897,9,2,Alternative,1155
+R0033,Chennai,Dubai,2060,7,1,Alternative,931
+R0034,Chennai,Dubai,2214,9,2,Alternative,1225
+R0035,Chennai,Dubai,2300,10,3,Alternative,1373
+R0036,Chennai,Jeddah,2673,11,1,Standard,1272
+R0037,Chennai,Jeddah,2887,10,2,Alternative,1247
+R0038,Chennai,Jeddah,3059,10,1,Alternative,1197
+R0039,Chennai,Jeddah,3221,11,2,Alternative,1321
+R0040,Chennai,Jeddah,3444,14,3,Alternative,1327
+R0041,Chennai,Singapore,1773,7,1,Standard,993
+R0042,Chennai,Singapore,1917,9,2,Alternative,1097
+R0043,Chennai,Singapore,1989,7,1,Alternative,1116
+R0044,Chennai,Singapore,2104,9,2,Alternative,1150
+R0045,Chennai,Singapore,2253,10,3,Alternative,1320
+R0046,Chennai,Port Klang,1545,7,1,Standard,885
+R0047,Chennai,Port Klang,1673,9,2,Alternative,1037
+R0048,Chennai,Port Klang,1777,8,1,Alternative,1054
+R0049,Chennai,Port Klang,1879,8,2,Alternative,1042
+R0050,Chennai,Port Klang,1994,9,3,Alternative,1131
+R0051,Chennai,Shanghai,2764,10,1,Standard,1290
+R0052,Chennai,Shanghai,3130,12,2,Alternative,1375
+R0053,Chennai,Shanghai,3185,12,1,Alternative,1095
+R0054,Chennai,Shanghai,3418,12,2,Alternative,1275
+R0055,Chennai,Shanghai,3604,14,3,Alternative,1473
+R0056,Chennai,Hong Kong,2254,9,1,Standard,1003
+R0057,Chennai,Hong Kong,2477,10,2,Alternative,1066
+R0058,Chennai,Hong Kong,2611,11,1,Alternative,1129
+R0059,Chennai,Hong Kong,2749,11,2,Alternative,1269
+R0060,Chennai,Hong Kong,2888,12,3,Alternative,1490
+R0061,Chennai,Durban,4154,14,1,Standard,1221
+R0062,Chennai,Durban,4508,15,2,Alternative,1499
+R0063,Chennai,Durban,4898,16,1,Alternative,1446
+R0064,Chennai,Durban,5258,17,2,Alternative,1694
+R0065,Chennai,Durban,5557,18,3,Alternative,1678
+R0066,Chennai,Mombasa,2985,11,1,Standard,1192
+R0067,Chennai,Mombasa,3202,13,2,Alternative,1111
+R0068,Chennai,Mombasa,3364,11,1,Alternative,1254
+R0069,Chennai,Mombasa,3549,11,2,Alternative,1293
+R0070,Chennai,Mombasa,3799,14,3,Alternative,1504
+R0071,Chennai,New York,8157,22,1,Standard,1775
+R0072,Chennai,New York,8796,27,2,Alternative,2113
+R0073,Chennai,New York,9251,25,1,Alternative,2093
+R0074,Chennai,New York,9925,29,2,Alternative,2025
+R0075,Chennai,New York,10587,31,3,Alternative,2371
+R0076,Mumbai,Rotterdam,4118,13,1,Standard,1371
+R0077,Mumbai,Rotterdam,4509,13,2,Alternative,1500
+R0078,Mumbai,Rotterdam,4647,15,1,Alternative,1365
+R0079,Mumbai,Rotterdam,4967,17,2,Alternative,1535
+R0080,Mumbai,Rotterdam,5383,17,3,Alternative,1794
+R0081,Mumbai,Hamburg,3931,11,1,Standard,1287
+R0082,Mumbai,Hamburg,4246,16,2,Alternative,1284
+R0083,Mumbai,Hamburg,4512,13,1,Alternative,1450
+R0084,Mumbai,Hamburg,4790,16,2,Alternative,1405
+R0085,Mumbai,Hamburg,5008,15,3,Alternative,1673
+R0086,Mumbai,Antwerp,4175,14,1,Standard,1154
+R0087,Mumbai,Antwerp,4536,15,2,Alternative,1276
+R0088,Mumbai,Antwerp,4709,16,1,Alternative,1339
+R0089,Mumbai,Antwerp,5078,15,2,Alternative,1456
+R0090,Mumbai,Antwerp,5405,19,3,Alternative,1737
+R0091,Mumbai,Felixstowe,4318,14,1,Standard,1354
+R0092,Mumbai,Felixstowe,4581,15,2,Alternative,1579
+R0093,Mumbai,Felixstowe,4929,15,1,Alternative,1547
+R0094,Mumbai,Felixstowe,5218,17,2,Alternative,1554
+R0095,Mumbai,Felixstowe,5519,18,3,Alternative,1472
+R0096,Mumbai,Genoa,3866,13,1,Standard,1338
+R0097,Mumbai,Genoa,4155,14,2,Alternative,1449
+R0098,Mumbai,Genoa,4518,14,1,Alternative,1323
+R0099,Mumbai,Genoa,4902,16,2,Alternative,1625
+R0100,Mumbai,Genoa,5043,18,3,Alternative,1535
+R0101,Mumbai,Barcelona,4295,12,1,Standard,1306
+R0102,Mumbai,Barcelona,4543,16,2,Alternative,1210
+R0103,Mumbai,Barcelona,4780,14,1,Alternative,1267
+R0104,Mumbai,Barcelona,5000,16,2,Alternative,1525
+R0105,Mumbai,Barcelona,5500,18,3,Alternative,1722
+R0106,Mumbai,Dubai,1185,5,1,Standard,974
+R0107,Mumbai,Dubai,1282,7,2,Alternative,1060
+R0108,Mumbai,Dubai,1362,5,1,Alternative,975
+R0109,Mumbai,Dubai,1448,7,2,Alternative,1131
+R0110,Mumbai,Dubai,1483,8,3,Alternative,1009
+R0111,Mumbai,Jeddah,2104,9,1,Standard,1030
+R0112,Mumbai,Jeddah,2271,8,2,Alternative,1218
+R0113,Mumbai,Jeddah,2448,9,1,Alternative,1265
+R0114,Mumbai,Jeddah,2579,10,2,Alternative,1149
+R0115,Mumbai,Jeddah,2708,12,3,Alternative,1301
+R0116,Mumbai,Singapore,2391,8,1,Standard,1154
+R0117,Mumbai,Singapore,2537,9,2,Alternative,1113
+R0118,Mumbai,Singapore,2706,9,1,Alternative,1086
+R0119,Mumbai,Singapore,2880,12,2,Alternative,1197
+R0120,Mumbai,Singapore,3060,12,3,Alternative,1418
+R0121,Mumbai,Port Klang,2209,8,1,Standard,935
+R0122,Mumbai,Port Klang,2280,9,2,Alternative,1239
+R0123,Mumbai,Port Klang,2420,10,1,Alternative,982
+R0124,Mumbai,Port Klang,2607,10,2,Alternative,1033
+R0125,Mumbai,Port Klang,2796,12,3,Alternative,1419
+R0126,Mumbai,Shanghai,3017,11,1,Standard,1044
+R0127,Mumbai,Shanghai,3327,10,2,Alternative,1258
+R0128,Mumbai,Shanghai,3505,13,1,Alternative,1149
+R0129,Mumbai,Shanghai,3605,14,2,Alternative,1157
+R0130,Mumbai,Shanghai,3908,15,3,Alternative,1496
+R0131,Mumbai,Hong Kong,2622,10,1,Standard,1164
+R0132,Mumbai,Hong Kong,2778,11,2,Alternative,1191
+R0133,Mumbai,Hong Kong,2915,11,1,Alternative,1120
+R0134,Mumbai,Hong Kong,3219,12,2,Alternative,1161
+R0135,Mumbai,Hong Kong,3353,13,3,Alternative,1489
+R0136,Mumbai,Durban,4203,15,1,Standard,1122
+R0137,Mumbai,Durban,4586,16,2,Alternative,1502
+R0138,Mumbai,Durban,4822,15,1,Alternative,1497
+R0139,Mumbai,Durban,5190,17,2,Alternative,1576
+R0140,Mumbai,Durban,5541,19,3,Alternative,1757
+R0141,Mumbai,Mombasa,2667,9,1,Standard,1086
+R0142,Mumbai,Mombasa,2888,10,2,Alternative,1238
+R0143,Mumbai,Mombasa,3040,10,1,Alternative,1128
+R0144,Mumbai,Mombasa,3300,12,2,Alternative,1371
+R0145,Mumbai,Mombasa,3417,13,3,Alternative,1474
+R0146,Mumbai,New York,7590,24,1,Standard,1550
+R0147,Mumbai,New York,8010,24,2,Alternative,1899
+R0148,Mumbai,New York,8666,25,1,Alternative,1772
+R0149,Mumbai,New York,9366,29,2,Alternative,1802
+R0150,Mumbai,New York,9805,30,3,Alternative,2116
+R0151,Mundra,Rotterdam,3846,12,1,Standard,1011
+R0152,Mundra,Rotterdam,4164,14,2,Alternative,1477
+R0153,Mundra,Rotterdam,4434,13,1,Alternative,1301
+R0154,Mundra,Rotterdam,4661,14,2,Alternative,1635
+R0155,Mundra,Rotterdam,4993,16,3,Alternative,1729
+R0156,Mundra,Hamburg,3690,12,1,Standard,1196
+R0157,Mundra,Hamburg,3802,13,2,Alternative,1534
+R0158,Mundra,Hamburg,4232,15,1,Alternative,1316
+R0159,Mundra,Hamburg,4417,14,2,Alternative,1339
+R0160,Mundra,Hamburg,4664,18,3,Alternative,1610
+R0161,Mundra,Antwerp,3850,12,1,Standard,1258
+R0162,Mundra,Antwerp,4073,13,2,Alternative,1283
+R0163,Mundra,Antwerp,4380,13,1,Alternative,1386
+R0164,Mundra,Antwerp,4617,15,2,Alternative,1603
+R0165,Mundra,Antwerp,4991,17,3,Alternative,1635
+R0166,Mundra,Dubai,899,5,1,Standard,829
+R0167,Mundra,Dubai,970,6,2,Alternative,906
+R0168,Mundra,Dubai,1024,6,1,Alternative,822
+R0169,Mundra,Dubai,1069,7,2,Alternative,1009
+R0170,Mundra,Dubai,1174,8,3,Alternative,1070
+R0171,Mundra,Jeddah,1890,8,1,Standard,1090
+R0172,Mundra,Jeddah,2083,10,2,Alternative,1280
+R0173,Mundra,Jeddah,2169,8,1,Alternative,1119
+R0174,Mundra,Jeddah,2289,10,2,Alternative,1246
+R0175,Mundra,Jeddah,2444,10,3,Alternative,1317
+R0176,Mundra,Singapore,2588,8,1,Standard,1047
+R0177,Mundra,Singapore,2850,11,2,Alternative,1178
+R0178,Mundra,Singapore,3016,10,1,Alternative,1203
+R0179,Mundra,Singapore,3228,11,2,Alternative,1244
+R0180,Mundra,Singapore,3412,13,3,Alternative,1414
+R0181,Kochi,Rotterdam,4699,15,1,Standard,1286
+R0182,Kochi,Rotterdam,4955,16,2,Alternative,1485
+R0183,Kochi,Rotterdam,5459,18,1,Alternative,1402
+R0184,Kochi,Rotterdam,5828,18,2,Alternative,1667
+R0185,Kochi,Rotterdam,6240,18,3,Alternative,1787
+R0186,Kochi,Hamburg,4579,13,1,Standard,1371
+R0187,Kochi,Hamburg,4863,16,2,Alternative,1494
+R0188,Kochi,Hamburg,5260,16,1,Alternative,1287
+R0189,Kochi,Hamburg,5562,17,2,Alternative,1570
+R0190,Kochi,Hamburg,5907,19,3,Alternative,1696
+R0191,Kochi,Dubai,1717,6,1,Standard,896
+R0192,Kochi,Dubai,1809,8,2,Alternative,1217
+R0193,Kochi,Dubai,1943,8,1,Alternative,1042
+R0194,Kochi,Dubai,1986,9,2,Alternative,1172
+R0195,Kochi,Dubai,2184,9,3,Alternative,1231
+R0196,Kochi,Singapore,1990,8,1,Standard,1006
+R0197,Kochi,Singapore,2044,8,2,Alternative,1165
+R0198,Kochi,Singapore,2189,8,1,Alternative,1005
+R0199,Kochi,Singapore,2352,9,2,Alternative,1294
+R0200,Kochi,Singapore,2473,10,3,Alternative,1241
+R0201,Kochi,Colombo,314,4,1,Standard,700
+R0202,Kochi,Colombo,337,5,2,Alternative,894
+R0203,Kochi,Colombo,361,3,1,Alternative,810
+R0204,Kochi,Colombo,382,5,2,Alternative,1010
+R0205,Kochi,Colombo,402,5,3,Alternative,1060
+R0206,Colombo,Rotterdam,5104,16,1,Standard,1472
+R0207,Colombo,Rotterdam,5360,18,2,Alternative,1554
+R0208,Colombo,Rotterdam,5737,18,1,Alternative,1454
+R0209,Colombo,Rotterdam,6193,18,2,Alternative,1506
+R0210,Colombo,Rotterdam,6508,20,3,Alternative,1940
+R0211,Colombo,Hamburg,4956,16,1,Standard,1253
+R0212,Colombo,Hamburg,5226,16,2,Alternative,1689
+R0213,Colombo,Hamburg,5513,17,1,Alternative,1427
+R0214,Colombo,Hamburg,5867,18,2,Alternative,1739
+R0215,Colombo,Hamburg,6191,20,3,Alternative,1669
+R0216,Colombo,Antwerp,5178,15,1,Standard,1403
+R0217,Colombo,Antwerp,5430,19,2,Alternative,1596
+R0218,Colombo,Antwerp,5799,18,1,Alternative,1567
+R0219,Colombo,Antwerp,6153,20,2,Alternative,1709
+R0220,Colombo,Antwerp,6544,21,3,Alternative,2056
+R0221,Colombo,Dubai,2010,9,1,Standard,1012
+R0222,Colombo,Dubai,2136,10,2,Alternative,1107
+R0223,Colombo,Dubai,2274,9,1,Alternative,1016
+R0224,Colombo,Dubai,2466,11,2,Alternative,1345
+R0225,Colombo,Dubai,2606,10,3,Alternative,1266
+R0226,Colombo,Singapore,1666,7,1,Standard,1040
+R0227,Colombo,Singapore,1802,8,2,Alternative,1152
+R0228,Colombo,Singapore,1889,7,1,Alternative,930
+R0229,Colombo,Singapore,2015,9,2,Alternative,1149
+R0230,Colombo,Singapore,2117,9,3,Alternative,1077
+R0231,Colombo,Port Klang,1449,7,1,Standard,914
+R0232,Colombo,Port Klang,1597,8,2,Alternative,1090
+R0233,Colombo,Port Klang,1710,7,1,Alternative,965
+R0234,Colombo,Port Klang,1794,8,2,Alternative,1173
+R0235,Colombo,Port Klang,1889,8,3,Alternative,1314
+R0236,Singapore,Rotterdam,6381,19,1,Standard,1549
+R0237,Singapore,Rotterdam,6725,20,2,Alternative,1715
+R0238,Singapore,Rotterdam,7208,20,1,Alternative,1505
+R0239,Singapore,Rotterdam,7638,22,2,Alternative,1813
+R0240,Singapore,Rotterdam,8055,24,3,Alternative,1976
+R0241,Singapore,Hamburg,6028,18,1,Standard,1418
+R0242,Singapore,Hamburg,6462,19,2,Alternative,1602
+R0243,Singapore,Hamburg,7139,22,1,Alternative,1691
+R0244,Singapore,Hamburg,7613,24,2,Alternative,1670
+R0245,Singapore,Hamburg,7781,24,3,Alternative,1817
+R0246,Singapore,Antwerp,6323,18,1,Standard,1548
+R0247,Singapore,Antwerp,6913,23,2,Alternative,1661
+R0248,Singapore,Antwerp,7175,23,1,Alternative,1664
+R0249,Singapore,Antwerp,7745,22,2,Alternative,1940
+R0250,Singapore,Antwerp,8249,27,3,Alternative,2112
+R0251,Singapore,Felixstowe,6451,18,1,Standard,1392
+R0252,Singapore,Felixstowe,6970,22,2,Alternative,1703
+R0253,Singapore,Felixstowe,7481,24,1,Alternative,1867
+R0254,Singapore,Felixstowe,7845,24,2,Alternative,1860
+R0255,Singapore,Felixstowe,8340,26,3,Alternative,2011
+R0256,Singapore,Dubai,3549,11,1,Standard,1189
+R0257,Singapore,Dubai,3869,14,2,Alternative,1420
+R0258,Singapore,Dubai,4018,12,1,Alternative,1378
+R0259,Singapore,Dubai,4322,13,2,Alternative,1477
+R0260,Singapore,Dubai,4562,15,3,Alternative,1626
+R0261,Singapore,Jeddah,4460,16,1,Standard,1229
+R0262,Singapore,Jeddah,4803,18,2,Alternative,1456
+R0263,Singapore,Jeddah,5192,15,1,Alternative,1317
+R0264,Singapore,Jeddah,5263,18,2,Alternative,1593
+R0265,Singapore,Jeddah,5638,19,3,Alternative,1483
+R0266,Singapore,Shanghai,2326,9,1,Standard,1026
+R0267,Singapore,Shanghai,2510,10,2,Alternative,1230
+R0268,Singapore,Shanghai,2615,9,1,Alternative,1120
+R0269,Singapore,Shanghai,2813,11,2,Alternative,1159
+R0270,Singapore,Shanghai,2965,11,3,Alternative,1400
+R0271,Singapore,Los Angeles,8372,25,1,Standard,1678
+R0272,Singapore,Los Angeles,9265,28,2,Alternative,2261
+R0273,Singapore,Los Angeles,9851,26,1,Alternative,2008
+R0274,Singapore,Los Angeles,10437,31,2,Alternative,2412
+R0275,Singapore,Los Angeles,10914,34,3,Alternative,2221
+R0276,Singapore,New York,9120,27,1,Standard,2069
+R0277,Singapore,New York,9896,27,2,Alternative,2056
+R0278,Singapore,New York,10720,27,1,Alternative,2007
+R0279,Singapore,New York,11129,35,2,Alternative,2252
+R0280,Singapore,New York,12035,34,3,Alternative,2364
+R0281,Port Klang,Rotterdam,6225,19,1,Standard,1764
+R0282,Port Klang,Rotterdam,6383,20,2,Alternative,1660
+R0283,Port Klang,Rotterdam,7165,23,1,Alternative,1596
+R0284,Port Klang,Rotterdam,7626,24,2,Alternative,1902
+R0285,Port Klang,Rotterdam,7995,25,3,Alternative,2257
+R0286,Port Klang,Hamburg,5920,18,1,Standard,1493
+R0287,Port Klang,Hamburg,6391,20,2,Alternative,1579
+R0288,Port Klang,Hamburg,6973,20,1,Alternative,1531
+R0289,Port Klang,Hamburg,7398,23,2,Alternative,1761
+R0290,Port Klang,Hamburg,7628,24,3,Alternative,1937
+R0291,Port Klang,Dubai,3371,12,1,Standard,1125
+R0292,Port Klang,Dubai,3531,13,2,Alternative,1327
+R0293,Port Klang,Dubai,3791,12,1,Alternative,1187
+R0294,Port Klang,Dubai,4065,13,2,Alternative,1444
+R0295,Port Klang,Dubai,4391,16,3,Alternative,1529
+R0296,Port Klang,Los Angeles,8639,25,1,Standard,1816
+R0297,Port Klang,Los Angeles,9458,27,2,Alternative,2211
+R0298,Port Klang,Los Angeles,9723,28,1,Alternative,2110
+R0299,Port Klang,Los Angeles,10271,29,2,Alternative,2283
+R0300,Port Klang,Los Angeles,11161,32,3,Alternative,2568
+R0301,Port Klang,New York,9410,24,1,Standard,1868
+R0302,Port Klang,New York,9876,27,2,Alternative,2142
+R0303,Port Klang,New York,10568,29,1,Alternative,1946
+R0304,Port Klang,New York,11112,32,2,Alternative,2000
+R0305,Port Klang,New York,11808,34,3,Alternative,2416
+R0306,Shanghai,Rotterdam,5354,16,1,Standard,1472
+R0307,Shanghai,Rotterdam,5632,17,2,Alternative,1548
+R0308,Shanghai,Rotterdam,6210,19,1,Alternative,1497
+R0309,Shanghai,Rotterdam,6504,20,2,Alternative,1697
+R0310,Shanghai,Rotterdam,6742,21,3,Alternative,2018
+R0311,Shanghai,Hamburg,5237,17,1,Standard,1468
+R0312,Shanghai,Hamburg,5543,18,2,Alternative,1419
+R0313,Shanghai,Hamburg,5942,18,1,Alternative,1581
+R0314,Shanghai,Hamburg,6316,19,2,Alternative,1687
+R0315,Shanghai,Hamburg,6503,20,3,Alternative,1612
+R0316,Shanghai,Antwerp,5379,15,1,Standard,1464
+R0317,Shanghai,Antwerp,5766,20,2,Alternative,1525
+R0318,Shanghai,Antwerp,6217,19,1,Alternative,1431
+R0319,Shanghai,Antwerp,6510,21,2,Alternative,1688
+R0320,Shanghai,Antwerp,6967,21,3,Alternative,1873
+R0321,Shanghai,Felixstowe,5498,17,1,Standard,1451
+R0322,Shanghai,Felixstowe,5877,17,2,Alternative,1470
+R0323,Shanghai,Felixstowe,6108,19,1,Alternative,1401
+R0324,Shanghai,Felixstowe,6569,20,2,Alternative,1874
+R0325,Shanghai,Felixstowe,7089,21,3,Alternative,1957
+R0326,Shanghai,Dubai,3943,12,1,Standard,1322
+R0327,Shanghai,Dubai,4188,14,2,Alternative,1487
+R0328,Shanghai,Dubai,4426,14,1,Alternative,1444
+R0329,Shanghai,Dubai,4868,15,2,Alternative,1454
+R0330,Shanghai,Dubai,4997,16,3,Alternative,1809
+R0331,Shanghai,Los Angeles,6125,18,1,Standard,1528
+R0332,Shanghai,Los Angeles,6704,19,2,Alternative,1890
+R0333,Shanghai,Los Angeles,7077,22,1,Alternative,1545
+R0334,Shanghai,Los Angeles,7721,22,2,Alternative,1618
+R0335,Shanghai,Los Angeles,8134,25,3,Alternative,1937
+R0336,Shanghai,New York,7125,22,1,Standard,1692
+R0337,Shanghai,New York,7535,23,2,Alternative,1909
+R0338,Shanghai,New York,8427,25,1,Alternative,1910
+R0339,Shanghai,New York,8644,27,2,Alternative,1840
+R0340,Shanghai,New York,9214,27,3,Alternative,2070
+R0341,Shanghai,Vancouver,5340,16,1,Standard,1485
+R0342,Shanghai,Vancouver,5738,18,2,Alternative,1555
+R0343,Shanghai,Vancouver,6284,17,1,Alternative,1599
+R0344,Shanghai,Vancouver,6588,19,2,Alternative,1768
+R0345,Shanghai,Vancouver,6926,22,3,Alternative,1666
+R0346,Shanghai,Sydney,4779,14,1,Standard,1207
+R0347,Shanghai,Sydney,5122,16,2,Alternative,1641
+R0348,Shanghai,Sydney,5437,15,1,Alternative,1458
+R0349,Shanghai,Sydney,5723,18,2,Alternative,1615
+R0350,Shanghai,Sydney,6043,20,3,Alternative,1816
+R0351,Ningbo,Rotterdam,5560,19,1,Standard,1489
+R0352,Ningbo,Rotterdam,5871,18,2,Alternative,1514
+R0353,Ningbo,Rotterdam,6222,19,1,Alternative,1400
+R0354,Ningbo,Rotterdam,6659,21,2,Alternative,1709
+R0355,Ningbo,Rotterdam,7091,20,3,Alternative,1932
+R0356,Ningbo,Hamburg,5294,17,1,Standard,1343
+R0357,Ningbo,Hamburg,5682,18,2,Alternative,1543
+R0358,Ningbo,Hamburg,5984,18,1,Alternative,1477
+R0359,Ningbo,Hamburg,6279,19,2,Alternative,1532
+R0360,Ningbo,Hamburg,6923,23,3,Alternative,1894
+R0361,Ningbo,Los Angeles,6273,19,1,Standard,1554
+R0362,Ningbo,Los Angeles,6858,21,2,Alternative,1637
+R0363,Ningbo,Los Angeles,7087,19,1,Alternative,1736
+R0364,Ningbo,Los Angeles,7615,23,2,Alternative,1718
+R0365,Ningbo,Los Angeles,8231,25,3,Alternative,1859
+R0366,Shenzhen,Rotterdam,5613,15,1,Standard,1535
+R0367,Shenzhen,Rotterdam,6003,20,2,Alternative,1614
+R0368,Shenzhen,Rotterdam,6427,19,1,Alternative,1544
+R0369,Shenzhen,Rotterdam,6850,21,2,Alternative,1822
+R0370,Shenzhen,Rotterdam,7301,23,3,Alternative,2089
+R0371,Shenzhen,Hamburg,5462,17,1,Standard,1479
+R0372,Shenzhen,Hamburg,5870,18,2,Alternative,1698
+R0373,Shenzhen,Hamburg,6061,18,1,Alternative,1547
+R0374,Shenzhen,Hamburg,6507,19,2,Alternative,1660
+R0375,Shenzhen,Hamburg,6973,21,3,Alternative,1808
+R0376,Shenzhen,Los Angeles,6946,22,1,Standard,1567
+R0377,Shenzhen,Los Angeles,7527,23,2,Alternative,1842
+R0378,Shenzhen,Los Angeles,8157,25,1,Alternative,1685
+R0379,Shenzhen,Los Angeles,8695,25,2,Alternative,1790
+R0380,Shenzhen,Los Angeles,9130,27,3,Alternative,1998
+R0381,Shenzhen,New York,7758,23,1,Standard,1796
+R0382,Shenzhen,New York,8571,25,2,Alternative,1919
+R0383,Shenzhen,New York,8892,27,1,Alternative,1848
+R0384,Shenzhen,New York,9520,27,2,Alternative,1866
+R0385,Shenzhen,New York,9939,30,3,Alternative,2018
+R0386,Hong Kong,Rotterdam,5674,19,1,Standard,1662
+R0387,Hong Kong,Rotterdam,6089,21,2,Alternative,1764
+R0388,Hong Kong,Rotterdam,6457,19,1,Alternative,1739
+R0389,Hong Kong,Rotterdam,6890,20,2,Alternative,1734
+R0390,Hong Kong,Rotterdam,7329,25,3,Alternative,1884
+R0391,Hong Kong,Hamburg,5252,16,1,Standard,1340
+R0392,Hong Kong,Hamburg,5702,18,2,Alternative,1507
+R0393,Hong Kong,Hamburg,6098,17,1,Alternative,1617
+R0394,Hong Kong,Hamburg,6462,21,2,Alternative,1816
+R0395,Hong Kong,Hamburg,6842,20,3,Alternative,1692
+R0396,Hong Kong,Los Angeles,6972,22,1,Standard,1732
+R0397,Hong Kong,Los Angeles,7394,21,2,Alternative,1988
+R0398,Hong Kong,Los Angeles,7952,22,1,Alternative,1835
+R0399,Hong Kong,Los Angeles,8544,27,2,Alternative,1822
+R0400,Hong Kong,Los Angeles,9065,27,3,Alternative,2127
+R0401,Hong Kong,New York,7848,22,1,Standard,1647
+R0402,Hong Kong,New York,8419,26,2,Alternative,1862
+R0403,Hong Kong,New York,8960,25,1,Alternative,1734
+R0404,Hong Kong,New York,9435,27,2,Alternative,2220
+R0405,Hong Kong,New York,10100,30,3,Alternative,2210
+R0406,Busan,Rotterdam,5398,16,1,Standard,1293
+R0407,Busan,Rotterdam,5822,19,2,Alternative,1724
+R0408,Busan,Rotterdam,6096,17,1,Alternative,1669
+R0409,Busan,Rotterdam,6610,21,2,Alternative,1847
+R0410,Busan,Rotterdam,6946,23,3,Alternative,1999
+R0411,Busan,Hamburg,5113,16,1,Standard,1365
+R0412,Busan,Hamburg,5576,17,2,Alternative,1699
+R0413,Busan,Hamburg,5872,17,1,Alternative,1538
+R0414,Busan,Hamburg,6244,21,2,Alternative,1685
+R0415,Busan,Hamburg,6690,21,3,Alternative,1730
+R0416,Busan,Los Angeles,5879,19,1,Standard,1529
+R0417,Busan,Los Angeles,6148,20,2,Alternative,1724
+R0418,Busan,Los Angeles,6706,19,1,Alternative,1577
+R0419,Busan,Los Angeles,6963,21,2,Alternative,1741
+R0420,Busan,Los Angeles,7479,22,3,Alternative,2057
+R0421,Busan,New York,6776,21,1,Standard,1560
+R0422,Busan,New York,7176,22,2,Alternative,1668
+R0423,Busan,New York,7816,24,1,Alternative,1909
+R0424,Busan,New York,8336,25,2,Alternative,1908
+R0425,Busan,New York,8769,26,3,Alternative,2091
+R0426,Tokyo,Rotterdam,5711,19,1,Standard,1515
+R0427,Tokyo,Rotterdam,6075,20,2,Alternative,1514
+R0428,Tokyo,Rotterdam,6420,19,1,Alternative,1486
+R0429,Tokyo,Rotterdam,6892,22,2,Alternative,1726
+R0430,Tokyo,Rotterdam,7247,21,3,Alternative,2092
+R0431,Tokyo,Los Angeles,5384,16,1,Standard,1389
+R0432,Tokyo,Los Angeles,5740,19,2,Alternative,1673
+R0433,Tokyo,Los Angeles,6115,18,1,Alternative,1585
+R0434,Tokyo,Los Angeles,6465,19,2,Alternative,1881
+R0435,Tokyo,Los Angeles,6865,20,3,Alternative,1828
+R0436,Yokohama,Rotterdam,5613,17,1,Standard,1385
+R0437,Yokohama,Rotterdam,6065,18,2,Alternative,1772
+R0438,Yokohama,Rotterdam,6520,20,1,Alternative,1582
+R0439,Yokohama,Rotterdam,6840,23,2,Alternative,1837
+R0440,Yokohama,Rotterdam,7332,21,3,Alternative,1677
+R0441,Yokohama,Los Angeles,5301,16,1,Standard,1399
+R0442,Yokohama,Los Angeles,5649,16,2,Alternative,1683
+R0443,Yokohama,Los Angeles,6162,18,1,Alternative,1430
+R0444,Yokohama,Los Angeles,6429,20,2,Alternative,1563
+R0445,Yokohama,Los Angeles,7028,22,3,Alternative,1685
+R0446,Dubai,Rotterdam,3128,10,1,Standard,1132
+R0447,Dubai,Rotterdam,3340,12,2,Alternative,1351
+R0448,Dubai,Rotterdam,3598,11,1,Alternative,1314
+R0449,Dubai,Rotterdam,3821,14,2,Alternative,1545
+R0450,Dubai,Rotterdam,4094,14,3,Alternative,1555
+R0451,Dubai,Hamburg,2922,10,1,Standard,1155
+R0452,Dubai,Hamburg,3127,10,2,Alternative,1334
+R0453,Dubai,Hamburg,3455,11,1,Alternative,1056
+R0454,Dubai,Hamburg,3641,13,2,Alternative,1394
+R0455,Dubai,Hamburg,3754,15,3,Alternative,1399
+R0456,Dubai,Antwerp,3157,10,1,Standard,1134
+R0457,Dubai,Antwerp,3338,13,2,Alternative,1396
+R0458,Dubai,Antwerp,3463,11,1,Alternative,1226
+R0459,Dubai,Antwerp,3830,14,2,Alternative,1315
+R0460,Dubai,Antwerp,4000,14,3,Alternative,1441
+R0461,Dubai,New York,6491,17,1,Standard,1519
+R0462,Dubai,New York,7212,24,2,Alternative,1858
+R0463,Dubai,New York,7557,22,1,Alternative,1766
+R0464,Dubai,New York,8106,25,2,Alternative,2205
+R0465,Dubai,New York,8643,27,3,Alternative,2038
+R0466,Dubai,Durban,4001,12,1,Standard,1268
+R0467,Dubai,Durban,4284,15,2,Alternative,1265
+R0468,Dubai,Durban,4575,15,1,Alternative,1341
+R0469,Dubai,Durban,4955,18,2,Alternative,1530
+R0470,Dubai,Durban,5176,17,3,Alternative,1640
+R0471,Jeddah,Rotterdam,2807,10,1,Standard,1193
+R0472,Jeddah,Rotterdam,2921,10,2,Alternative,1416
+R0473,Jeddah,Rotterdam,3121,11,1,Alternative,1148
+R0474,Jeddah,Rotterdam,3309,13,2,Alternative,1435
+R0475,Jeddah,Rotterdam,3543,14,3,Alternative,1325
+R0476,Jeddah,Hamburg,2616,10,1,Standard,1016
+R0477,Jeddah,Hamburg,2862,11,2,Alternative,1278
+R0478,Jeddah,Hamburg,3004,9,1,Alternative,1178
+R0479,Jeddah,Hamburg,3227,12,2,Alternative,1326
+R0480,Jeddah,Hamburg,3388,12,3,Alternative,1367
+R0481,Jeddah,Antwerp,2669,8,1,Standard,1062
+R0482,Jeddah,Antwerp,2952,11,2,Alternative,1152
+R0483,Jeddah,Antwerp,3088,11,1,Alternative,1060
+R0484,Jeddah,Antwerp,3261,12,2,Alternative,1363
+R0485,Jeddah,Antwerp,3513,14,3,Alternative,1269
+R0486,Rotterdam,New York,3556,12,1,Standard,1136
+R0487,Rotterdam,New York,3764,13,2,Alternative,1416
+R0488,Rotterdam,New York,4014,13,1,Alternative,1157
+R0489,Rotterdam,New York,4314,15,2,Alternative,1388
+R0490,Rotterdam,New York,4628,17,3,Alternative,1758
+R0491,Rotterdam,Savannah,4175,14,1,Standard,1204
+R0492,Rotterdam,Savannah,4502,14,2,Alternative,1479
+R0493,Rotterdam,Savannah,4939,14,1,Alternative,1213
+R0494,Rotterdam,Savannah,5179,16,2,Alternative,1517
+R0495,Rotterdam,Savannah,5366,17,3,Alternative,1777
+R0496,Rotterdam,Los Angeles,5475,16,1,Standard,1733
+R0497,Rotterdam,Los Angeles,5794,19,2,Alternative,1648
+R0498,Rotterdam,Los Angeles,6181,18,1,Alternative,1558
+R0499,Rotterdam,Los Angeles,6671,20,2,Alternative,1516
+R0500,Rotterdam,Los Angeles,6891,22,3,Alternative,1823
+R0501,Hamburg,New York,3687,12,1,Standard,1213
+R0502,Hamburg,New York,3952,14,2,Alternative,1439
+R0503,Hamburg,New York,4137,13,1,Alternative,1352
+R0504,Hamburg,New York,4459,14,2,Alternative,1351
+R0505,Hamburg,New York,4773,16,3,Alternative,1577
+R0506,Hamburg,Savannah,4392,12,1,Standard,1226
+R0507,Hamburg,Savannah,4770,16,2,Alternative,1528
+R0508,Hamburg,Savannah,5092,16,1,Alternative,1438
+R0509,Hamburg,Savannah,5405,17,2,Alternative,1642
+R0510,Hamburg,Savannah,5629,19,3,Alternative,1813
+R0511,Antwerp,New York,3561,12,1,Standard,1306
+R0512,Antwerp,New York,3728,13,2,Alternative,1343
+R0513,Antwerp,New York,4053,12,1,Alternative,1222
+R0514,Antwerp,New York,4299,14,2,Alternative,1462
+R0515,Antwerp,New York,4583,16,3,Alternative,1444
+R0516,Antwerp,Savannah,4180,14,1,Standard,1405
+R0517,Antwerp,Savannah,4554,15,2,Alternative,1466
+R0518,Antwerp,Savannah,4815,14,1,Alternative,1270
+R0519,Antwerp,Savannah,5129,16,2,Alternative,1557
+R0520,Antwerp,Savannah,5318,19,3,Alternative,1772
+R0521,Los Angeles,New York,2392,8,1,Standard,1035
+R0522,Los Angeles,New York,2568,10,2,Alternative,1371
+R0523,Los Angeles,New York,2752,11,1,Alternative,1159
+R0524,Los Angeles,New York,2876,10,2,Alternative,1207
+R0525,Los Angeles,New York,3104,12,3,Alternative,1523
+R0526,Los Angeles,Vancouver,1074,6,1,Standard,845
+R0527,Los Angeles,Vancouver,1180,7,2,Alternative,983
+R0528,Los Angeles,Vancouver,1244,6,1,Alternative,862
+R0529,Los Angeles,Vancouver,1323,7,2,Alternative,970
+R0530,Los Angeles,Vancouver,1365,7,3,Alternative,1051
+R0531,Los Angeles,Sydney,7370,21,1,Standard,1629
+R0532,Los Angeles,Sydney,7810,24,2,Alternative,1888
+R0533,Los Angeles,Sydney,8265,22,1,Alternative,1818
+R0534,Los Angeles,Sydney,8984,28,2,Alternative,1932
+R0535,Los Angeles,Sydney,9277,29,3,Alternative,2447
+R0536,Los Angeles,Melbourne,7679,23,1,Standard,1835
+R0537,Los Angeles,Melbourne,8255,24,2,Alternative,1899
+R0538,Los Angeles,Melbourne,8985,27,1,Alternative,1978
+R0539,Los Angeles,Melbourne,9170,25,2,Alternative,1991
+R0540,Los Angeles,Melbourne,9945,29,3,Alternative,2295
+R0541,New York,Santos,4635,16,1,Standard,1412
+R0542,New York,Santos,4988,14,2,Alternative,1529
+R0543,New York,Santos,5437,17,1,Alternative,1410
+R0544,New York,Santos,5779,17,2,Alternative,1791
+R0545,New York,Santos,6002,21,3,Alternative,1701
+R0546,New York,Buenos Aires,5033,16,1,Standard,1342
+R0547,New York,Buenos Aires,5451,17,2,Alternative,1728
+R0548,New York,Buenos Aires,5925,18,1,Alternative,1679
+R0549,New York,Buenos Aires,6182,21,2,Alternative,1635
+R0550,New York,Buenos Aires,6655,19,3,Alternative,1918
+R0551,Santos,Buenos Aires,1014,5,1,Standard,908
+R0552,Santos,Buenos Aires,1077,6,2,Alternative,1022
+R0553,Santos,Buenos Aires,1165,6,1,Alternative,895
+R0554,Santos,Buenos Aires,1207,7,2,Alternative,927
+R0555,Santos,Buenos Aires,1274,8,3,Alternative,1143
+R0556,Santos,Rotterdam,5837,18,1,Standard,1430
+R0557,Santos,Rotterdam,6385,20,2,Alternative,1737
+R0558,Santos,Rotterdam,6839,20,1,Alternative,1643
+R0559,Santos,Rotterdam,7210,24,2,Alternative,1815
+R0560,Santos,Rotterdam,7506,22,3,Alternative,2072
+R0561,Durban,Rotterdam,5665,16,1,Standard,1427
+R0562,Durban,Rotterdam,6074,18,2,Alternative,1699
+R0563,Durban,Rotterdam,6609,19,1,Alternative,1602
+R0564,Durban,Rotterdam,7145,24,2,Alternative,1683
+R0565,Durban,Rotterdam,7467,24,3,Alternative,1894
+R0566,Durban,Hamburg,5749,17,1,Standard,1437
+R0567,Durban,Hamburg,6266,20,2,Alternative,1802
+R0568,Durban,Hamburg,6614,20,1,Alternative,1497
+R0569,Durban,Hamburg,6952,22,2,Alternative,1706
+R0570,Durban,Hamburg,7391,23,3,Alternative,1682
+R0571,Durban,Singapore,5054,16,1,Standard,1408
+R0572,Durban,Singapore,5424,18,2,Alternative,1598
+R0573,Durban,Singapore,5720,19,1,Alternative,1396
+R0574,Durban,Singapore,6181,18,2,Alternative,1889
+R0575,Durban,Singapore,6491,19,3,Alternative,1893
+R0576,Cape Town,Rotterdam,5823,16,1,Standard,1620
+R0577,Cape Town,Rotterdam,6235,17,2,Alternative,1722
+R0578,Cape Town,Rotterdam,6583,21,1,Alternative,1717
+R0579,Cape Town,Rotterdam,7069,23,2,Alternative,1576
+R0580,Cape Town,Rotterdam,7620,25,3,Alternative,1944
+R0581,Cape Town,Singapore,5728,17,1,Standard,1368
+R0582,Cape Town,Singapore,6162,20,2,Alternative,1800
+R0583,Cape Town,Singapore,6533,19,1,Alternative,1529
+R0584,Cape Town,Singapore,6920,23,2,Alternative,1695
+R0585,Cape Town,Singapore,7536,25,3,Alternative,2090
+R0586,Mombasa,Rotterdam,4283,12,1,Standard,1350
+R0587,Mombasa,Rotterdam,4524,15,2,Alternative,1359
+R0588,Mombasa,Rotterdam,4837,13,1,Alternative,1399
+R0589,Mombasa,Rotterdam,5130,17,2,Alternative,1628
+R0590,Mombasa,Rotterdam,5454,17,3,Alternative,1787
+R0591,Mombasa,Hamburg,4151,13,1,Standard,1325
+R0592,Mombasa,Hamburg,4393,14,2,Alternative,1604
+R0593,Mombasa,Hamburg,4763,16,1,Alternative,1199
+R0594,Mombasa,Hamburg,5086,15,2,Alternative,1558
+R0595,Mombasa,Hamburg,5347,17,3,Alternative,1875
+R0596,Perth,Singapore,2399,8,1,Standard,1207
+R0597,Perth,Singapore,2522,9,2,Alternative,1165
+R0598,Perth,Singapore,2694,10,1,Alternative,1162
+R0599,Perth,Singapore,2896,10,2,Alternative,1208
+R0600,Perth,Singapore,2962,12,3,Alternative,1367
+R0601,Perth,Shanghai,4282,13,1,Standard,1309
+R0602,Perth,Shanghai,4534,15,2,Alternative,1490
+R0603,Perth,Shanghai,4998,16,1,Alternative,1419
+R0604,Perth,Shanghai,5153,16,2,Alternative,1478
+R0605,Perth,Shanghai,5447,19,3,Alternative,1629
+R0606,Perth,Rotterdam,8744,25,1,Standard,1867
+R0607,Perth,Rotterdam,9203,28,2,Alternative,2128
+R0608,Perth,Rotterdam,9978,26,1,Alternative,1934
+R0609,Perth,Rotterdam,10264,28,2,Alternative,2074
+R0610,Perth,Rotterdam,11094,32,3,Alternative,2540
+R0611,Melbourne,Singapore,3565,11,1,Standard,1365
+R0612,Melbourne,Singapore,3906,14,2,Alternative,1304
+R0613,Melbourne,Singapore,4154,14,1,Alternative,1309
+R0614,Melbourne,Singapore,4347,14,2,Alternative,1294
+R0615,Melbourne,Singapore,4700,16,3,Alternative,1574
+R0616,Melbourne,Shanghai,4817,15,1,Standard,1308
+R0617,Melbourne,Shanghai,5243,19,2,Alternative,1496
+R0618,Melbourne,Shanghai,5513,16,1,Alternative,1417
+R0619,Melbourne,Shanghai,5883,19,2,Alternative,1588
+R0620,Melbourne,Shanghai,6321,20,3,Alternative,1650
+R0621,Sydney,Singapore,3806,13,1,Standard,1197
+R0622,Sydney,Singapore,4047,15,2,Alternative,1636
+R0623,Sydney,Singapore,4362,13,1,Alternative,1316
+R0624,Sydney,Singapore,4732,17,2,Alternative,1382
+R0625,Sydney,Singapore,4937,15,3,Alternative,1391
+R0626,Sydney,Shanghai,4686,15,1,Standard,1343
+R0627,Sydney,Shanghai,5073,15,2,Alternative,1550
+R0628,Sydney,Shanghai,5457,16,1,Alternative,1569
+R0629,Sydney,Shanghai,5738,20,2,Alternative,1666
+R0630,Sydney,Shanghai,6257,19,3,Alternative,1740
+R0631,Brisbane,Singapore,3771,13,1,Standard,1318
+R0632,Brisbane,Singapore,3919,13,2,Alternative,1443
+R0633,Brisbane,Singapore,4288,14,1,Alternative,1241
+R0634,Brisbane,Singapore,4474,15,2,Alternative,1484
+R0635,Brisbane,Singapore,4808,18,3,Alternative,1694
+R0636,Brisbane,Shanghai,4392,14,1,Standard,1309
+R0637,Brisbane,Shanghai,4715,16,2,Alternative,1537
+R0638,Brisbane,Shanghai,5101,15,1,Alternative,1395
+R0639,Brisbane,Shanghai,5373,17,2,Alternative,1580
+R0640,Brisbane,Shanghai,5696,18,3,Alternative,1719
+R0641,Valparaiso,Los Angeles,5402,16,1,Standard,1646
+R0642,Valparaiso,Los Angeles,5737,19,2,Alternative,1567
+R0643,Valparaiso,Los Angeles,6180,18,1,Alternative,1571
+R0644,Valparaiso,Los Angeles,6479,20,2,Alternative,1770
+R0645,Valparaiso,Los Angeles,6978,21,3,Alternative,2083
+R0646,Valparaiso,New York,4972,14,1,Standard,1332
+R0647,Valparaiso,New York,5267,16,2,Alternative,1381
+R0648,Valparaiso,New York,5621,17,1,Alternative,1346
+R0649,Valparaiso,New York,6029,17,2,Alternative,1650
+R0650,Valparaiso,New York,6364,20,3,Alternative,1980

@@ -1,0 +1,3901 @@
+customs_id,route_id,cargo_type,hs_code_required,commercial_invoice,packing_list,certificate_of_origin,restricted_cargo,customs_status
+C0001,R0001,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0002,R0001,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0003,R0001,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0004,R0001,Food,Yes,Yes,Yes,No,No,Warning
+C0005,R0001,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0006,R0001,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0007,R0002,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0008,R0002,Electronics,Yes,Yes,Yes,No,No,Warning
+C0009,R0002,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0010,R0002,Food,Yes,Yes,Yes,Yes,No,Valid
+C0011,R0002,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0012,R0002,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0013,R0003,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0014,R0003,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0015,R0003,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0016,R0003,Food,Yes,Yes,Yes,No,No,Warning
+C0017,R0003,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0018,R0003,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0019,R0004,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0020,R0004,Electronics,Yes,Yes,No,Yes,No,Warning
+C0021,R0004,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0022,R0004,Food,Yes,Yes,Yes,Yes,No,Valid
+C0023,R0004,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0024,R0004,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C0025,R0005,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0026,R0005,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0027,R0005,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0028,R0005,Food,Yes,Yes,Yes,Yes,No,Valid
+C0029,R0005,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0030,R0005,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C0031,R0006,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0032,R0006,Electronics,Yes,No,Yes,Yes,No,Warning
+C0033,R0006,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0034,R0006,Food,Yes,Yes,Yes,No,No,Warning
+C0035,R0006,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0036,R0006,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0037,R0007,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0038,R0007,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0039,R0007,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0040,R0007,Food,Yes,Yes,Yes,No,No,Warning
+C0041,R0007,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0042,R0007,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0043,R0008,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0044,R0008,Electronics,Yes,Yes,Yes,No,Yes,Restricted
+C0045,R0008,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0046,R0008,Food,Yes,Yes,Yes,Yes,No,Valid
+C0047,R0008,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0048,R0008,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0049,R0009,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0050,R0009,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0051,R0009,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0052,R0009,Food,Yes,Yes,Yes,Yes,No,Valid
+C0053,R0009,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0054,R0009,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0055,R0010,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0056,R0010,Electronics,Yes,Yes,No,Yes,No,Warning
+C0057,R0010,Automotive,Yes,Yes,No,Yes,No,Warning
+C0058,R0010,Food,Yes,No,Yes,Yes,No,Warning
+C0059,R0010,Chemicals,Yes,Yes,No,No,No,Warning
+C0060,R0010,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0061,R0011,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0062,R0011,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0063,R0011,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0064,R0011,Food,Yes,Yes,Yes,Yes,No,Valid
+C0065,R0011,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0066,R0011,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0067,R0012,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0068,R0012,Electronics,Yes,Yes,No,Yes,No,Warning
+C0069,R0012,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0070,R0012,Food,Yes,Yes,Yes,Yes,No,Valid
+C0071,R0012,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0072,R0012,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0073,R0013,General Cargo,Yes,Yes,Yes,No,No,Warning
+C0074,R0013,Electronics,Yes,Yes,Yes,No,No,Warning
+C0075,R0013,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0076,R0013,Food,Yes,Yes,Yes,Yes,No,Valid
+C0077,R0013,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0078,R0013,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0079,R0014,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0080,R0014,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0081,R0014,Automotive,Yes,No,Yes,Yes,No,Warning
+C0082,R0014,Food,Yes,Yes,Yes,Yes,No,Valid
+C0083,R0014,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0084,R0014,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0085,R0015,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0086,R0015,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0087,R0015,Automotive,Yes,Yes,Yes,No,No,Warning
+C0088,R0015,Food,Yes,Yes,Yes,Yes,No,Valid
+C0089,R0015,Chemicals,Yes,Yes,No,No,No,Warning
+C0090,R0015,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0091,R0016,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0092,R0016,Electronics,Yes,Yes,No,No,No,Warning
+C0093,R0016,Automotive,Yes,Yes,No,Yes,No,Warning
+C0094,R0016,Food,Yes,Yes,Yes,Yes,No,Valid
+C0095,R0016,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0096,R0016,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0097,R0017,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0098,R0017,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0099,R0017,Automotive,Yes,Yes,Yes,No,No,Warning
+C0100,R0017,Food,Yes,Yes,Yes,Yes,No,Valid
+C0101,R0017,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0102,R0017,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0103,R0018,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0104,R0018,Electronics,Yes,Yes,No,Yes,No,Warning
+C0105,R0018,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0106,R0018,Food,Yes,Yes,Yes,Yes,No,Valid
+C0107,R0018,Chemicals,Yes,No,No,Yes,Yes,Restricted
+C0108,R0018,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0109,R0019,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0110,R0019,Electronics,Yes,Yes,Yes,No,No,Warning
+C0111,R0019,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0112,R0019,Food,Yes,Yes,No,Yes,No,Warning
+C0113,R0019,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0114,R0019,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0115,R0020,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0116,R0020,Electronics,Yes,Yes,No,No,No,Warning
+C0117,R0020,Automotive,Yes,Yes,Yes,No,No,Warning
+C0118,R0020,Food,Yes,Yes,Yes,No,No,Warning
+C0119,R0020,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0120,R0020,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0121,R0021,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0122,R0021,Electronics,Yes,Yes,Yes,No,No,Warning
+C0123,R0021,Automotive,Yes,Yes,No,Yes,No,Warning
+C0124,R0021,Food,Yes,No,Yes,Yes,No,Warning
+C0125,R0021,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0126,R0021,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0127,R0022,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0128,R0022,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0129,R0022,Automotive,Yes,Yes,Yes,No,No,Warning
+C0130,R0022,Food,Yes,Yes,Yes,Yes,No,Valid
+C0131,R0022,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0132,R0022,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0133,R0023,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0134,R0023,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0135,R0023,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0136,R0023,Food,Yes,Yes,Yes,Yes,No,Valid
+C0137,R0023,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0138,R0023,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0139,R0024,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0140,R0024,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0141,R0024,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0142,R0024,Food,Yes,Yes,Yes,Yes,No,Valid
+C0143,R0024,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0144,R0024,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C0145,R0025,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0146,R0025,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0147,R0025,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0148,R0025,Food,Yes,Yes,No,Yes,No,Warning
+C0149,R0025,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0150,R0025,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C0151,R0026,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0152,R0026,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0153,R0026,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0154,R0026,Food,Yes,Yes,Yes,Yes,No,Valid
+C0155,R0026,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0156,R0026,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0157,R0027,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0158,R0027,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0159,R0027,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0160,R0027,Food,Yes,Yes,Yes,Yes,No,Valid
+C0161,R0027,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0162,R0027,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0163,R0028,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0164,R0028,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0165,R0028,Automotive,Yes,Yes,Yes,No,No,Warning
+C0166,R0028,Food,Yes,Yes,Yes,No,No,Warning
+C0167,R0028,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0168,R0028,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0169,R0029,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0170,R0029,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0171,R0029,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0172,R0029,Food,Yes,Yes,Yes,Yes,No,Valid
+C0173,R0029,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0174,R0029,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0175,R0030,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0176,R0030,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0177,R0030,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0178,R0030,Food,Yes,Yes,Yes,Yes,No,Valid
+C0179,R0030,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0180,R0030,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0181,R0031,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0182,R0031,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0183,R0031,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0184,R0031,Food,Yes,Yes,Yes,No,No,Warning
+C0185,R0031,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C0186,R0031,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0187,R0032,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0188,R0032,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0189,R0032,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0190,R0032,Food,Yes,Yes,No,Yes,No,Warning
+C0191,R0032,Chemicals,Yes,Yes,No,No,No,Warning
+C0192,R0032,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0193,R0033,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0194,R0033,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0195,R0033,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0196,R0033,Food,Yes,Yes,Yes,Yes,No,Valid
+C0197,R0033,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C0198,R0033,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0199,R0034,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0200,R0034,Electronics,Yes,Yes,No,No,No,Warning
+C0201,R0034,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0202,R0034,Food,Yes,Yes,Yes,No,No,Warning
+C0203,R0034,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0204,R0034,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C0205,R0035,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0206,R0035,Electronics,Yes,Yes,No,Yes,No,Warning
+C0207,R0035,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0208,R0035,Food,Yes,Yes,Yes,Yes,No,Valid
+C0209,R0035,Chemicals,Yes,No,No,No,No,Warning
+C0210,R0035,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0211,R0036,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0212,R0036,Electronics,Yes,No,Yes,Yes,No,Warning
+C0213,R0036,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0214,R0036,Food,Yes,Yes,Yes,Yes,No,Valid
+C0215,R0036,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0216,R0036,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0217,R0037,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0218,R0037,Electronics,Yes,No,No,Yes,No,Warning
+C0219,R0037,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0220,R0037,Food,Yes,Yes,No,No,No,Warning
+C0221,R0037,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0222,R0037,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C0223,R0038,General Cargo,Yes,Yes,Yes,No,No,Warning
+C0224,R0038,Electronics,Yes,Yes,No,Yes,No,Warning
+C0225,R0038,Automotive,Yes,Yes,No,Yes,No,Warning
+C0226,R0038,Food,Yes,Yes,No,Yes,No,Warning
+C0227,R0038,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0228,R0038,Pharmaceuticals,Yes,No,No,Yes,Yes,Restricted
+C0229,R0039,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0230,R0039,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0231,R0039,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0232,R0039,Food,Yes,Yes,No,No,No,Warning
+C0233,R0039,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0234,R0039,Pharmaceuticals,Yes,Yes,No,No,Yes,Restricted
+C0235,R0040,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0236,R0040,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0237,R0040,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0238,R0040,Food,Yes,No,No,No,No,Warning
+C0239,R0040,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0240,R0040,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C0241,R0041,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0242,R0041,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0243,R0041,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0244,R0041,Food,Yes,Yes,Yes,Yes,No,Valid
+C0245,R0041,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0246,R0041,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0247,R0042,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0248,R0042,Electronics,Yes,Yes,No,Yes,No,Warning
+C0249,R0042,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0250,R0042,Food,Yes,Yes,Yes,Yes,No,Valid
+C0251,R0042,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0252,R0042,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0253,R0043,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0254,R0043,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0255,R0043,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0256,R0043,Food,Yes,Yes,Yes,Yes,No,Valid
+C0257,R0043,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0258,R0043,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0259,R0044,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0260,R0044,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0261,R0044,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0262,R0044,Food,Yes,Yes,Yes,Yes,No,Valid
+C0263,R0044,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0264,R0044,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0265,R0045,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0266,R0045,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0267,R0045,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0268,R0045,Food,Yes,Yes,Yes,Yes,No,Valid
+C0269,R0045,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0270,R0045,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0271,R0046,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0272,R0046,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0273,R0046,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0274,R0046,Food,Yes,Yes,Yes,Yes,No,Valid
+C0275,R0046,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0276,R0046,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0277,R0047,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0278,R0047,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0279,R0047,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0280,R0047,Food,Yes,Yes,Yes,Yes,No,Valid
+C0281,R0047,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0282,R0047,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C0283,R0048,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0284,R0048,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0285,R0048,Automotive,Yes,Yes,Yes,No,No,Warning
+C0286,R0048,Food,Yes,Yes,Yes,Yes,No,Valid
+C0287,R0048,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0288,R0048,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0289,R0049,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0290,R0049,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0291,R0049,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0292,R0049,Food,Yes,Yes,Yes,Yes,No,Valid
+C0293,R0049,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0294,R0049,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0295,R0050,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0296,R0050,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0297,R0050,Automotive,Yes,Yes,No,Yes,No,Warning
+C0298,R0050,Food,Yes,No,Yes,Yes,No,Warning
+C0299,R0050,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0300,R0050,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0301,R0051,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0302,R0051,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0303,R0051,Automotive,Yes,Yes,Yes,No,No,Warning
+C0304,R0051,Food,Yes,Yes,Yes,Yes,No,Valid
+C0305,R0051,Chemicals,Yes,No,Yes,No,No,Warning
+C0306,R0051,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C0307,R0052,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0308,R0052,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0309,R0052,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0310,R0052,Food,Yes,Yes,Yes,No,No,Warning
+C0311,R0052,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0312,R0052,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0313,R0053,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0314,R0053,Electronics,Yes,No,Yes,Yes,No,Warning
+C0315,R0053,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0316,R0053,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C0317,R0053,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0318,R0053,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C0319,R0054,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0320,R0054,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0321,R0054,Automotive,Yes,Yes,No,Yes,No,Warning
+C0322,R0054,Food,Yes,Yes,Yes,No,No,Warning
+C0323,R0054,Chemicals,Yes,No,Yes,No,No,Warning
+C0324,R0054,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0325,R0055,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0326,R0055,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0327,R0055,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0328,R0055,Food,Yes,Yes,Yes,No,No,Warning
+C0329,R0055,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0330,R0055,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0331,R0056,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0332,R0056,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0333,R0056,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0334,R0056,Food,Yes,Yes,Yes,Yes,No,Valid
+C0335,R0056,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0336,R0056,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0337,R0057,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0338,R0057,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0339,R0057,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0340,R0057,Food,Yes,Yes,Yes,Yes,No,Valid
+C0341,R0057,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0342,R0057,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0343,R0058,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0344,R0058,Electronics,Yes,Yes,Yes,No,No,Warning
+C0345,R0058,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0346,R0058,Food,Yes,Yes,Yes,Yes,No,Valid
+C0347,R0058,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0348,R0058,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0349,R0059,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0350,R0059,Electronics,Yes,Yes,No,Yes,No,Warning
+C0351,R0059,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0352,R0059,Food,Yes,Yes,Yes,No,No,Warning
+C0353,R0059,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0354,R0059,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0355,R0060,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0356,R0060,Electronics,Yes,Yes,Yes,No,No,Warning
+C0357,R0060,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0358,R0060,Food,Yes,Yes,Yes,No,No,Warning
+C0359,R0060,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0360,R0060,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C0361,R0061,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0362,R0061,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0363,R0061,Automotive,Yes,Yes,No,Yes,No,Warning
+C0364,R0061,Food,Yes,Yes,Yes,Yes,No,Valid
+C0365,R0061,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0366,R0061,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0367,R0062,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0368,R0062,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0369,R0062,Automotive,Yes,Yes,Yes,Yes,Yes,Restricted
+C0370,R0062,Food,Yes,Yes,Yes,No,No,Warning
+C0371,R0062,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0372,R0062,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0373,R0063,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0374,R0063,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0375,R0063,Automotive,Yes,Yes,Yes,Yes,Yes,Restricted
+C0376,R0063,Food,Yes,Yes,Yes,Yes,No,Valid
+C0377,R0063,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0378,R0063,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0379,R0064,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0380,R0064,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0381,R0064,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0382,R0064,Food,Yes,No,Yes,Yes,No,Warning
+C0383,R0064,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0384,R0064,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0385,R0065,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0386,R0065,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0387,R0065,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0388,R0065,Food,Yes,Yes,Yes,Yes,No,Valid
+C0389,R0065,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C0390,R0065,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0391,R0066,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0392,R0066,Electronics,Yes,No,Yes,No,No,Warning
+C0393,R0066,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0394,R0066,Food,Yes,Yes,No,No,No,Warning
+C0395,R0066,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0396,R0066,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0397,R0067,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0398,R0067,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0399,R0067,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0400,R0067,Food,Yes,No,Yes,Yes,No,Warning
+C0401,R0067,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0402,R0067,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0403,R0068,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0404,R0068,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0405,R0068,Automotive,Yes,No,Yes,Yes,No,Warning
+C0406,R0068,Food,Yes,Yes,Yes,Yes,No,Valid
+C0407,R0068,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0408,R0068,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0409,R0069,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0410,R0069,Electronics,Yes,No,Yes,Yes,No,Warning
+C0411,R0069,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0412,R0069,Food,Yes,Yes,Yes,No,Yes,Restricted
+C0413,R0069,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0414,R0069,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0415,R0070,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0416,R0070,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0417,R0070,Automotive,Yes,Yes,Yes,No,No,Warning
+C0418,R0070,Food,Yes,Yes,No,No,No,Warning
+C0419,R0070,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0420,R0070,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C0421,R0071,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0422,R0071,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0423,R0071,Automotive,Yes,Yes,Yes,No,No,Warning
+C0424,R0071,Food,Yes,Yes,No,Yes,No,Warning
+C0425,R0071,Chemicals,Yes,Yes,No,No,No,Warning
+C0426,R0071,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0427,R0072,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0428,R0072,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0429,R0072,Automotive,Yes,Yes,Yes,No,No,Warning
+C0430,R0072,Food,Yes,Yes,No,Yes,No,Warning
+C0431,R0072,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0432,R0072,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0433,R0073,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0434,R0073,Electronics,Yes,No,Yes,Yes,No,Warning
+C0435,R0073,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0436,R0073,Food,Yes,Yes,No,Yes,No,Warning
+C0437,R0073,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0438,R0073,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0439,R0074,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0440,R0074,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0441,R0074,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0442,R0074,Food,Yes,Yes,No,Yes,No,Warning
+C0443,R0074,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0444,R0074,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0445,R0075,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0446,R0075,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0447,R0075,Automotive,Yes,No,Yes,Yes,No,Warning
+C0448,R0075,Food,Yes,Yes,Yes,Yes,No,Valid
+C0449,R0075,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0450,R0075,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0451,R0076,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0452,R0076,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0453,R0076,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0454,R0076,Food,Yes,Yes,Yes,No,No,Warning
+C0455,R0076,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0456,R0076,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0457,R0077,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0458,R0077,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0459,R0077,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0460,R0077,Food,Yes,Yes,Yes,Yes,No,Valid
+C0461,R0077,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0462,R0077,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0463,R0078,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0464,R0078,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0465,R0078,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0466,R0078,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C0467,R0078,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0468,R0078,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0469,R0079,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0470,R0079,Electronics,Yes,Yes,No,Yes,No,Warning
+C0471,R0079,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0472,R0079,Food,Yes,No,No,Yes,No,Warning
+C0473,R0079,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0474,R0079,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0475,R0080,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0476,R0080,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0477,R0080,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0478,R0080,Food,Yes,Yes,Yes,Yes,No,Valid
+C0479,R0080,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0480,R0080,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C0481,R0081,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0482,R0081,Electronics,Yes,Yes,No,Yes,No,Warning
+C0483,R0081,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0484,R0081,Food,Yes,Yes,Yes,No,No,Warning
+C0485,R0081,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0486,R0081,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0487,R0082,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0488,R0082,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0489,R0082,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0490,R0082,Food,Yes,Yes,Yes,Yes,No,Valid
+C0491,R0082,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0492,R0082,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0493,R0083,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0494,R0083,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0495,R0083,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0496,R0083,Food,Yes,Yes,No,Yes,No,Warning
+C0497,R0083,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0498,R0083,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0499,R0084,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0500,R0084,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0501,R0084,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0502,R0084,Food,Yes,Yes,Yes,Yes,No,Valid
+C0503,R0084,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0504,R0084,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0505,R0085,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0506,R0085,Electronics,Yes,Yes,No,Yes,No,Warning
+C0507,R0085,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0508,R0085,Food,Yes,Yes,Yes,Yes,No,Valid
+C0509,R0085,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0510,R0085,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0511,R0086,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0512,R0086,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0513,R0086,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0514,R0086,Food,Yes,Yes,Yes,Yes,No,Valid
+C0515,R0086,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0516,R0086,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0517,R0087,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0518,R0087,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0519,R0087,Automotive,Yes,Yes,No,Yes,No,Warning
+C0520,R0087,Food,Yes,Yes,Yes,No,No,Warning
+C0521,R0087,Chemicals,Yes,Yes,No,No,No,Warning
+C0522,R0087,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0523,R0088,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0524,R0088,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0525,R0088,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0526,R0088,Food,Yes,Yes,Yes,Yes,No,Valid
+C0527,R0088,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0528,R0088,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0529,R0089,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0530,R0089,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0531,R0089,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0532,R0089,Food,Yes,Yes,Yes,Yes,No,Valid
+C0533,R0089,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0534,R0089,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C0535,R0090,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0536,R0090,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0537,R0090,Automotive,Yes,Yes,Yes,No,No,Warning
+C0538,R0090,Food,Yes,Yes,Yes,Yes,No,Valid
+C0539,R0090,Chemicals,Yes,No,Yes,No,No,Warning
+C0540,R0090,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0541,R0091,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0542,R0091,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0543,R0091,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0544,R0091,Food,Yes,Yes,Yes,No,No,Warning
+C0545,R0091,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0546,R0091,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0547,R0092,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0548,R0092,Electronics,Yes,Yes,No,Yes,No,Warning
+C0549,R0092,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0550,R0092,Food,Yes,Yes,Yes,Yes,No,Valid
+C0551,R0092,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0552,R0092,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0553,R0093,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0554,R0093,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0555,R0093,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0556,R0093,Food,Yes,Yes,Yes,Yes,No,Valid
+C0557,R0093,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0558,R0093,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0559,R0094,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0560,R0094,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0561,R0094,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0562,R0094,Food,Yes,Yes,No,Yes,Yes,Restricted
+C0563,R0094,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0564,R0094,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0565,R0095,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0566,R0095,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0567,R0095,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0568,R0095,Food,Yes,No,No,Yes,No,Warning
+C0569,R0095,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0570,R0095,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0571,R0096,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0572,R0096,Electronics,Yes,Yes,Yes,No,No,Warning
+C0573,R0096,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0574,R0096,Food,Yes,Yes,Yes,Yes,No,Valid
+C0575,R0096,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0576,R0096,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C0577,R0097,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0578,R0097,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0579,R0097,Automotive,Yes,Yes,No,Yes,No,Warning
+C0580,R0097,Food,Yes,Yes,No,Yes,No,Warning
+C0581,R0097,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0582,R0097,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0583,R0098,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0584,R0098,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0585,R0098,Automotive,Yes,Yes,Yes,No,No,Warning
+C0586,R0098,Food,Yes,Yes,No,Yes,No,Warning
+C0587,R0098,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0588,R0098,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0589,R0099,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0590,R0099,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0591,R0099,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0592,R0099,Food,Yes,Yes,No,Yes,No,Warning
+C0593,R0099,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0594,R0099,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0595,R0100,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0596,R0100,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0597,R0100,Automotive,Yes,Yes,Yes,Yes,Yes,Restricted
+C0598,R0100,Food,Yes,Yes,Yes,No,No,Warning
+C0599,R0100,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0600,R0100,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0601,R0101,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0602,R0101,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0603,R0101,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0604,R0101,Food,Yes,Yes,No,Yes,No,Warning
+C0605,R0101,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0606,R0101,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0607,R0102,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0608,R0102,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0609,R0102,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0610,R0102,Food,Yes,No,Yes,Yes,No,Warning
+C0611,R0102,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0612,R0102,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0613,R0103,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0614,R0103,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0615,R0103,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0616,R0103,Food,Yes,Yes,Yes,Yes,No,Valid
+C0617,R0103,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0618,R0103,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0619,R0104,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0620,R0104,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0621,R0104,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0622,R0104,Food,Yes,Yes,Yes,Yes,No,Valid
+C0623,R0104,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0624,R0104,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0625,R0105,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0626,R0105,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0627,R0105,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0628,R0105,Food,Yes,Yes,Yes,Yes,No,Valid
+C0629,R0105,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0630,R0105,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0631,R0106,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0632,R0106,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0633,R0106,Automotive,Yes,Yes,No,Yes,No,Warning
+C0634,R0106,Food,Yes,Yes,Yes,Yes,No,Valid
+C0635,R0106,Chemicals,Yes,No,No,Yes,No,Warning
+C0636,R0106,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0637,R0107,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0638,R0107,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0639,R0107,Automotive,Yes,Yes,No,Yes,Yes,Restricted
+C0640,R0107,Food,Yes,Yes,Yes,Yes,No,Valid
+C0641,R0107,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0642,R0107,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0643,R0108,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0644,R0108,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0645,R0108,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0646,R0108,Food,Yes,Yes,Yes,Yes,No,Valid
+C0647,R0108,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C0648,R0108,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0649,R0109,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0650,R0109,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0651,R0109,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0652,R0109,Food,Yes,Yes,Yes,Yes,No,Valid
+C0653,R0109,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0654,R0109,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0655,R0110,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0656,R0110,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0657,R0110,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0658,R0110,Food,Yes,Yes,Yes,No,No,Warning
+C0659,R0110,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0660,R0110,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0661,R0111,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0662,R0111,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0663,R0111,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0664,R0111,Food,Yes,Yes,Yes,Yes,No,Valid
+C0665,R0111,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0666,R0111,Pharmaceuticals,Yes,No,No,No,Yes,Restricted
+C0667,R0112,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0668,R0112,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0669,R0112,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0670,R0112,Food,Yes,No,Yes,No,No,Warning
+C0671,R0112,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0672,R0112,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0673,R0113,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0674,R0113,Electronics,Yes,Yes,No,Yes,No,Warning
+C0675,R0113,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0676,R0113,Food,Yes,Yes,No,Yes,No,Warning
+C0677,R0113,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C0678,R0113,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C0679,R0114,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0680,R0114,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0681,R0114,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0682,R0114,Food,Yes,Yes,Yes,Yes,No,Valid
+C0683,R0114,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0684,R0114,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0685,R0115,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0686,R0115,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0687,R0115,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0688,R0115,Food,Yes,Yes,Yes,No,No,Warning
+C0689,R0115,Chemicals,Yes,Yes,No,No,No,Warning
+C0690,R0115,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0691,R0116,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0692,R0116,Electronics,Yes,No,Yes,Yes,No,Warning
+C0693,R0116,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0694,R0116,Food,Yes,Yes,Yes,No,No,Warning
+C0695,R0116,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0696,R0116,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0697,R0117,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0698,R0117,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0699,R0117,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0700,R0117,Food,Yes,Yes,Yes,Yes,No,Valid
+C0701,R0117,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0702,R0117,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0703,R0118,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0704,R0118,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0705,R0118,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0706,R0118,Food,Yes,Yes,Yes,Yes,No,Valid
+C0707,R0118,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0708,R0118,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0709,R0119,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0710,R0119,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0711,R0119,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0712,R0119,Food,Yes,Yes,Yes,Yes,No,Valid
+C0713,R0119,Chemicals,Yes,Yes,No,No,No,Warning
+C0714,R0119,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C0715,R0120,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0716,R0120,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0717,R0120,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0718,R0120,Food,Yes,Yes,Yes,Yes,No,Valid
+C0719,R0120,Chemicals,Yes,No,No,Yes,No,Warning
+C0720,R0120,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0721,R0121,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0722,R0121,Electronics,Yes,Yes,Yes,No,No,Warning
+C0723,R0121,Automotive,Yes,Yes,Yes,No,No,Warning
+C0724,R0121,Food,Yes,Yes,No,Yes,No,Warning
+C0725,R0121,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0726,R0121,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0727,R0122,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0728,R0122,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0729,R0122,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0730,R0122,Food,Yes,Yes,Yes,Yes,No,Valid
+C0731,R0122,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0732,R0122,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0733,R0123,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0734,R0123,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0735,R0123,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0736,R0123,Food,Yes,Yes,Yes,Yes,No,Valid
+C0737,R0123,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0738,R0123,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0739,R0124,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0740,R0124,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0741,R0124,Automotive,Yes,Yes,Yes,No,No,Warning
+C0742,R0124,Food,Yes,Yes,Yes,Yes,No,Valid
+C0743,R0124,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0744,R0124,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0745,R0125,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0746,R0125,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0747,R0125,Automotive,Yes,Yes,Yes,No,No,Warning
+C0748,R0125,Food,Yes,No,Yes,Yes,No,Warning
+C0749,R0125,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0750,R0125,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C0751,R0126,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0752,R0126,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0753,R0126,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0754,R0126,Food,Yes,Yes,Yes,No,No,Warning
+C0755,R0126,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0756,R0126,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0757,R0127,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0758,R0127,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0759,R0127,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0760,R0127,Food,Yes,Yes,Yes,Yes,No,Valid
+C0761,R0127,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0762,R0127,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0763,R0128,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0764,R0128,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0765,R0128,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0766,R0128,Food,Yes,Yes,No,No,No,Warning
+C0767,R0128,Chemicals,Yes,No,Yes,No,No,Warning
+C0768,R0128,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0769,R0129,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0770,R0129,Electronics,Yes,Yes,Yes,No,No,Warning
+C0771,R0129,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0772,R0129,Food,Yes,Yes,Yes,Yes,No,Valid
+C0773,R0129,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0774,R0129,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0775,R0130,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0776,R0130,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0777,R0130,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0778,R0130,Food,Yes,No,Yes,No,No,Warning
+C0779,R0130,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0780,R0130,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0781,R0131,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0782,R0131,Electronics,Yes,Yes,Yes,No,No,Warning
+C0783,R0131,Automotive,Yes,Yes,Yes,No,No,Warning
+C0784,R0131,Food,Yes,No,Yes,Yes,No,Warning
+C0785,R0131,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0786,R0131,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0787,R0132,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0788,R0132,Electronics,Yes,Yes,Yes,No,No,Warning
+C0789,R0132,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0790,R0132,Food,Yes,Yes,Yes,Yes,No,Valid
+C0791,R0132,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0792,R0132,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0793,R0133,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0794,R0133,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0795,R0133,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0796,R0133,Food,Yes,Yes,Yes,Yes,No,Valid
+C0797,R0133,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0798,R0133,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0799,R0134,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0800,R0134,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0801,R0134,Automotive,Yes,Yes,No,Yes,No,Warning
+C0802,R0134,Food,Yes,Yes,Yes,Yes,No,Valid
+C0803,R0134,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0804,R0134,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0805,R0135,General Cargo,Yes,Yes,Yes,No,No,Warning
+C0806,R0135,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0807,R0135,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0808,R0135,Food,Yes,Yes,Yes,Yes,No,Valid
+C0809,R0135,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0810,R0135,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0811,R0136,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0812,R0136,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0813,R0136,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0814,R0136,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C0815,R0136,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0816,R0136,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0817,R0137,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0818,R0137,Electronics,Yes,Yes,Yes,No,No,Warning
+C0819,R0137,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0820,R0137,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C0821,R0137,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0822,R0137,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C0823,R0138,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0824,R0138,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0825,R0138,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0826,R0138,Food,Yes,Yes,Yes,Yes,No,Valid
+C0827,R0138,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0828,R0138,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C0829,R0139,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0830,R0139,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0831,R0139,Automotive,Yes,Yes,No,Yes,No,Warning
+C0832,R0139,Food,Yes,Yes,Yes,Yes,No,Valid
+C0833,R0139,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0834,R0139,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0835,R0140,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0836,R0140,Electronics,Yes,Yes,No,Yes,No,Warning
+C0837,R0140,Automotive,Yes,Yes,No,Yes,No,Warning
+C0838,R0140,Food,Yes,Yes,Yes,No,No,Warning
+C0839,R0140,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C0840,R0140,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C0841,R0141,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0842,R0141,Electronics,Yes,No,Yes,Yes,No,Warning
+C0843,R0141,Automotive,Yes,Yes,No,Yes,No,Warning
+C0844,R0141,Food,Yes,Yes,No,Yes,No,Warning
+C0845,R0141,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0846,R0141,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0847,R0142,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0848,R0142,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0849,R0142,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0850,R0142,Food,Yes,Yes,Yes,Yes,No,Valid
+C0851,R0142,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0852,R0142,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0853,R0143,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0854,R0143,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0855,R0143,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0856,R0143,Food,Yes,Yes,Yes,Yes,No,Valid
+C0857,R0143,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0858,R0143,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0859,R0144,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0860,R0144,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0861,R0144,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0862,R0144,Food,Yes,Yes,Yes,No,No,Warning
+C0863,R0144,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0864,R0144,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0865,R0145,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0866,R0145,Electronics,Yes,Yes,No,No,Yes,Restricted
+C0867,R0145,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0868,R0145,Food,Yes,Yes,No,No,No,Warning
+C0869,R0145,Chemicals,Yes,No,Yes,No,No,Warning
+C0870,R0145,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0871,R0146,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0872,R0146,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0873,R0146,Automotive,Yes,Yes,Yes,No,No,Warning
+C0874,R0146,Food,Yes,Yes,Yes,Yes,No,Valid
+C0875,R0146,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0876,R0146,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0877,R0147,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0878,R0147,Electronics,Yes,Yes,No,Yes,No,Warning
+C0879,R0147,Automotive,Yes,Yes,No,No,No,Warning
+C0880,R0147,Food,Yes,Yes,Yes,Yes,No,Valid
+C0881,R0147,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C0882,R0147,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C0883,R0148,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0884,R0148,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0885,R0148,Automotive,Yes,Yes,Yes,No,No,Warning
+C0886,R0148,Food,Yes,Yes,Yes,Yes,No,Valid
+C0887,R0148,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0888,R0148,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0889,R0149,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0890,R0149,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0891,R0149,Automotive,Yes,Yes,Yes,No,No,Warning
+C0892,R0149,Food,Yes,Yes,Yes,Yes,No,Valid
+C0893,R0149,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0894,R0149,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0895,R0150,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0896,R0150,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0897,R0150,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0898,R0150,Food,Yes,Yes,Yes,No,No,Warning
+C0899,R0150,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0900,R0150,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0901,R0151,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0902,R0151,Electronics,Yes,Yes,No,Yes,No,Warning
+C0903,R0151,Automotive,Yes,Yes,No,Yes,No,Warning
+C0904,R0151,Food,Yes,Yes,Yes,Yes,No,Valid
+C0905,R0151,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0906,R0151,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0907,R0152,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0908,R0152,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0909,R0152,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0910,R0152,Food,Yes,Yes,Yes,No,No,Warning
+C0911,R0152,Chemicals,Yes,Yes,No,No,No,Warning
+C0912,R0152,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0913,R0153,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0914,R0153,Electronics,Yes,Yes,Yes,No,No,Warning
+C0915,R0153,Automotive,Yes,Yes,No,Yes,No,Warning
+C0916,R0153,Food,Yes,Yes,Yes,Yes,No,Valid
+C0917,R0153,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0918,R0153,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0919,R0154,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0920,R0154,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0921,R0154,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0922,R0154,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C0923,R0154,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C0924,R0154,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0925,R0155,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0926,R0155,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0927,R0155,Automotive,Yes,No,Yes,No,No,Warning
+C0928,R0155,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C0929,R0155,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0930,R0155,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0931,R0156,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0932,R0156,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0933,R0156,Automotive,Yes,Yes,Yes,No,No,Warning
+C0934,R0156,Food,Yes,Yes,Yes,Yes,No,Valid
+C0935,R0156,Chemicals,Yes,Yes,Yes,No,No,Warning
+C0936,R0156,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0937,R0157,General Cargo,Yes,Yes,No,Yes,No,Warning
+C0938,R0157,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0939,R0157,Automotive,Yes,Yes,Yes,No,No,Warning
+C0940,R0157,Food,Yes,No,No,Yes,Yes,Restricted
+C0941,R0157,Chemicals,Yes,No,Yes,Yes,No,Warning
+C0942,R0157,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0943,R0158,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0944,R0158,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0945,R0158,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0946,R0158,Food,Yes,Yes,Yes,Yes,No,Valid
+C0947,R0158,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0948,R0158,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0949,R0159,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0950,R0159,Electronics,Yes,No,Yes,Yes,No,Warning
+C0951,R0159,Automotive,Yes,Yes,Yes,No,No,Warning
+C0952,R0159,Food,Yes,Yes,Yes,Yes,No,Valid
+C0953,R0159,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0954,R0159,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0955,R0160,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0956,R0160,Electronics,Yes,Yes,Yes,No,No,Warning
+C0957,R0160,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0958,R0160,Food,Yes,Yes,Yes,Yes,No,Valid
+C0959,R0160,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0960,R0160,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0961,R0161,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0962,R0161,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0963,R0161,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0964,R0161,Food,Yes,Yes,Yes,Yes,No,Valid
+C0965,R0161,Chemicals,Yes,Yes,No,Yes,No,Warning
+C0966,R0161,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0967,R0162,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0968,R0162,Electronics,Yes,Yes,Yes,No,No,Warning
+C0969,R0162,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0970,R0162,Food,Yes,Yes,Yes,Yes,No,Valid
+C0971,R0162,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0972,R0162,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0973,R0163,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0974,R0163,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0975,R0163,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0976,R0163,Food,Yes,Yes,Yes,Yes,No,Valid
+C0977,R0163,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C0978,R0163,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0979,R0164,General Cargo,Yes,Yes,Yes,No,No,Warning
+C0980,R0164,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0981,R0164,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0982,R0164,Food,Yes,Yes,Yes,Yes,No,Valid
+C0983,R0164,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0984,R0164,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C0985,R0165,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C0986,R0165,Electronics,Yes,Yes,Yes,No,No,Warning
+C0987,R0165,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0988,R0165,Food,Yes,Yes,Yes,Yes,No,Valid
+C0989,R0165,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0990,R0165,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C0991,R0166,General Cargo,Yes,No,Yes,Yes,No,Warning
+C0992,R0166,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0993,R0166,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C0994,R0166,Food,Yes,Yes,Yes,Yes,No,Valid
+C0995,R0166,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C0996,R0166,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C0997,R0167,General Cargo,Yes,Yes,No,No,No,Warning
+C0998,R0167,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C0999,R0167,Automotive,Yes,Yes,No,Yes,No,Warning
+C1000,R0167,Food,Yes,Yes,Yes,Yes,No,Valid
+C1001,R0167,Chemicals,Yes,No,No,No,No,Warning
+C1002,R0167,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1003,R0168,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1004,R0168,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1005,R0168,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1006,R0168,Food,Yes,Yes,Yes,Yes,No,Valid
+C1007,R0168,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1008,R0168,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C1009,R0169,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1010,R0169,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1011,R0169,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1012,R0169,Food,Yes,Yes,Yes,Yes,No,Valid
+C1013,R0169,Chemicals,Yes,Yes,No,No,No,Warning
+C1014,R0169,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1015,R0170,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1016,R0170,Electronics,Yes,Yes,No,Yes,No,Warning
+C1017,R0170,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1018,R0170,Food,Yes,No,Yes,No,No,Warning
+C1019,R0170,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1020,R0170,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1021,R0171,General Cargo,Yes,Yes,No,Yes,No,Warning
+C1022,R0171,Electronics,Yes,Yes,No,Yes,No,Warning
+C1023,R0171,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1024,R0171,Food,Yes,No,Yes,No,No,Warning
+C1025,R0171,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1026,R0171,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C1027,R0172,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1028,R0172,Electronics,Yes,Yes,No,Yes,No,Warning
+C1029,R0172,Automotive,Yes,Yes,Yes,No,No,Warning
+C1030,R0172,Food,Yes,No,Yes,No,No,Warning
+C1031,R0172,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1032,R0172,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1033,R0173,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1034,R0173,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1035,R0173,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1036,R0173,Food,Yes,Yes,Yes,Yes,No,Valid
+C1037,R0173,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1038,R0173,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1039,R0174,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1040,R0174,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1041,R0174,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1042,R0174,Food,Yes,Yes,No,No,No,Warning
+C1043,R0174,Chemicals,Yes,No,Yes,Yes,Yes,Restricted
+C1044,R0174,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C1045,R0175,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1046,R0175,Electronics,Yes,Yes,Yes,No,No,Warning
+C1047,R0175,Automotive,Yes,Yes,Yes,No,No,Warning
+C1048,R0175,Food,Yes,No,Yes,No,No,Warning
+C1049,R0175,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1050,R0175,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C1051,R0176,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1052,R0176,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1053,R0176,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1054,R0176,Food,Yes,Yes,Yes,No,No,Warning
+C1055,R0176,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1056,R0176,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1057,R0177,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1058,R0177,Electronics,Yes,No,Yes,No,No,Warning
+C1059,R0177,Automotive,Yes,No,Yes,Yes,No,Warning
+C1060,R0177,Food,Yes,Yes,Yes,Yes,No,Valid
+C1061,R0177,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1062,R0177,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1063,R0178,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1064,R0178,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1065,R0178,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1066,R0178,Food,Yes,Yes,Yes,Yes,No,Valid
+C1067,R0178,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1068,R0178,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1069,R0179,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1070,R0179,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1071,R0179,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1072,R0179,Food,Yes,Yes,No,Yes,No,Warning
+C1073,R0179,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1074,R0179,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1075,R0180,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1076,R0180,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1077,R0180,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1078,R0180,Food,Yes,Yes,Yes,Yes,No,Valid
+C1079,R0180,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1080,R0180,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1081,R0181,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1082,R0181,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1083,R0181,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1084,R0181,Food,Yes,Yes,Yes,Yes,No,Valid
+C1085,R0181,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1086,R0181,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1087,R0182,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1088,R0182,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1089,R0182,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1090,R0182,Food,Yes,Yes,No,Yes,No,Warning
+C1091,R0182,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1092,R0182,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1093,R0183,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1094,R0183,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1095,R0183,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1096,R0183,Food,Yes,Yes,Yes,Yes,No,Valid
+C1097,R0183,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1098,R0183,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1099,R0184,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1100,R0184,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1101,R0184,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1102,R0184,Food,Yes,Yes,Yes,Yes,No,Valid
+C1103,R0184,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1104,R0184,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1105,R0185,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1106,R0185,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1107,R0185,Automotive,Yes,Yes,No,Yes,No,Warning
+C1108,R0185,Food,Yes,Yes,No,No,No,Warning
+C1109,R0185,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1110,R0185,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1111,R0186,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1112,R0186,Electronics,Yes,Yes,No,Yes,No,Warning
+C1113,R0186,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1114,R0186,Food,Yes,No,Yes,Yes,No,Warning
+C1115,R0186,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1116,R0186,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1117,R0187,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1118,R0187,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1119,R0187,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1120,R0187,Food,Yes,No,Yes,Yes,No,Warning
+C1121,R0187,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1122,R0187,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C1123,R0188,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1124,R0188,Electronics,Yes,Yes,Yes,No,No,Warning
+C1125,R0188,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1126,R0188,Food,Yes,Yes,Yes,No,No,Warning
+C1127,R0188,Chemicals,Yes,No,No,Yes,No,Warning
+C1128,R0188,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1129,R0189,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1130,R0189,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1131,R0189,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1132,R0189,Food,Yes,Yes,Yes,Yes,No,Valid
+C1133,R0189,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1134,R0189,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1135,R0190,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1136,R0190,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1137,R0190,Automotive,Yes,No,Yes,Yes,No,Warning
+C1138,R0190,Food,Yes,Yes,Yes,Yes,No,Valid
+C1139,R0190,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1140,R0190,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1141,R0191,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1142,R0191,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1143,R0191,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1144,R0191,Food,Yes,Yes,Yes,Yes,No,Valid
+C1145,R0191,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1146,R0191,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1147,R0192,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1148,R0192,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1149,R0192,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1150,R0192,Food,Yes,Yes,No,No,No,Warning
+C1151,R0192,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1152,R0192,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1153,R0193,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1154,R0193,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1155,R0193,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1156,R0193,Food,Yes,No,Yes,No,No,Warning
+C1157,R0193,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1158,R0193,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1159,R0194,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1160,R0194,Electronics,Yes,Yes,No,Yes,No,Warning
+C1161,R0194,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1162,R0194,Food,Yes,Yes,Yes,No,No,Warning
+C1163,R0194,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1164,R0194,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1165,R0195,General Cargo,Yes,No,Yes,Yes,No,Warning
+C1166,R0195,Electronics,Yes,Yes,Yes,No,No,Warning
+C1167,R0195,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1168,R0195,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C1169,R0195,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1170,R0195,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1171,R0196,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1172,R0196,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1173,R0196,Automotive,Yes,Yes,No,Yes,No,Warning
+C1174,R0196,Food,Yes,Yes,Yes,Yes,No,Valid
+C1175,R0196,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1176,R0196,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1177,R0197,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1178,R0197,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1179,R0197,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1180,R0197,Food,Yes,Yes,Yes,Yes,No,Valid
+C1181,R0197,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C1182,R0197,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1183,R0198,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1184,R0198,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1185,R0198,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1186,R0198,Food,Yes,No,Yes,Yes,No,Warning
+C1187,R0198,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1188,R0198,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1189,R0199,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1190,R0199,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1191,R0199,Automotive,Yes,Yes,Yes,No,No,Warning
+C1192,R0199,Food,Yes,Yes,Yes,Yes,No,Valid
+C1193,R0199,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1194,R0199,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1195,R0200,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1196,R0200,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1197,R0200,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1198,R0200,Food,Yes,Yes,No,Yes,No,Warning
+C1199,R0200,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1200,R0200,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1201,R0201,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1202,R0201,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1203,R0201,Automotive,Yes,Yes,No,Yes,No,Warning
+C1204,R0201,Food,Yes,Yes,Yes,Yes,No,Valid
+C1205,R0201,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1206,R0201,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1207,R0202,General Cargo,Yes,No,Yes,Yes,No,Warning
+C1208,R0202,Electronics,Yes,Yes,No,Yes,No,Warning
+C1209,R0202,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1210,R0202,Food,Yes,Yes,Yes,Yes,No,Valid
+C1211,R0202,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1212,R0202,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1213,R0203,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1214,R0203,Electronics,Yes,Yes,No,Yes,No,Warning
+C1215,R0203,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1216,R0203,Food,Yes,Yes,Yes,Yes,No,Valid
+C1217,R0203,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1218,R0203,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1219,R0204,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1220,R0204,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1221,R0204,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1222,R0204,Food,Yes,Yes,Yes,Yes,No,Valid
+C1223,R0204,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1224,R0204,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1225,R0205,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1226,R0205,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1227,R0205,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1228,R0205,Food,Yes,Yes,Yes,Yes,No,Valid
+C1229,R0205,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1230,R0205,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1231,R0206,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1232,R0206,Electronics,Yes,No,Yes,No,No,Warning
+C1233,R0206,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1234,R0206,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C1235,R0206,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1236,R0206,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1237,R0207,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1238,R0207,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1239,R0207,Automotive,Yes,Yes,No,No,No,Warning
+C1240,R0207,Food,Yes,Yes,Yes,Yes,No,Valid
+C1241,R0207,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1242,R0207,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1243,R0208,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1244,R0208,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1245,R0208,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1246,R0208,Food,Yes,Yes,Yes,No,No,Warning
+C1247,R0208,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1248,R0208,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1249,R0209,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1250,R0209,Electronics,Yes,Yes,Yes,No,No,Warning
+C1251,R0209,Automotive,Yes,Yes,Yes,No,No,Warning
+C1252,R0209,Food,Yes,Yes,Yes,Yes,No,Valid
+C1253,R0209,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1254,R0209,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1255,R0210,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1256,R0210,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1257,R0210,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1258,R0210,Food,Yes,Yes,Yes,Yes,No,Valid
+C1259,R0210,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1260,R0210,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1261,R0211,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1262,R0211,Electronics,Yes,Yes,Yes,No,No,Warning
+C1263,R0211,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1264,R0211,Food,Yes,Yes,Yes,Yes,No,Valid
+C1265,R0211,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1266,R0211,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1267,R0212,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1268,R0212,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1269,R0212,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1270,R0212,Food,Yes,Yes,Yes,Yes,No,Valid
+C1271,R0212,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1272,R0212,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1273,R0213,General Cargo,Yes,Yes,No,Yes,No,Warning
+C1274,R0213,Electronics,Yes,No,Yes,Yes,No,Warning
+C1275,R0213,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1276,R0213,Food,Yes,Yes,Yes,Yes,No,Valid
+C1277,R0213,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1278,R0213,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1279,R0214,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1280,R0214,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1281,R0214,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1282,R0214,Food,Yes,Yes,Yes,Yes,No,Valid
+C1283,R0214,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1284,R0214,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1285,R0215,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1286,R0215,Electronics,Yes,Yes,Yes,No,No,Warning
+C1287,R0215,Automotive,Yes,Yes,No,Yes,No,Warning
+C1288,R0215,Food,Yes,Yes,Yes,Yes,No,Valid
+C1289,R0215,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1290,R0215,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1291,R0216,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1292,R0216,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1293,R0216,Automotive,Yes,Yes,Yes,No,No,Warning
+C1294,R0216,Food,Yes,Yes,Yes,Yes,No,Valid
+C1295,R0216,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1296,R0216,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1297,R0217,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1298,R0217,Electronics,Yes,Yes,No,Yes,No,Warning
+C1299,R0217,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1300,R0217,Food,Yes,Yes,Yes,Yes,No,Valid
+C1301,R0217,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1302,R0217,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1303,R0218,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1304,R0218,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C1305,R0218,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1306,R0218,Food,Yes,Yes,Yes,Yes,No,Valid
+C1307,R0218,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1308,R0218,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1309,R0219,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1310,R0219,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1311,R0219,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1312,R0219,Food,Yes,Yes,Yes,No,Yes,Restricted
+C1313,R0219,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1314,R0219,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1315,R0220,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1316,R0220,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1317,R0220,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1318,R0220,Food,Yes,Yes,Yes,No,No,Warning
+C1319,R0220,Chemicals,Yes,No,No,Yes,No,Warning
+C1320,R0220,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1321,R0221,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1322,R0221,Electronics,Yes,Yes,Yes,No,No,Warning
+C1323,R0221,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1324,R0221,Food,Yes,Yes,No,Yes,Yes,Restricted
+C1325,R0221,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1326,R0221,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1327,R0222,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1328,R0222,Electronics,Yes,Yes,Yes,No,No,Warning
+C1329,R0222,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1330,R0222,Food,Yes,Yes,Yes,Yes,No,Valid
+C1331,R0222,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1332,R0222,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1333,R0223,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1334,R0223,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1335,R0223,Automotive,Yes,Yes,No,Yes,No,Warning
+C1336,R0223,Food,Yes,Yes,No,Yes,No,Warning
+C1337,R0223,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1338,R0223,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1339,R0224,General Cargo,Yes,Yes,No,Yes,No,Warning
+C1340,R0224,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1341,R0224,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1342,R0224,Food,Yes,Yes,Yes,Yes,No,Valid
+C1343,R0224,Chemicals,Yes,Yes,No,No,No,Warning
+C1344,R0224,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1345,R0225,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1346,R0225,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1347,R0225,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1348,R0225,Food,Yes,Yes,Yes,No,No,Warning
+C1349,R0225,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1350,R0225,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1351,R0226,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1352,R0226,Electronics,Yes,Yes,No,Yes,No,Warning
+C1353,R0226,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1354,R0226,Food,Yes,No,Yes,Yes,No,Warning
+C1355,R0226,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1356,R0226,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1357,R0227,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1358,R0227,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1359,R0227,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1360,R0227,Food,Yes,Yes,Yes,Yes,No,Valid
+C1361,R0227,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1362,R0227,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1363,R0228,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1364,R0228,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1365,R0228,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1366,R0228,Food,Yes,Yes,Yes,Yes,No,Valid
+C1367,R0228,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1368,R0228,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1369,R0229,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1370,R0229,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1371,R0229,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1372,R0229,Food,Yes,No,Yes,Yes,No,Warning
+C1373,R0229,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1374,R0229,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1375,R0230,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1376,R0230,Electronics,Yes,Yes,No,Yes,No,Warning
+C1377,R0230,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1378,R0230,Food,Yes,Yes,Yes,Yes,No,Valid
+C1379,R0230,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C1380,R0230,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C1381,R0231,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1382,R0231,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1383,R0231,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1384,R0231,Food,Yes,Yes,No,No,No,Warning
+C1385,R0231,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1386,R0231,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1387,R0232,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1388,R0232,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1389,R0232,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1390,R0232,Food,Yes,Yes,Yes,Yes,No,Valid
+C1391,R0232,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1392,R0232,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1393,R0233,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1394,R0233,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1395,R0233,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1396,R0233,Food,Yes,Yes,Yes,Yes,No,Valid
+C1397,R0233,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1398,R0233,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1399,R0234,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1400,R0234,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1401,R0234,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1402,R0234,Food,Yes,Yes,Yes,No,No,Warning
+C1403,R0234,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1404,R0234,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1405,R0235,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1406,R0235,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1407,R0235,Automotive,Yes,Yes,Yes,No,No,Warning
+C1408,R0235,Food,Yes,Yes,Yes,Yes,No,Valid
+C1409,R0235,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1410,R0235,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1411,R0236,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1412,R0236,Electronics,Yes,Yes,No,Yes,No,Warning
+C1413,R0236,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1414,R0236,Food,Yes,Yes,Yes,No,No,Warning
+C1415,R0236,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1416,R0236,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1417,R0237,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1418,R0237,Electronics,Yes,No,Yes,Yes,No,Warning
+C1419,R0237,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1420,R0237,Food,Yes,Yes,Yes,No,No,Warning
+C1421,R0237,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1422,R0237,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1423,R0238,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1424,R0238,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1425,R0238,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1426,R0238,Food,Yes,No,Yes,No,No,Warning
+C1427,R0238,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1428,R0238,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1429,R0239,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1430,R0239,Electronics,Yes,No,Yes,Yes,No,Warning
+C1431,R0239,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1432,R0239,Food,Yes,Yes,Yes,Yes,No,Valid
+C1433,R0239,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1434,R0239,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1435,R0240,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1436,R0240,Electronics,Yes,Yes,Yes,No,No,Warning
+C1437,R0240,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1438,R0240,Food,Yes,Yes,Yes,Yes,No,Valid
+C1439,R0240,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1440,R0240,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1441,R0241,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1442,R0241,Electronics,Yes,Yes,Yes,No,No,Warning
+C1443,R0241,Automotive,Yes,No,Yes,Yes,No,Warning
+C1444,R0241,Food,Yes,Yes,Yes,No,No,Warning
+C1445,R0241,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1446,R0241,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C1447,R0242,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1448,R0242,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1449,R0242,Automotive,Yes,No,Yes,Yes,No,Warning
+C1450,R0242,Food,Yes,Yes,Yes,Yes,No,Valid
+C1451,R0242,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1452,R0242,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1453,R0243,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1454,R0243,Electronics,Yes,Yes,Yes,No,No,Warning
+C1455,R0243,Automotive,Yes,Yes,No,Yes,No,Warning
+C1456,R0243,Food,Yes,No,Yes,Yes,No,Warning
+C1457,R0243,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1458,R0243,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1459,R0244,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1460,R0244,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1461,R0244,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1462,R0244,Food,Yes,Yes,Yes,Yes,No,Valid
+C1463,R0244,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1464,R0244,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1465,R0245,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1466,R0245,Electronics,Yes,No,Yes,Yes,No,Warning
+C1467,R0245,Automotive,Yes,Yes,Yes,No,No,Warning
+C1468,R0245,Food,Yes,No,Yes,Yes,No,Warning
+C1469,R0245,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1470,R0245,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1471,R0246,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1472,R0246,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1473,R0246,Automotive,Yes,Yes,Yes,No,No,Warning
+C1474,R0246,Food,Yes,Yes,Yes,Yes,No,Valid
+C1475,R0246,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1476,R0246,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1477,R0247,General Cargo,Yes,No,No,Yes,No,Warning
+C1478,R0247,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1479,R0247,Automotive,Yes,Yes,Yes,No,No,Warning
+C1480,R0247,Food,Yes,Yes,No,Yes,No,Warning
+C1481,R0247,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1482,R0247,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1483,R0248,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1484,R0248,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1485,R0248,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1486,R0248,Food,Yes,Yes,Yes,Yes,No,Valid
+C1487,R0248,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1488,R0248,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1489,R0249,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1490,R0249,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1491,R0249,Automotive,Yes,Yes,No,Yes,No,Warning
+C1492,R0249,Food,Yes,Yes,Yes,Yes,No,Valid
+C1493,R0249,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1494,R0249,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1495,R0250,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1496,R0250,Electronics,Yes,No,Yes,Yes,No,Warning
+C1497,R0250,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1498,R0250,Food,Yes,Yes,Yes,Yes,No,Valid
+C1499,R0250,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1500,R0250,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1501,R0251,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1502,R0251,Electronics,Yes,Yes,Yes,No,No,Warning
+C1503,R0251,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1504,R0251,Food,Yes,Yes,Yes,Yes,No,Valid
+C1505,R0251,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1506,R0251,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1507,R0252,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1508,R0252,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1509,R0252,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1510,R0252,Food,Yes,Yes,Yes,Yes,No,Valid
+C1511,R0252,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1512,R0252,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1513,R0253,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1514,R0253,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1515,R0253,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1516,R0253,Food,Yes,Yes,Yes,Yes,No,Valid
+C1517,R0253,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1518,R0253,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1519,R0254,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1520,R0254,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C1521,R0254,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1522,R0254,Food,Yes,Yes,No,Yes,No,Warning
+C1523,R0254,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1524,R0254,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1525,R0255,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1526,R0255,Electronics,Yes,Yes,No,Yes,No,Warning
+C1527,R0255,Automotive,Yes,Yes,No,Yes,No,Warning
+C1528,R0255,Food,Yes,Yes,Yes,Yes,No,Valid
+C1529,R0255,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1530,R0255,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1531,R0256,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1532,R0256,Electronics,Yes,No,Yes,Yes,No,Warning
+C1533,R0256,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1534,R0256,Food,Yes,Yes,Yes,Yes,No,Valid
+C1535,R0256,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1536,R0256,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1537,R0257,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1538,R0257,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1539,R0257,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1540,R0257,Food,Yes,Yes,No,Yes,No,Warning
+C1541,R0257,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1542,R0257,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1543,R0258,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1544,R0258,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1545,R0258,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1546,R0258,Food,Yes,Yes,Yes,Yes,No,Valid
+C1547,R0258,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1548,R0258,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1549,R0259,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1550,R0259,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1551,R0259,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1552,R0259,Food,Yes,No,Yes,Yes,No,Warning
+C1553,R0259,Chemicals,Yes,Yes,No,No,Yes,Restricted
+C1554,R0259,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1555,R0260,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1556,R0260,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1557,R0260,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1558,R0260,Food,Yes,Yes,No,No,No,Warning
+C1559,R0260,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1560,R0260,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1561,R0261,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1562,R0261,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1563,R0261,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1564,R0261,Food,Yes,Yes,No,No,No,Warning
+C1565,R0261,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1566,R0261,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C1567,R0262,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1568,R0262,Electronics,Yes,No,Yes,Yes,No,Warning
+C1569,R0262,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1570,R0262,Food,Yes,Yes,No,No,No,Warning
+C1571,R0262,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1572,R0262,Pharmaceuticals,Yes,No,No,No,Yes,Restricted
+C1573,R0263,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1574,R0263,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1575,R0263,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1576,R0263,Food,Yes,Yes,No,No,No,Warning
+C1577,R0263,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1578,R0263,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C1579,R0264,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1580,R0264,Electronics,Yes,Yes,No,Yes,No,Warning
+C1581,R0264,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1582,R0264,Food,Yes,Yes,Yes,Yes,No,Valid
+C1583,R0264,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1584,R0264,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1585,R0265,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1586,R0265,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1587,R0265,Automotive,Yes,No,Yes,No,No,Warning
+C1588,R0265,Food,Yes,Yes,No,Yes,Yes,Restricted
+C1589,R0265,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1590,R0265,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C1591,R0266,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1592,R0266,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1593,R0266,Automotive,Yes,Yes,No,Yes,No,Warning
+C1594,R0266,Food,Yes,Yes,No,Yes,No,Warning
+C1595,R0266,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1596,R0266,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C1597,R0267,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1598,R0267,Electronics,Yes,Yes,Yes,No,No,Warning
+C1599,R0267,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1600,R0267,Food,Yes,Yes,Yes,Yes,No,Valid
+C1601,R0267,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1602,R0267,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1603,R0268,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1604,R0268,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1605,R0268,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1606,R0268,Food,Yes,No,Yes,Yes,No,Warning
+C1607,R0268,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1608,R0268,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1609,R0269,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1610,R0269,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1611,R0269,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1612,R0269,Food,Yes,Yes,Yes,Yes,No,Valid
+C1613,R0269,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1614,R0269,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1615,R0270,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1616,R0270,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1617,R0270,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1618,R0270,Food,Yes,Yes,Yes,Yes,No,Valid
+C1619,R0270,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1620,R0270,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1621,R0271,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1622,R0271,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1623,R0271,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1624,R0271,Food,Yes,Yes,No,Yes,No,Warning
+C1625,R0271,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1626,R0271,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1627,R0272,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1628,R0272,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1629,R0272,Automotive,Yes,Yes,Yes,Yes,Yes,Restricted
+C1630,R0272,Food,Yes,Yes,Yes,Yes,No,Valid
+C1631,R0272,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1632,R0272,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1633,R0273,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1634,R0273,Electronics,Yes,Yes,Yes,No,No,Warning
+C1635,R0273,Automotive,Yes,Yes,No,Yes,No,Warning
+C1636,R0273,Food,Yes,Yes,Yes,Yes,No,Valid
+C1637,R0273,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1638,R0273,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1639,R0274,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1640,R0274,Electronics,Yes,No,Yes,Yes,No,Warning
+C1641,R0274,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1642,R0274,Food,Yes,Yes,Yes,Yes,No,Valid
+C1643,R0274,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1644,R0274,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1645,R0275,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1646,R0275,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1647,R0275,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1648,R0275,Food,Yes,Yes,Yes,Yes,No,Valid
+C1649,R0275,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1650,R0275,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1651,R0276,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1652,R0276,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1653,R0276,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1654,R0276,Food,Yes,Yes,Yes,Yes,No,Valid
+C1655,R0276,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1656,R0276,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1657,R0277,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1658,R0277,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1659,R0277,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1660,R0277,Food,Yes,Yes,Yes,Yes,No,Valid
+C1661,R0277,Chemicals,Yes,Yes,No,No,No,Warning
+C1662,R0277,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C1663,R0278,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1664,R0278,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1665,R0278,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1666,R0278,Food,Yes,Yes,Yes,Yes,No,Valid
+C1667,R0278,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1668,R0278,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1669,R0279,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1670,R0279,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1671,R0279,Automotive,Yes,Yes,No,Yes,No,Warning
+C1672,R0279,Food,Yes,No,Yes,Yes,No,Warning
+C1673,R0279,Chemicals,Yes,Yes,No,No,No,Warning
+C1674,R0279,Pharmaceuticals,Yes,No,Yes,No,Yes,Restricted
+C1675,R0280,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1676,R0280,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1677,R0280,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1678,R0280,Food,Yes,Yes,Yes,Yes,No,Valid
+C1679,R0280,Chemicals,Yes,Yes,No,No,Yes,Restricted
+C1680,R0280,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1681,R0281,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1682,R0281,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1683,R0281,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1684,R0281,Food,Yes,Yes,Yes,Yes,No,Valid
+C1685,R0281,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1686,R0281,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1687,R0282,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1688,R0282,Electronics,Yes,Yes,No,Yes,No,Warning
+C1689,R0282,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1690,R0282,Food,Yes,Yes,Yes,Yes,No,Valid
+C1691,R0282,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1692,R0282,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C1693,R0283,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1694,R0283,Electronics,Yes,Yes,Yes,No,No,Warning
+C1695,R0283,Automotive,Yes,Yes,Yes,No,No,Warning
+C1696,R0283,Food,Yes,Yes,Yes,Yes,No,Valid
+C1697,R0283,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1698,R0283,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1699,R0284,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1700,R0284,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1701,R0284,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1702,R0284,Food,Yes,Yes,Yes,Yes,No,Valid
+C1703,R0284,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1704,R0284,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1705,R0285,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1706,R0285,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1707,R0285,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1708,R0285,Food,Yes,Yes,Yes,Yes,No,Valid
+C1709,R0285,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1710,R0285,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1711,R0286,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1712,R0286,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1713,R0286,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1714,R0286,Food,Yes,Yes,Yes,No,No,Warning
+C1715,R0286,Chemicals,Yes,No,Yes,No,No,Warning
+C1716,R0286,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1717,R0287,General Cargo,Yes,Yes,No,Yes,No,Warning
+C1718,R0287,Electronics,Yes,No,Yes,Yes,No,Warning
+C1719,R0287,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1720,R0287,Food,Yes,Yes,Yes,Yes,No,Valid
+C1721,R0287,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1722,R0287,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1723,R0288,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1724,R0288,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1725,R0288,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1726,R0288,Food,Yes,Yes,Yes,No,No,Warning
+C1727,R0288,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1728,R0288,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1729,R0289,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1730,R0289,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1731,R0289,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1732,R0289,Food,Yes,Yes,Yes,Yes,No,Valid
+C1733,R0289,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1734,R0289,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C1735,R0290,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1736,R0290,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1737,R0290,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1738,R0290,Food,Yes,Yes,Yes,Yes,No,Valid
+C1739,R0290,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1740,R0290,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1741,R0291,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1742,R0291,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1743,R0291,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1744,R0291,Food,Yes,Yes,Yes,Yes,No,Valid
+C1745,R0291,Chemicals,Yes,Yes,No,No,Yes,Restricted
+C1746,R0291,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1747,R0292,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1748,R0292,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1749,R0292,Automotive,Yes,Yes,No,Yes,No,Warning
+C1750,R0292,Food,Yes,Yes,Yes,Yes,No,Valid
+C1751,R0292,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1752,R0292,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1753,R0293,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1754,R0293,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1755,R0293,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1756,R0293,Food,Yes,Yes,Yes,No,No,Warning
+C1757,R0293,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1758,R0293,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1759,R0294,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1760,R0294,Electronics,Yes,Yes,No,Yes,No,Warning
+C1761,R0294,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1762,R0294,Food,Yes,Yes,Yes,Yes,No,Valid
+C1763,R0294,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1764,R0294,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1765,R0295,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1766,R0295,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1767,R0295,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1768,R0295,Food,Yes,Yes,Yes,Yes,No,Valid
+C1769,R0295,Chemicals,Yes,No,Yes,Yes,Yes,Restricted
+C1770,R0295,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1771,R0296,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1772,R0296,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1773,R0296,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1774,R0296,Food,Yes,Yes,Yes,Yes,No,Valid
+C1775,R0296,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1776,R0296,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1777,R0297,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1778,R0297,Electronics,Yes,Yes,Yes,No,No,Warning
+C1779,R0297,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1780,R0297,Food,Yes,Yes,No,No,No,Warning
+C1781,R0297,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1782,R0297,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C1783,R0298,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1784,R0298,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1785,R0298,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1786,R0298,Food,Yes,Yes,Yes,No,No,Warning
+C1787,R0298,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1788,R0298,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1789,R0299,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1790,R0299,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1791,R0299,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1792,R0299,Food,Yes,Yes,Yes,No,No,Warning
+C1793,R0299,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1794,R0299,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1795,R0300,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1796,R0300,Electronics,Yes,Yes,Yes,No,No,Warning
+C1797,R0300,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1798,R0300,Food,Yes,Yes,No,Yes,No,Warning
+C1799,R0300,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1800,R0300,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1801,R0301,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1802,R0301,Electronics,Yes,Yes,Yes,No,No,Warning
+C1803,R0301,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1804,R0301,Food,Yes,No,Yes,Yes,No,Warning
+C1805,R0301,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1806,R0301,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1807,R0302,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1808,R0302,Electronics,Yes,Yes,No,Yes,No,Warning
+C1809,R0302,Automotive,Yes,Yes,Yes,No,No,Warning
+C1810,R0302,Food,Yes,Yes,Yes,No,No,Warning
+C1811,R0302,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1812,R0302,Pharmaceuticals,Yes,Yes,No,No,Yes,Restricted
+C1813,R0303,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1814,R0303,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1815,R0303,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1816,R0303,Food,Yes,No,Yes,Yes,Yes,Restricted
+C1817,R0303,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1818,R0303,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C1819,R0304,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1820,R0304,Electronics,Yes,Yes,Yes,No,No,Warning
+C1821,R0304,Automotive,Yes,Yes,No,Yes,No,Warning
+C1822,R0304,Food,Yes,Yes,Yes,Yes,No,Valid
+C1823,R0304,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1824,R0304,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1825,R0305,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1826,R0305,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1827,R0305,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1828,R0305,Food,Yes,Yes,No,Yes,No,Warning
+C1829,R0305,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1830,R0305,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C1831,R0306,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1832,R0306,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1833,R0306,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1834,R0306,Food,Yes,Yes,Yes,Yes,No,Valid
+C1835,R0306,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1836,R0306,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1837,R0307,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1838,R0307,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1839,R0307,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1840,R0307,Food,Yes,Yes,Yes,Yes,No,Valid
+C1841,R0307,Chemicals,Yes,No,Yes,Yes,No,Warning
+C1842,R0307,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1843,R0308,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1844,R0308,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1845,R0308,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1846,R0308,Food,Yes,Yes,Yes,Yes,No,Valid
+C1847,R0308,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1848,R0308,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1849,R0309,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1850,R0309,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1851,R0309,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1852,R0309,Food,Yes,Yes,Yes,Yes,No,Valid
+C1853,R0309,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1854,R0309,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1855,R0310,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1856,R0310,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1857,R0310,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1858,R0310,Food,Yes,Yes,Yes,No,Yes,Restricted
+C1859,R0310,Chemicals,Yes,Yes,No,Yes,Yes,Restricted
+C1860,R0310,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1861,R0311,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1862,R0311,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1863,R0311,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1864,R0311,Food,Yes,Yes,Yes,Yes,No,Valid
+C1865,R0311,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1866,R0311,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1867,R0312,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1868,R0312,Electronics,Yes,Yes,Yes,No,No,Warning
+C1869,R0312,Automotive,Yes,Yes,No,Yes,No,Warning
+C1870,R0312,Food,Yes,Yes,Yes,Yes,No,Valid
+C1871,R0312,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1872,R0312,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1873,R0313,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1874,R0313,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1875,R0313,Automotive,Yes,Yes,Yes,No,No,Warning
+C1876,R0313,Food,Yes,Yes,Yes,Yes,No,Valid
+C1877,R0313,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1878,R0313,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1879,R0314,General Cargo,Yes,Yes,Yes,No,No,Warning
+C1880,R0314,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1881,R0314,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1882,R0314,Food,Yes,Yes,No,Yes,No,Warning
+C1883,R0314,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1884,R0314,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1885,R0315,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1886,R0315,Electronics,Yes,Yes,Yes,No,No,Warning
+C1887,R0315,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1888,R0315,Food,Yes,Yes,Yes,Yes,No,Valid
+C1889,R0315,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1890,R0315,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1891,R0316,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1892,R0316,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1893,R0316,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1894,R0316,Food,Yes,Yes,Yes,Yes,No,Valid
+C1895,R0316,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1896,R0316,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1897,R0317,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1898,R0317,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1899,R0317,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1900,R0317,Food,Yes,No,Yes,No,No,Warning
+C1901,R0317,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1902,R0317,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1903,R0318,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1904,R0318,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1905,R0318,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1906,R0318,Food,Yes,Yes,Yes,Yes,No,Valid
+C1907,R0318,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1908,R0318,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1909,R0319,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1910,R0319,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1911,R0319,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1912,R0319,Food,Yes,Yes,Yes,Yes,No,Valid
+C1913,R0319,Chemicals,Yes,Yes,Yes,No,No,Warning
+C1914,R0319,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1915,R0320,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1916,R0320,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1917,R0320,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1918,R0320,Food,Yes,Yes,Yes,Yes,No,Valid
+C1919,R0320,Chemicals,Yes,No,Yes,No,No,Warning
+C1920,R0320,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1921,R0321,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1922,R0321,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1923,R0321,Automotive,Yes,No,Yes,Yes,No,Warning
+C1924,R0321,Food,Yes,Yes,Yes,Yes,No,Valid
+C1925,R0321,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1926,R0321,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1927,R0322,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1928,R0322,Electronics,Yes,Yes,Yes,No,No,Warning
+C1929,R0322,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1930,R0322,Food,Yes,Yes,Yes,Yes,No,Valid
+C1931,R0322,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1932,R0322,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1933,R0323,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1934,R0323,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1935,R0323,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1936,R0323,Food,Yes,Yes,Yes,Yes,Yes,Restricted
+C1937,R0323,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1938,R0323,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C1939,R0324,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1940,R0324,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1941,R0324,Automotive,Yes,Yes,No,Yes,No,Warning
+C1942,R0324,Food,Yes,Yes,Yes,Yes,No,Valid
+C1943,R0324,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1944,R0324,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1945,R0325,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1946,R0325,Electronics,Yes,Yes,Yes,No,No,Warning
+C1947,R0325,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1948,R0325,Food,Yes,Yes,Yes,Yes,No,Valid
+C1949,R0325,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1950,R0325,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1951,R0326,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1952,R0326,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1953,R0326,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1954,R0326,Food,Yes,Yes,Yes,Yes,No,Valid
+C1955,R0326,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1956,R0326,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1957,R0327,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1958,R0327,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1959,R0327,Automotive,Yes,Yes,No,Yes,No,Warning
+C1960,R0327,Food,Yes,Yes,Yes,Yes,No,Valid
+C1961,R0327,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1962,R0327,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1963,R0328,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1964,R0328,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1965,R0328,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1966,R0328,Food,Yes,Yes,Yes,Yes,No,Valid
+C1967,R0328,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1968,R0328,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1969,R0329,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1970,R0329,Electronics,Yes,Yes,Yes,No,No,Warning
+C1971,R0329,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1972,R0329,Food,Yes,Yes,Yes,Yes,No,Valid
+C1973,R0329,Chemicals,Yes,Yes,No,Yes,No,Warning
+C1974,R0329,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C1975,R0330,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1976,R0330,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C1977,R0330,Automotive,Yes,Yes,Yes,Yes,Yes,Restricted
+C1978,R0330,Food,Yes,Yes,Yes,Yes,No,Valid
+C1979,R0330,Chemicals,Yes,Yes,No,No,No,Warning
+C1980,R0330,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C1981,R0331,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1982,R0331,Electronics,Yes,Yes,No,Yes,No,Warning
+C1983,R0331,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1984,R0331,Food,Yes,Yes,Yes,No,No,Warning
+C1985,R0331,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C1986,R0331,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1987,R0332,General Cargo,Yes,No,Yes,Yes,No,Warning
+C1988,R0332,Electronics,Yes,Yes,Yes,No,No,Warning
+C1989,R0332,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1990,R0332,Food,Yes,Yes,Yes,Yes,No,Valid
+C1991,R0332,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1992,R0332,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C1993,R0333,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C1994,R0333,Electronics,Yes,Yes,Yes,No,Yes,Restricted
+C1995,R0333,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C1996,R0333,Food,Yes,No,Yes,Yes,No,Warning
+C1997,R0333,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C1998,R0333,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C1999,R0334,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2000,R0334,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2001,R0334,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2002,R0334,Food,Yes,Yes,Yes,Yes,No,Valid
+C2003,R0334,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2004,R0334,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2005,R0335,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2006,R0335,Electronics,Yes,Yes,Yes,No,No,Warning
+C2007,R0335,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2008,R0335,Food,Yes,Yes,No,Yes,No,Warning
+C2009,R0335,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2010,R0335,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2011,R0336,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2012,R0336,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2013,R0336,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2014,R0336,Food,Yes,Yes,Yes,Yes,No,Valid
+C2015,R0336,Chemicals,Yes,No,Yes,No,No,Warning
+C2016,R0336,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2017,R0337,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2018,R0337,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2019,R0337,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2020,R0337,Food,Yes,Yes,Yes,Yes,No,Valid
+C2021,R0337,Chemicals,Yes,Yes,No,No,No,Warning
+C2022,R0337,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2023,R0338,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2024,R0338,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2025,R0338,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2026,R0338,Food,Yes,Yes,Yes,Yes,No,Valid
+C2027,R0338,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2028,R0338,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2029,R0339,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2030,R0339,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2031,R0339,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2032,R0339,Food,Yes,Yes,No,No,No,Warning
+C2033,R0339,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2034,R0339,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2035,R0340,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2036,R0340,Electronics,Yes,Yes,Yes,No,No,Warning
+C2037,R0340,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2038,R0340,Food,Yes,Yes,No,Yes,No,Warning
+C2039,R0340,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2040,R0340,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2041,R0341,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2042,R0341,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2043,R0341,Automotive,Yes,Yes,Yes,No,No,Warning
+C2044,R0341,Food,Yes,Yes,Yes,Yes,No,Valid
+C2045,R0341,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2046,R0341,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2047,R0342,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2048,R0342,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2049,R0342,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2050,R0342,Food,Yes,No,Yes,Yes,No,Warning
+C2051,R0342,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2052,R0342,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2053,R0343,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2054,R0343,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2055,R0343,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2056,R0343,Food,Yes,Yes,No,Yes,No,Warning
+C2057,R0343,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2058,R0343,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2059,R0344,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2060,R0344,Electronics,Yes,No,Yes,Yes,No,Warning
+C2061,R0344,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2062,R0344,Food,Yes,Yes,Yes,Yes,No,Valid
+C2063,R0344,Chemicals,Yes,Yes,No,No,No,Warning
+C2064,R0344,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2065,R0345,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2066,R0345,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2067,R0345,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2068,R0345,Food,Yes,Yes,Yes,Yes,No,Valid
+C2069,R0345,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2070,R0345,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2071,R0346,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2072,R0346,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2073,R0346,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2074,R0346,Food,Yes,No,Yes,Yes,No,Warning
+C2075,R0346,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2076,R0346,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2077,R0347,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2078,R0347,Electronics,Yes,No,No,Yes,No,Warning
+C2079,R0347,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2080,R0347,Food,Yes,Yes,Yes,Yes,No,Valid
+C2081,R0347,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2082,R0347,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2083,R0348,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2084,R0348,Electronics,Yes,Yes,No,Yes,No,Warning
+C2085,R0348,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2086,R0348,Food,Yes,Yes,Yes,Yes,No,Valid
+C2087,R0348,Chemicals,Yes,No,Yes,No,No,Warning
+C2088,R0348,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2089,R0349,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2090,R0349,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2091,R0349,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2092,R0349,Food,Yes,Yes,No,Yes,No,Warning
+C2093,R0349,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2094,R0349,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2095,R0350,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2096,R0350,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2097,R0350,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2098,R0350,Food,Yes,Yes,Yes,Yes,No,Valid
+C2099,R0350,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2100,R0350,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2101,R0351,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2102,R0351,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2103,R0351,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2104,R0351,Food,Yes,Yes,Yes,Yes,No,Valid
+C2105,R0351,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2106,R0351,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2107,R0352,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2108,R0352,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2109,R0352,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2110,R0352,Food,Yes,Yes,Yes,Yes,No,Valid
+C2111,R0352,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2112,R0352,Pharmaceuticals,Yes,No,No,No,No,Warning
+C2113,R0353,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2114,R0353,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2115,R0353,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2116,R0353,Food,Yes,Yes,Yes,Yes,No,Valid
+C2117,R0353,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2118,R0353,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2119,R0354,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2120,R0354,Electronics,Yes,No,Yes,Yes,No,Warning
+C2121,R0354,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2122,R0354,Food,Yes,Yes,Yes,Yes,No,Valid
+C2123,R0354,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2124,R0354,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2125,R0355,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2126,R0355,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2127,R0355,Automotive,Yes,Yes,Yes,No,No,Warning
+C2128,R0355,Food,Yes,Yes,Yes,Yes,No,Valid
+C2129,R0355,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2130,R0355,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2131,R0356,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2132,R0356,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2133,R0356,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2134,R0356,Food,Yes,Yes,Yes,Yes,No,Valid
+C2135,R0356,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2136,R0356,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2137,R0357,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2138,R0357,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2139,R0357,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2140,R0357,Food,Yes,Yes,Yes,Yes,No,Valid
+C2141,R0357,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2142,R0357,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2143,R0358,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2144,R0358,Electronics,Yes,No,Yes,Yes,No,Warning
+C2145,R0358,Automotive,Yes,No,Yes,Yes,No,Warning
+C2146,R0358,Food,Yes,Yes,Yes,Yes,No,Valid
+C2147,R0358,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2148,R0358,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2149,R0359,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2150,R0359,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2151,R0359,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2152,R0359,Food,Yes,Yes,Yes,Yes,No,Valid
+C2153,R0359,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2154,R0359,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2155,R0360,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2156,R0360,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2157,R0360,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2158,R0360,Food,Yes,Yes,Yes,Yes,No,Valid
+C2159,R0360,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2160,R0360,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2161,R0361,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2162,R0361,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2163,R0361,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2164,R0361,Food,Yes,Yes,Yes,Yes,No,Valid
+C2165,R0361,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2166,R0361,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2167,R0362,General Cargo,Yes,Yes,Yes,No,No,Warning
+C2168,R0362,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2169,R0362,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2170,R0362,Food,Yes,Yes,Yes,Yes,No,Valid
+C2171,R0362,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2172,R0362,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2173,R0363,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2174,R0363,Electronics,Yes,No,Yes,No,No,Warning
+C2175,R0363,Automotive,Yes,Yes,No,Yes,No,Warning
+C2176,R0363,Food,Yes,Yes,Yes,No,No,Warning
+C2177,R0363,Chemicals,Yes,Yes,No,No,No,Warning
+C2178,R0363,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2179,R0364,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2180,R0364,Electronics,Yes,Yes,No,Yes,No,Warning
+C2181,R0364,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2182,R0364,Food,Yes,Yes,Yes,Yes,No,Valid
+C2183,R0364,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2184,R0364,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C2185,R0365,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2186,R0365,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2187,R0365,Automotive,Yes,Yes,No,Yes,No,Warning
+C2188,R0365,Food,Yes,Yes,Yes,Yes,No,Valid
+C2189,R0365,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2190,R0365,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2191,R0366,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2192,R0366,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2193,R0366,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2194,R0366,Food,Yes,Yes,Yes,Yes,No,Valid
+C2195,R0366,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2196,R0366,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2197,R0367,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2198,R0367,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2199,R0367,Automotive,Yes,Yes,No,Yes,No,Warning
+C2200,R0367,Food,Yes,Yes,Yes,Yes,No,Valid
+C2201,R0367,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2202,R0367,Pharmaceuticals,Yes,No,No,No,No,Warning
+C2203,R0368,General Cargo,Yes,Yes,Yes,No,No,Warning
+C2204,R0368,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2205,R0368,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2206,R0368,Food,Yes,No,No,Yes,No,Warning
+C2207,R0368,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2208,R0368,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2209,R0369,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2210,R0369,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2211,R0369,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2212,R0369,Food,Yes,Yes,Yes,Yes,No,Valid
+C2213,R0369,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2214,R0369,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2215,R0370,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2216,R0370,Electronics,Yes,Yes,No,Yes,No,Warning
+C2217,R0370,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2218,R0370,Food,Yes,No,Yes,Yes,No,Warning
+C2219,R0370,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2220,R0370,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2221,R0371,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2222,R0371,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2223,R0371,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2224,R0371,Food,Yes,No,Yes,No,No,Warning
+C2225,R0371,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2226,R0371,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2227,R0372,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2228,R0372,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2229,R0372,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2230,R0372,Food,Yes,Yes,Yes,Yes,No,Valid
+C2231,R0372,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2232,R0372,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2233,R0373,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2234,R0373,Electronics,Yes,Yes,No,Yes,No,Warning
+C2235,R0373,Automotive,Yes,No,Yes,Yes,No,Warning
+C2236,R0373,Food,Yes,Yes,Yes,Yes,No,Valid
+C2237,R0373,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2238,R0373,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C2239,R0374,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2240,R0374,Electronics,Yes,Yes,Yes,No,No,Warning
+C2241,R0374,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2242,R0374,Food,Yes,No,Yes,Yes,No,Warning
+C2243,R0374,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2244,R0374,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2245,R0375,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2246,R0375,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2247,R0375,Automotive,Yes,Yes,No,Yes,No,Warning
+C2248,R0375,Food,Yes,Yes,No,Yes,No,Warning
+C2249,R0375,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2250,R0375,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2251,R0376,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2252,R0376,Electronics,Yes,Yes,No,Yes,No,Warning
+C2253,R0376,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2254,R0376,Food,Yes,Yes,Yes,Yes,No,Valid
+C2255,R0376,Chemicals,Yes,No,No,Yes,No,Warning
+C2256,R0376,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2257,R0377,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2258,R0377,Electronics,Yes,Yes,Yes,No,Yes,Restricted
+C2259,R0377,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2260,R0377,Food,Yes,Yes,Yes,Yes,No,Valid
+C2261,R0377,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2262,R0377,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2263,R0378,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2264,R0378,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2265,R0378,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2266,R0378,Food,Yes,Yes,Yes,Yes,No,Valid
+C2267,R0378,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2268,R0378,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2269,R0379,General Cargo,Yes,No,Yes,Yes,No,Warning
+C2270,R0379,Electronics,Yes,Yes,No,Yes,No,Warning
+C2271,R0379,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2272,R0379,Food,Yes,Yes,Yes,Yes,No,Valid
+C2273,R0379,Chemicals,Yes,No,Yes,No,No,Warning
+C2274,R0379,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2275,R0380,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2276,R0380,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2277,R0380,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2278,R0380,Food,Yes,Yes,Yes,Yes,No,Valid
+C2279,R0380,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2280,R0380,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2281,R0381,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2282,R0381,Electronics,Yes,No,Yes,Yes,No,Warning
+C2283,R0381,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2284,R0381,Food,Yes,Yes,Yes,Yes,No,Valid
+C2285,R0381,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2286,R0381,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2287,R0382,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2288,R0382,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2289,R0382,Automotive,Yes,No,Yes,Yes,No,Warning
+C2290,R0382,Food,Yes,Yes,Yes,Yes,No,Valid
+C2291,R0382,Chemicals,Yes,No,No,No,No,Warning
+C2292,R0382,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2293,R0383,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2294,R0383,Electronics,Yes,No,No,Yes,No,Warning
+C2295,R0383,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2296,R0383,Food,Yes,Yes,Yes,Yes,No,Valid
+C2297,R0383,Chemicals,Yes,No,Yes,No,No,Warning
+C2298,R0383,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2299,R0384,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2300,R0384,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2301,R0384,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2302,R0384,Food,Yes,Yes,No,Yes,No,Warning
+C2303,R0384,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2304,R0384,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2305,R0385,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2306,R0385,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2307,R0385,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2308,R0385,Food,Yes,Yes,Yes,Yes,No,Valid
+C2309,R0385,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2310,R0385,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2311,R0386,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2312,R0386,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2313,R0386,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2314,R0386,Food,Yes,Yes,Yes,Yes,No,Valid
+C2315,R0386,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2316,R0386,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2317,R0387,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2318,R0387,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2319,R0387,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2320,R0387,Food,Yes,Yes,Yes,Yes,No,Valid
+C2321,R0387,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2322,R0387,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C2323,R0388,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2324,R0388,Electronics,Yes,Yes,No,Yes,No,Warning
+C2325,R0388,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2326,R0388,Food,Yes,Yes,Yes,Yes,No,Valid
+C2327,R0388,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2328,R0388,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C2329,R0389,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2330,R0389,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2331,R0389,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2332,R0389,Food,Yes,Yes,No,Yes,No,Warning
+C2333,R0389,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2334,R0389,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2335,R0390,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2336,R0390,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C2337,R0390,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2338,R0390,Food,Yes,No,Yes,Yes,No,Warning
+C2339,R0390,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2340,R0390,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2341,R0391,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2342,R0391,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2343,R0391,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2344,R0391,Food,Yes,Yes,Yes,Yes,No,Valid
+C2345,R0391,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2346,R0391,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2347,R0392,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2348,R0392,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2349,R0392,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2350,R0392,Food,Yes,No,Yes,Yes,No,Warning
+C2351,R0392,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2352,R0392,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2353,R0393,General Cargo,Yes,No,Yes,Yes,No,Warning
+C2354,R0393,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2355,R0393,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2356,R0393,Food,Yes,Yes,Yes,Yes,No,Valid
+C2357,R0393,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2358,R0393,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2359,R0394,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2360,R0394,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2361,R0394,Automotive,Yes,No,Yes,Yes,No,Warning
+C2362,R0394,Food,Yes,Yes,Yes,Yes,No,Valid
+C2363,R0394,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2364,R0394,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2365,R0395,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2366,R0395,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2367,R0395,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2368,R0395,Food,Yes,Yes,Yes,Yes,No,Valid
+C2369,R0395,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2370,R0395,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2371,R0396,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2372,R0396,Electronics,Yes,Yes,Yes,No,No,Warning
+C2373,R0396,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2374,R0396,Food,Yes,Yes,Yes,Yes,No,Valid
+C2375,R0396,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2376,R0396,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C2377,R0397,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2378,R0397,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2379,R0397,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2380,R0397,Food,Yes,Yes,Yes,Yes,No,Valid
+C2381,R0397,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2382,R0397,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2383,R0398,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2384,R0398,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2385,R0398,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2386,R0398,Food,Yes,Yes,Yes,No,No,Warning
+C2387,R0398,Chemicals,Yes,No,Yes,Yes,Yes,Restricted
+C2388,R0398,Pharmaceuticals,Yes,Yes,No,No,Yes,Restricted
+C2389,R0399,General Cargo,Yes,No,Yes,Yes,No,Warning
+C2390,R0399,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2391,R0399,Automotive,Yes,No,Yes,Yes,No,Warning
+C2392,R0399,Food,Yes,Yes,Yes,Yes,No,Valid
+C2393,R0399,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2394,R0399,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2395,R0400,General Cargo,Yes,No,No,Yes,No,Warning
+C2396,R0400,Electronics,Yes,No,Yes,Yes,Yes,Restricted
+C2397,R0400,Automotive,Yes,No,Yes,Yes,No,Warning
+C2398,R0400,Food,Yes,No,Yes,No,No,Warning
+C2399,R0400,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2400,R0400,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2401,R0401,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2402,R0401,Electronics,Yes,No,Yes,Yes,No,Warning
+C2403,R0401,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2404,R0401,Food,Yes,No,Yes,Yes,No,Warning
+C2405,R0401,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2406,R0401,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2407,R0402,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2408,R0402,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2409,R0402,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2410,R0402,Food,Yes,Yes,Yes,Yes,No,Valid
+C2411,R0402,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2412,R0402,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2413,R0403,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2414,R0403,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2415,R0403,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2416,R0403,Food,Yes,Yes,Yes,No,No,Warning
+C2417,R0403,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2418,R0403,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2419,R0404,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2420,R0404,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2421,R0404,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2422,R0404,Food,Yes,No,Yes,Yes,No,Warning
+C2423,R0404,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2424,R0404,Pharmaceuticals,Yes,No,Yes,No,Yes,Restricted
+C2425,R0405,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2426,R0405,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2427,R0405,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2428,R0405,Food,Yes,Yes,Yes,No,No,Warning
+C2429,R0405,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2430,R0405,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C2431,R0406,General Cargo,Yes,No,Yes,Yes,No,Warning
+C2432,R0406,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2433,R0406,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2434,R0406,Food,Yes,Yes,Yes,No,No,Warning
+C2435,R0406,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2436,R0406,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C2437,R0407,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2438,R0407,Electronics,Yes,Yes,No,Yes,No,Warning
+C2439,R0407,Automotive,Yes,Yes,Yes,No,No,Warning
+C2440,R0407,Food,Yes,Yes,Yes,Yes,No,Valid
+C2441,R0407,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2442,R0407,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2443,R0408,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2444,R0408,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2445,R0408,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2446,R0408,Food,Yes,Yes,Yes,Yes,No,Valid
+C2447,R0408,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2448,R0408,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2449,R0409,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2450,R0409,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2451,R0409,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2452,R0409,Food,Yes,Yes,Yes,Yes,No,Valid
+C2453,R0409,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2454,R0409,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2455,R0410,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2456,R0410,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2457,R0410,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2458,R0410,Food,Yes,Yes,Yes,Yes,No,Valid
+C2459,R0410,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2460,R0410,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2461,R0411,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2462,R0411,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2463,R0411,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2464,R0411,Food,Yes,Yes,Yes,Yes,No,Valid
+C2465,R0411,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2466,R0411,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2467,R0412,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2468,R0412,Electronics,Yes,Yes,No,Yes,No,Warning
+C2469,R0412,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2470,R0412,Food,Yes,No,Yes,Yes,No,Warning
+C2471,R0412,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2472,R0412,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2473,R0413,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2474,R0413,Electronics,Yes,No,No,Yes,No,Warning
+C2475,R0413,Automotive,Yes,Yes,Yes,No,No,Warning
+C2476,R0413,Food,Yes,Yes,Yes,No,No,Warning
+C2477,R0413,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2478,R0413,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2479,R0414,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2480,R0414,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2481,R0414,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2482,R0414,Food,Yes,Yes,Yes,Yes,No,Valid
+C2483,R0414,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2484,R0414,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2485,R0415,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2486,R0415,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2487,R0415,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2488,R0415,Food,Yes,Yes,Yes,Yes,No,Valid
+C2489,R0415,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2490,R0415,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2491,R0416,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2492,R0416,Electronics,Yes,Yes,Yes,No,No,Warning
+C2493,R0416,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2494,R0416,Food,Yes,Yes,Yes,Yes,No,Valid
+C2495,R0416,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2496,R0416,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2497,R0417,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2498,R0417,Electronics,Yes,No,Yes,No,No,Warning
+C2499,R0417,Automotive,Yes,Yes,Yes,No,No,Warning
+C2500,R0417,Food,Yes,Yes,Yes,Yes,No,Valid
+C2501,R0417,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2502,R0417,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2503,R0418,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2504,R0418,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2505,R0418,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2506,R0418,Food,Yes,Yes,Yes,Yes,No,Valid
+C2507,R0418,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2508,R0418,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2509,R0419,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2510,R0419,Electronics,Yes,No,No,Yes,No,Warning
+C2511,R0419,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2512,R0419,Food,Yes,No,Yes,Yes,No,Warning
+C2513,R0419,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2514,R0419,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2515,R0420,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2516,R0420,Electronics,Yes,Yes,No,Yes,No,Warning
+C2517,R0420,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2518,R0420,Food,Yes,Yes,Yes,Yes,No,Valid
+C2519,R0420,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2520,R0420,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2521,R0421,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2522,R0421,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2523,R0421,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2524,R0421,Food,Yes,Yes,No,Yes,No,Warning
+C2525,R0421,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2526,R0421,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2527,R0422,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2528,R0422,Electronics,Yes,Yes,No,Yes,No,Warning
+C2529,R0422,Automotive,Yes,No,Yes,Yes,No,Warning
+C2530,R0422,Food,Yes,Yes,No,Yes,No,Warning
+C2531,R0422,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2532,R0422,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2533,R0423,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2534,R0423,Electronics,Yes,No,Yes,Yes,No,Warning
+C2535,R0423,Automotive,Yes,No,Yes,Yes,No,Warning
+C2536,R0423,Food,Yes,Yes,Yes,Yes,No,Valid
+C2537,R0423,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2538,R0423,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2539,R0424,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2540,R0424,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2541,R0424,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2542,R0424,Food,Yes,Yes,Yes,Yes,No,Valid
+C2543,R0424,Chemicals,Yes,No,Yes,Yes,Yes,Restricted
+C2544,R0424,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2545,R0425,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2546,R0425,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2547,R0425,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2548,R0425,Food,Yes,Yes,Yes,Yes,No,Valid
+C2549,R0425,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2550,R0425,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2551,R0426,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2552,R0426,Electronics,Yes,Yes,No,Yes,No,Warning
+C2553,R0426,Automotive,Yes,Yes,No,Yes,No,Warning
+C2554,R0426,Food,Yes,Yes,Yes,No,No,Warning
+C2555,R0426,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2556,R0426,Pharmaceuticals,Yes,Yes,No,No,Yes,Restricted
+C2557,R0427,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2558,R0427,Electronics,Yes,Yes,No,Yes,No,Warning
+C2559,R0427,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2560,R0427,Food,Yes,Yes,Yes,No,No,Warning
+C2561,R0427,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2562,R0427,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2563,R0428,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2564,R0428,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2565,R0428,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2566,R0428,Food,Yes,Yes,Yes,Yes,No,Valid
+C2567,R0428,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2568,R0428,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C2569,R0429,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2570,R0429,Electronics,Yes,Yes,Yes,No,No,Warning
+C2571,R0429,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2572,R0429,Food,Yes,Yes,No,Yes,No,Warning
+C2573,R0429,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2574,R0429,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2575,R0430,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2576,R0430,Electronics,Yes,Yes,No,Yes,No,Warning
+C2577,R0430,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2578,R0430,Food,Yes,No,Yes,Yes,No,Warning
+C2579,R0430,Chemicals,Yes,No,Yes,No,No,Warning
+C2580,R0430,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2581,R0431,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2582,R0431,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2583,R0431,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2584,R0431,Food,Yes,Yes,Yes,Yes,No,Valid
+C2585,R0431,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2586,R0431,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2587,R0432,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2588,R0432,Electronics,Yes,Yes,No,Yes,No,Warning
+C2589,R0432,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2590,R0432,Food,Yes,Yes,Yes,Yes,No,Valid
+C2591,R0432,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2592,R0432,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2593,R0433,General Cargo,Yes,Yes,No,Yes,No,Warning
+C2594,R0433,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2595,R0433,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2596,R0433,Food,Yes,Yes,Yes,Yes,No,Valid
+C2597,R0433,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2598,R0433,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2599,R0434,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2600,R0434,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2601,R0434,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2602,R0434,Food,Yes,Yes,Yes,Yes,No,Valid
+C2603,R0434,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2604,R0434,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2605,R0435,General Cargo,Yes,Yes,No,Yes,No,Warning
+C2606,R0435,Electronics,Yes,No,Yes,No,No,Warning
+C2607,R0435,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2608,R0435,Food,Yes,Yes,Yes,Yes,No,Valid
+C2609,R0435,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2610,R0435,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2611,R0436,General Cargo,Yes,No,No,No,No,Warning
+C2612,R0436,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2613,R0436,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2614,R0436,Food,Yes,Yes,Yes,Yes,No,Valid
+C2615,R0436,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2616,R0436,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2617,R0437,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2618,R0437,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2619,R0437,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2620,R0437,Food,Yes,Yes,Yes,No,No,Warning
+C2621,R0437,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2622,R0437,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C2623,R0438,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2624,R0438,Electronics,Yes,No,Yes,No,No,Warning
+C2625,R0438,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2626,R0438,Food,Yes,Yes,Yes,Yes,No,Valid
+C2627,R0438,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2628,R0438,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2629,R0439,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2630,R0439,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2631,R0439,Automotive,Yes,Yes,No,Yes,No,Warning
+C2632,R0439,Food,Yes,Yes,Yes,Yes,No,Valid
+C2633,R0439,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2634,R0439,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2635,R0440,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2636,R0440,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2637,R0440,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2638,R0440,Food,Yes,Yes,Yes,Yes,No,Valid
+C2639,R0440,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2640,R0440,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C2641,R0441,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2642,R0441,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2643,R0441,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2644,R0441,Food,Yes,Yes,Yes,Yes,No,Valid
+C2645,R0441,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2646,R0441,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2647,R0442,General Cargo,Yes,Yes,No,Yes,No,Warning
+C2648,R0442,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2649,R0442,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2650,R0442,Food,Yes,Yes,Yes,No,No,Warning
+C2651,R0442,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2652,R0442,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2653,R0443,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2654,R0443,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2655,R0443,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2656,R0443,Food,Yes,Yes,Yes,No,No,Warning
+C2657,R0443,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2658,R0443,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2659,R0444,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2660,R0444,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2661,R0444,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2662,R0444,Food,Yes,No,Yes,Yes,No,Warning
+C2663,R0444,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2664,R0444,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2665,R0445,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2666,R0445,Electronics,Yes,Yes,No,Yes,No,Warning
+C2667,R0445,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2668,R0445,Food,Yes,Yes,Yes,Yes,No,Valid
+C2669,R0445,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2670,R0445,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2671,R0446,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2672,R0446,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2673,R0446,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2674,R0446,Food,Yes,No,Yes,Yes,No,Warning
+C2675,R0446,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2676,R0446,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C2677,R0447,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2678,R0447,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2679,R0447,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2680,R0447,Food,Yes,Yes,Yes,Yes,No,Valid
+C2681,R0447,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2682,R0447,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C2683,R0448,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2684,R0448,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2685,R0448,Automotive,Yes,No,No,Yes,No,Warning
+C2686,R0448,Food,Yes,Yes,Yes,Yes,No,Valid
+C2687,R0448,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2688,R0448,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2689,R0449,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2690,R0449,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C2691,R0449,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2692,R0449,Food,Yes,No,Yes,Yes,No,Warning
+C2693,R0449,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2694,R0449,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C2695,R0450,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2696,R0450,Electronics,Yes,Yes,Yes,No,No,Warning
+C2697,R0450,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2698,R0450,Food,Yes,Yes,Yes,Yes,No,Valid
+C2699,R0450,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2700,R0450,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2701,R0451,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2702,R0451,Electronics,Yes,Yes,No,Yes,No,Warning
+C2703,R0451,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2704,R0451,Food,Yes,Yes,Yes,Yes,No,Valid
+C2705,R0451,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2706,R0451,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2707,R0452,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2708,R0452,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2709,R0452,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2710,R0452,Food,Yes,Yes,Yes,Yes,No,Valid
+C2711,R0452,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2712,R0452,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2713,R0453,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2714,R0453,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2715,R0453,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2716,R0453,Food,Yes,Yes,Yes,Yes,No,Valid
+C2717,R0453,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2718,R0453,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2719,R0454,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2720,R0454,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2721,R0454,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2722,R0454,Food,Yes,Yes,No,Yes,No,Warning
+C2723,R0454,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2724,R0454,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2725,R0455,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2726,R0455,Electronics,Yes,Yes,No,No,Yes,Restricted
+C2727,R0455,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2728,R0455,Food,Yes,Yes,No,Yes,No,Warning
+C2729,R0455,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2730,R0455,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2731,R0456,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2732,R0456,Electronics,Yes,Yes,Yes,No,No,Warning
+C2733,R0456,Automotive,Yes,Yes,Yes,No,No,Warning
+C2734,R0456,Food,Yes,No,Yes,Yes,No,Warning
+C2735,R0456,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2736,R0456,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2737,R0457,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2738,R0457,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2739,R0457,Automotive,Yes,No,Yes,No,No,Warning
+C2740,R0457,Food,Yes,Yes,Yes,Yes,No,Valid
+C2741,R0457,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2742,R0457,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C2743,R0458,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2744,R0458,Electronics,Yes,No,Yes,Yes,No,Warning
+C2745,R0458,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2746,R0458,Food,Yes,No,Yes,Yes,No,Warning
+C2747,R0458,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2748,R0458,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2749,R0459,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2750,R0459,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2751,R0459,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2752,R0459,Food,Yes,Yes,Yes,Yes,No,Valid
+C2753,R0459,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C2754,R0459,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2755,R0460,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2756,R0460,Electronics,Yes,Yes,No,Yes,No,Warning
+C2757,R0460,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2758,R0460,Food,Yes,Yes,Yes,Yes,No,Valid
+C2759,R0460,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2760,R0460,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2761,R0461,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2762,R0461,Electronics,Yes,No,Yes,Yes,No,Warning
+C2763,R0461,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2764,R0461,Food,Yes,Yes,Yes,Yes,No,Valid
+C2765,R0461,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2766,R0461,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2767,R0462,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2768,R0462,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2769,R0462,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2770,R0462,Food,Yes,Yes,Yes,Yes,No,Valid
+C2771,R0462,Chemicals,Yes,No,Yes,No,No,Warning
+C2772,R0462,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2773,R0463,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2774,R0463,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2775,R0463,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2776,R0463,Food,Yes,Yes,Yes,Yes,No,Valid
+C2777,R0463,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2778,R0463,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2779,R0464,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2780,R0464,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2781,R0464,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2782,R0464,Food,Yes,Yes,Yes,Yes,No,Valid
+C2783,R0464,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2784,R0464,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2785,R0465,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2786,R0465,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2787,R0465,Automotive,Yes,Yes,No,Yes,No,Warning
+C2788,R0465,Food,Yes,Yes,Yes,No,No,Warning
+C2789,R0465,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2790,R0465,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2791,R0466,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2792,R0466,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2793,R0466,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2794,R0466,Food,Yes,Yes,Yes,Yes,No,Valid
+C2795,R0466,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2796,R0466,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2797,R0467,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2798,R0467,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2799,R0467,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2800,R0467,Food,Yes,Yes,Yes,Yes,No,Valid
+C2801,R0467,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2802,R0467,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2803,R0468,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2804,R0468,Electronics,Yes,Yes,No,Yes,No,Warning
+C2805,R0468,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2806,R0468,Food,Yes,Yes,Yes,Yes,No,Valid
+C2807,R0468,Chemicals,Yes,No,Yes,Yes,Yes,Restricted
+C2808,R0468,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C2809,R0469,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2810,R0469,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2811,R0469,Automotive,Yes,Yes,No,Yes,No,Warning
+C2812,R0469,Food,Yes,No,Yes,Yes,No,Warning
+C2813,R0469,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2814,R0469,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2815,R0470,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2816,R0470,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2817,R0470,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2818,R0470,Food,Yes,No,Yes,Yes,No,Warning
+C2819,R0470,Chemicals,Yes,No,No,Yes,No,Warning
+C2820,R0470,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2821,R0471,General Cargo,Yes,No,Yes,No,No,Warning
+C2822,R0471,Electronics,Yes,Yes,Yes,No,No,Warning
+C2823,R0471,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2824,R0471,Food,Yes,Yes,Yes,Yes,No,Valid
+C2825,R0471,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2826,R0471,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2827,R0472,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2828,R0472,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2829,R0472,Automotive,Yes,Yes,No,No,No,Warning
+C2830,R0472,Food,Yes,Yes,Yes,Yes,No,Valid
+C2831,R0472,Chemicals,Yes,No,No,Yes,No,Warning
+C2832,R0472,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2833,R0473,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2834,R0473,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2835,R0473,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2836,R0473,Food,Yes,Yes,Yes,Yes,No,Valid
+C2837,R0473,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2838,R0473,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2839,R0474,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2840,R0474,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2841,R0474,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2842,R0474,Food,Yes,Yes,Yes,Yes,No,Valid
+C2843,R0474,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2844,R0474,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C2845,R0475,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2846,R0475,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2847,R0475,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2848,R0475,Food,Yes,Yes,Yes,Yes,No,Valid
+C2849,R0475,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2850,R0475,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2851,R0476,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2852,R0476,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2853,R0476,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2854,R0476,Food,Yes,Yes,Yes,Yes,No,Valid
+C2855,R0476,Chemicals,Yes,Yes,No,Yes,No,Warning
+C2856,R0476,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2857,R0477,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2858,R0477,Electronics,Yes,Yes,Yes,No,No,Warning
+C2859,R0477,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2860,R0477,Food,Yes,No,Yes,No,No,Warning
+C2861,R0477,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2862,R0477,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2863,R0478,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2864,R0478,Electronics,Yes,Yes,No,Yes,No,Warning
+C2865,R0478,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2866,R0478,Food,Yes,No,Yes,Yes,No,Warning
+C2867,R0478,Chemicals,Yes,Yes,No,No,No,Warning
+C2868,R0478,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C2869,R0479,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2870,R0479,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2871,R0479,Automotive,Yes,No,Yes,Yes,No,Warning
+C2872,R0479,Food,Yes,Yes,Yes,Yes,No,Valid
+C2873,R0479,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2874,R0479,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2875,R0480,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2876,R0480,Electronics,Yes,No,Yes,Yes,No,Warning
+C2877,R0480,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2878,R0480,Food,Yes,Yes,Yes,Yes,No,Valid
+C2879,R0480,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2880,R0480,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2881,R0481,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2882,R0481,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2883,R0481,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2884,R0481,Food,Yes,Yes,Yes,No,No,Warning
+C2885,R0481,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2886,R0481,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2887,R0482,General Cargo,Yes,Yes,Yes,No,No,Warning
+C2888,R0482,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2889,R0482,Automotive,Yes,Yes,No,Yes,No,Warning
+C2890,R0482,Food,Yes,Yes,Yes,Yes,No,Valid
+C2891,R0482,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2892,R0482,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2893,R0483,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2894,R0483,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2895,R0483,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2896,R0483,Food,Yes,Yes,Yes,Yes,No,Valid
+C2897,R0483,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2898,R0483,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2899,R0484,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2900,R0484,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2901,R0484,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2902,R0484,Food,Yes,Yes,Yes,Yes,No,Valid
+C2903,R0484,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2904,R0484,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2905,R0485,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2906,R0485,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2907,R0485,Automotive,Yes,No,Yes,Yes,No,Warning
+C2908,R0485,Food,Yes,Yes,Yes,Yes,No,Valid
+C2909,R0485,Chemicals,Yes,No,Yes,No,No,Warning
+C2910,R0485,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C2911,R0486,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2912,R0486,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2913,R0486,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2914,R0486,Food,Yes,Yes,Yes,Yes,No,Valid
+C2915,R0486,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2916,R0486,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2917,R0487,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2918,R0487,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2919,R0487,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2920,R0487,Food,Yes,Yes,Yes,Yes,No,Valid
+C2921,R0487,Chemicals,Yes,Yes,No,No,No,Warning
+C2922,R0487,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C2923,R0488,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2924,R0488,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2925,R0488,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2926,R0488,Food,Yes,No,No,Yes,No,Warning
+C2927,R0488,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2928,R0488,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2929,R0489,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2930,R0489,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2931,R0489,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2932,R0489,Food,Yes,Yes,Yes,Yes,No,Valid
+C2933,R0489,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2934,R0489,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2935,R0490,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2936,R0490,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2937,R0490,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2938,R0490,Food,Yes,Yes,Yes,No,No,Warning
+C2939,R0490,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2940,R0490,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C2941,R0491,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2942,R0491,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2943,R0491,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2944,R0491,Food,Yes,Yes,Yes,Yes,No,Valid
+C2945,R0491,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2946,R0491,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C2947,R0492,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2948,R0492,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2949,R0492,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2950,R0492,Food,Yes,Yes,Yes,Yes,No,Valid
+C2951,R0492,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2952,R0492,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C2953,R0493,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2954,R0493,Electronics,Yes,No,Yes,Yes,No,Warning
+C2955,R0493,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2956,R0493,Food,Yes,Yes,Yes,Yes,No,Valid
+C2957,R0493,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2958,R0493,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2959,R0494,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2960,R0494,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2961,R0494,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2962,R0494,Food,Yes,Yes,Yes,Yes,No,Valid
+C2963,R0494,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2964,R0494,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2965,R0495,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2966,R0495,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2967,R0495,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2968,R0495,Food,Yes,Yes,Yes,No,No,Warning
+C2969,R0495,Chemicals,Yes,Yes,Yes,No,No,Warning
+C2970,R0495,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C2971,R0496,General Cargo,Yes,No,Yes,Yes,No,Warning
+C2972,R0496,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2973,R0496,Automotive,Yes,Yes,No,No,No,Warning
+C2974,R0496,Food,Yes,Yes,Yes,Yes,No,Valid
+C2975,R0496,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2976,R0496,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C2977,R0497,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2978,R0497,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C2979,R0497,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2980,R0497,Food,Yes,Yes,Yes,Yes,No,Valid
+C2981,R0497,Chemicals,Yes,No,Yes,Yes,No,Warning
+C2982,R0497,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C2983,R0498,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2984,R0498,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2985,R0498,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2986,R0498,Food,Yes,Yes,Yes,Yes,No,Valid
+C2987,R0498,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2988,R0498,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2989,R0499,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2990,R0499,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C2991,R0499,Automotive,Yes,No,Yes,Yes,No,Warning
+C2992,R0499,Food,Yes,Yes,Yes,Yes,No,Valid
+C2993,R0499,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C2994,R0499,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C2995,R0500,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C2996,R0500,Electronics,Yes,Yes,No,Yes,No,Warning
+C2997,R0500,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C2998,R0500,Food,Yes,Yes,Yes,No,No,Warning
+C2999,R0500,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3000,R0500,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C3001,R0501,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3002,R0501,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3003,R0501,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3004,R0501,Food,Yes,Yes,Yes,Yes,No,Valid
+C3005,R0501,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3006,R0501,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3007,R0502,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3008,R0502,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3009,R0502,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3010,R0502,Food,Yes,Yes,Yes,Yes,No,Valid
+C3011,R0502,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3012,R0502,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3013,R0503,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3014,R0503,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3015,R0503,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3016,R0503,Food,Yes,Yes,Yes,Yes,No,Valid
+C3017,R0503,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3018,R0503,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3019,R0504,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3020,R0504,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3021,R0504,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3022,R0504,Food,Yes,Yes,Yes,Yes,No,Valid
+C3023,R0504,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3024,R0504,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3025,R0505,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3026,R0505,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3027,R0505,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3028,R0505,Food,Yes,Yes,Yes,Yes,No,Valid
+C3029,R0505,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3030,R0505,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3031,R0506,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3032,R0506,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3033,R0506,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3034,R0506,Food,Yes,Yes,Yes,Yes,No,Valid
+C3035,R0506,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3036,R0506,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3037,R0507,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3038,R0507,Electronics,Yes,Yes,No,Yes,No,Warning
+C3039,R0507,Automotive,Yes,Yes,No,Yes,No,Warning
+C3040,R0507,Food,Yes,Yes,Yes,Yes,No,Valid
+C3041,R0507,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3042,R0507,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C3043,R0508,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3044,R0508,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3045,R0508,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3046,R0508,Food,Yes,Yes,No,Yes,No,Warning
+C3047,R0508,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3048,R0508,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3049,R0509,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3050,R0509,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3051,R0509,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3052,R0509,Food,Yes,Yes,Yes,Yes,No,Valid
+C3053,R0509,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3054,R0509,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C3055,R0510,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3056,R0510,Electronics,Yes,Yes,Yes,No,No,Warning
+C3057,R0510,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3058,R0510,Food,Yes,Yes,Yes,Yes,No,Valid
+C3059,R0510,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3060,R0510,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3061,R0511,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3062,R0511,Electronics,Yes,No,Yes,Yes,No,Warning
+C3063,R0511,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3064,R0511,Food,Yes,Yes,Yes,Yes,No,Valid
+C3065,R0511,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3066,R0511,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3067,R0512,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3068,R0512,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3069,R0512,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3070,R0512,Food,Yes,Yes,Yes,Yes,No,Valid
+C3071,R0512,Chemicals,Yes,Yes,No,No,No,Warning
+C3072,R0512,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C3073,R0513,General Cargo,Yes,No,No,Yes,No,Warning
+C3074,R0513,Electronics,Yes,No,Yes,Yes,No,Warning
+C3075,R0513,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3076,R0513,Food,Yes,Yes,Yes,Yes,No,Valid
+C3077,R0513,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3078,R0513,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3079,R0514,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3080,R0514,Electronics,Yes,No,Yes,Yes,No,Warning
+C3081,R0514,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3082,R0514,Food,Yes,Yes,Yes,Yes,No,Valid
+C3083,R0514,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3084,R0514,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3085,R0515,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3086,R0515,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3087,R0515,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3088,R0515,Food,Yes,Yes,Yes,No,No,Warning
+C3089,R0515,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3090,R0515,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C3091,R0516,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3092,R0516,Electronics,Yes,No,No,Yes,No,Warning
+C3093,R0516,Automotive,Yes,Yes,No,Yes,No,Warning
+C3094,R0516,Food,Yes,Yes,Yes,Yes,No,Valid
+C3095,R0516,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3096,R0516,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C3097,R0517,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3098,R0517,Electronics,Yes,Yes,No,No,No,Warning
+C3099,R0517,Automotive,Yes,Yes,Yes,No,No,Warning
+C3100,R0517,Food,Yes,Yes,Yes,Yes,No,Valid
+C3101,R0517,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3102,R0517,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3103,R0518,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3104,R0518,Electronics,Yes,Yes,No,No,No,Warning
+C3105,R0518,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3106,R0518,Food,Yes,Yes,Yes,Yes,No,Valid
+C3107,R0518,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3108,R0518,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3109,R0519,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3110,R0519,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3111,R0519,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3112,R0519,Food,Yes,Yes,Yes,Yes,No,Valid
+C3113,R0519,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3114,R0519,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3115,R0520,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3116,R0520,Electronics,Yes,Yes,Yes,No,No,Warning
+C3117,R0520,Automotive,Yes,No,Yes,Yes,No,Warning
+C3118,R0520,Food,Yes,Yes,Yes,Yes,No,Valid
+C3119,R0520,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3120,R0520,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3121,R0521,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3122,R0521,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3123,R0521,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3124,R0521,Food,Yes,Yes,Yes,Yes,No,Valid
+C3125,R0521,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3126,R0521,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3127,R0522,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3128,R0522,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3129,R0522,Automotive,Yes,Yes,No,Yes,No,Warning
+C3130,R0522,Food,Yes,Yes,Yes,Yes,No,Valid
+C3131,R0522,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3132,R0522,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3133,R0523,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3134,R0523,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3135,R0523,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3136,R0523,Food,Yes,Yes,Yes,Yes,No,Valid
+C3137,R0523,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3138,R0523,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3139,R0524,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3140,R0524,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3141,R0524,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3142,R0524,Food,Yes,Yes,Yes,Yes,No,Valid
+C3143,R0524,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3144,R0524,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3145,R0525,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3146,R0525,Electronics,Yes,No,No,Yes,No,Warning
+C3147,R0525,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3148,R0525,Food,Yes,Yes,Yes,Yes,No,Valid
+C3149,R0525,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3150,R0525,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3151,R0526,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3152,R0526,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3153,R0526,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3154,R0526,Food,Yes,Yes,Yes,Yes,No,Valid
+C3155,R0526,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3156,R0526,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3157,R0527,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3158,R0527,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3159,R0527,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3160,R0527,Food,Yes,Yes,Yes,Yes,No,Valid
+C3161,R0527,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3162,R0527,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C3163,R0528,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3164,R0528,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3165,R0528,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3166,R0528,Food,Yes,Yes,Yes,No,No,Warning
+C3167,R0528,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3168,R0528,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3169,R0529,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3170,R0529,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3171,R0529,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3172,R0529,Food,Yes,Yes,Yes,Yes,No,Valid
+C3173,R0529,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3174,R0529,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3175,R0530,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3176,R0530,Electronics,Yes,Yes,Yes,No,No,Warning
+C3177,R0530,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3178,R0530,Food,Yes,Yes,Yes,Yes,No,Valid
+C3179,R0530,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3180,R0530,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3181,R0531,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3182,R0531,Electronics,Yes,No,No,Yes,No,Warning
+C3183,R0531,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3184,R0531,Food,Yes,No,Yes,Yes,No,Warning
+C3185,R0531,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3186,R0531,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3187,R0532,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3188,R0532,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3189,R0532,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3190,R0532,Food,Yes,Yes,Yes,Yes,No,Valid
+C3191,R0532,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3192,R0532,Pharmaceuticals,Yes,No,No,Yes,Yes,Restricted
+C3193,R0533,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3194,R0533,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3195,R0533,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3196,R0533,Food,Yes,Yes,Yes,No,No,Warning
+C3197,R0533,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3198,R0533,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3199,R0534,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3200,R0534,Electronics,Yes,Yes,No,Yes,No,Warning
+C3201,R0534,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3202,R0534,Food,Yes,Yes,Yes,Yes,No,Valid
+C3203,R0534,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3204,R0534,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3205,R0535,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3206,R0535,Electronics,Yes,Yes,No,Yes,No,Warning
+C3207,R0535,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3208,R0535,Food,Yes,Yes,Yes,Yes,No,Valid
+C3209,R0535,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3210,R0535,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3211,R0536,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3212,R0536,Electronics,Yes,Yes,No,Yes,No,Warning
+C3213,R0536,Automotive,Yes,Yes,Yes,No,No,Warning
+C3214,R0536,Food,Yes,No,Yes,Yes,No,Warning
+C3215,R0536,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3216,R0536,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3217,R0537,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3218,R0537,Electronics,Yes,Yes,Yes,No,No,Warning
+C3219,R0537,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3220,R0537,Food,Yes,Yes,Yes,Yes,No,Valid
+C3221,R0537,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3222,R0537,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C3223,R0538,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3224,R0538,Electronics,Yes,No,Yes,Yes,No,Warning
+C3225,R0538,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3226,R0538,Food,Yes,Yes,Yes,Yes,No,Valid
+C3227,R0538,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3228,R0538,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3229,R0539,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3230,R0539,Electronics,Yes,No,Yes,Yes,No,Warning
+C3231,R0539,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3232,R0539,Food,Yes,Yes,Yes,Yes,No,Valid
+C3233,R0539,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3234,R0539,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3235,R0540,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3236,R0540,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3237,R0540,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3238,R0540,Food,Yes,Yes,No,Yes,No,Warning
+C3239,R0540,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3240,R0540,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3241,R0541,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3242,R0541,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3243,R0541,Automotive,Yes,Yes,No,Yes,No,Warning
+C3244,R0541,Food,Yes,Yes,Yes,Yes,No,Valid
+C3245,R0541,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3246,R0541,Pharmaceuticals,Yes,Yes,No,No,Yes,Restricted
+C3247,R0542,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3248,R0542,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3249,R0542,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3250,R0542,Food,Yes,Yes,Yes,Yes,No,Valid
+C3251,R0542,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3252,R0542,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C3253,R0543,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3254,R0543,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3255,R0543,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3256,R0543,Food,Yes,Yes,Yes,Yes,No,Valid
+C3257,R0543,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3258,R0543,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3259,R0544,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3260,R0544,Electronics,Yes,No,Yes,Yes,No,Warning
+C3261,R0544,Automotive,Yes,Yes,Yes,No,No,Warning
+C3262,R0544,Food,Yes,Yes,Yes,Yes,No,Valid
+C3263,R0544,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3264,R0544,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3265,R0545,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3266,R0545,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3267,R0545,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3268,R0545,Food,Yes,No,Yes,Yes,No,Warning
+C3269,R0545,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3270,R0545,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3271,R0546,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3272,R0546,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3273,R0546,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3274,R0546,Food,Yes,Yes,Yes,Yes,No,Valid
+C3275,R0546,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3276,R0546,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3277,R0547,General Cargo,Yes,Yes,Yes,No,No,Warning
+C3278,R0547,Electronics,Yes,Yes,No,Yes,No,Warning
+C3279,R0547,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3280,R0547,Food,Yes,Yes,Yes,Yes,No,Valid
+C3281,R0547,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3282,R0547,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3283,R0548,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3284,R0548,Electronics,Yes,Yes,Yes,No,No,Warning
+C3285,R0548,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3286,R0548,Food,Yes,Yes,Yes,Yes,No,Valid
+C3287,R0548,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3288,R0548,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3289,R0549,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3290,R0549,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3291,R0549,Automotive,Yes,Yes,Yes,No,No,Warning
+C3292,R0549,Food,Yes,No,Yes,Yes,No,Warning
+C3293,R0549,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3294,R0549,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3295,R0550,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3296,R0550,Electronics,Yes,Yes,Yes,No,No,Warning
+C3297,R0550,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3298,R0550,Food,Yes,Yes,Yes,Yes,No,Valid
+C3299,R0550,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3300,R0550,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3301,R0551,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3302,R0551,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3303,R0551,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3304,R0551,Food,Yes,Yes,Yes,Yes,No,Valid
+C3305,R0551,Chemicals,Yes,No,Yes,No,No,Warning
+C3306,R0551,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3307,R0552,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3308,R0552,Electronics,Yes,Yes,No,Yes,No,Warning
+C3309,R0552,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3310,R0552,Food,Yes,Yes,Yes,Yes,No,Valid
+C3311,R0552,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3312,R0552,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3313,R0553,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3314,R0553,Electronics,Yes,No,Yes,Yes,No,Warning
+C3315,R0553,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3316,R0553,Food,Yes,Yes,No,Yes,No,Warning
+C3317,R0553,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3318,R0553,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C3319,R0554,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3320,R0554,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3321,R0554,Automotive,Yes,Yes,No,Yes,No,Warning
+C3322,R0554,Food,Yes,Yes,Yes,Yes,No,Valid
+C3323,R0554,Chemicals,Yes,No,Yes,No,No,Warning
+C3324,R0554,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3325,R0555,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3326,R0555,Electronics,Yes,Yes,No,Yes,No,Warning
+C3327,R0555,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3328,R0555,Food,Yes,Yes,Yes,Yes,No,Valid
+C3329,R0555,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3330,R0555,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3331,R0556,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3332,R0556,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3333,R0556,Automotive,Yes,Yes,No,Yes,No,Warning
+C3334,R0556,Food,Yes,Yes,Yes,Yes,No,Valid
+C3335,R0556,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3336,R0556,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3337,R0557,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3338,R0557,Electronics,Yes,No,No,Yes,No,Warning
+C3339,R0557,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3340,R0557,Food,Yes,Yes,Yes,Yes,No,Valid
+C3341,R0557,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3342,R0557,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3343,R0558,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3344,R0558,Electronics,Yes,No,Yes,Yes,No,Warning
+C3345,R0558,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3346,R0558,Food,Yes,Yes,Yes,Yes,No,Valid
+C3347,R0558,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3348,R0558,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3349,R0559,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3350,R0559,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3351,R0559,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3352,R0559,Food,Yes,Yes,Yes,Yes,No,Valid
+C3353,R0559,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3354,R0559,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C3355,R0560,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3356,R0560,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3357,R0560,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3358,R0560,Food,Yes,Yes,Yes,Yes,No,Valid
+C3359,R0560,Chemicals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3360,R0560,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3361,R0561,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3362,R0561,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3363,R0561,Automotive,Yes,No,Yes,Yes,No,Warning
+C3364,R0561,Food,Yes,Yes,Yes,No,No,Warning
+C3365,R0561,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3366,R0561,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C3367,R0562,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3368,R0562,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3369,R0562,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3370,R0562,Food,Yes,Yes,Yes,Yes,No,Valid
+C3371,R0562,Chemicals,Yes,Yes,No,No,No,Warning
+C3372,R0562,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3373,R0563,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3374,R0563,Electronics,Yes,Yes,No,Yes,No,Warning
+C3375,R0563,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3376,R0563,Food,Yes,Yes,Yes,Yes,No,Valid
+C3377,R0563,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3378,R0563,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3379,R0564,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3380,R0564,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3381,R0564,Automotive,Yes,Yes,No,No,No,Warning
+C3382,R0564,Food,Yes,Yes,Yes,Yes,No,Valid
+C3383,R0564,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3384,R0564,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3385,R0565,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3386,R0565,Electronics,Yes,No,Yes,Yes,No,Warning
+C3387,R0565,Automotive,Yes,No,Yes,Yes,No,Warning
+C3388,R0565,Food,Yes,Yes,Yes,Yes,No,Valid
+C3389,R0565,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3390,R0565,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3391,R0566,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3392,R0566,Electronics,Yes,Yes,No,Yes,No,Warning
+C3393,R0566,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3394,R0566,Food,Yes,Yes,No,Yes,No,Warning
+C3395,R0566,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3396,R0566,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3397,R0567,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3398,R0567,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3399,R0567,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3400,R0567,Food,Yes,Yes,Yes,No,No,Warning
+C3401,R0567,Chemicals,Yes,No,No,Yes,No,Warning
+C3402,R0567,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3403,R0568,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3404,R0568,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3405,R0568,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3406,R0568,Food,Yes,Yes,Yes,Yes,No,Valid
+C3407,R0568,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3408,R0568,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3409,R0569,General Cargo,Yes,Yes,Yes,No,No,Warning
+C3410,R0569,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3411,R0569,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3412,R0569,Food,Yes,Yes,Yes,Yes,No,Valid
+C3413,R0569,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3414,R0569,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3415,R0570,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3416,R0570,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3417,R0570,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3418,R0570,Food,Yes,Yes,No,No,No,Warning
+C3419,R0570,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3420,R0570,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3421,R0571,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3422,R0571,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3423,R0571,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3424,R0571,Food,Yes,Yes,Yes,Yes,No,Valid
+C3425,R0571,Chemicals,Yes,No,Yes,No,No,Warning
+C3426,R0571,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3427,R0572,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3428,R0572,Electronics,Yes,No,Yes,Yes,No,Warning
+C3429,R0572,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3430,R0572,Food,Yes,Yes,Yes,Yes,No,Valid
+C3431,R0572,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3432,R0572,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3433,R0573,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3434,R0573,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3435,R0573,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3436,R0573,Food,Yes,Yes,Yes,Yes,No,Valid
+C3437,R0573,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3438,R0573,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3439,R0574,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3440,R0574,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3441,R0574,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3442,R0574,Food,Yes,Yes,Yes,Yes,No,Valid
+C3443,R0574,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3444,R0574,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C3445,R0575,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3446,R0575,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C3447,R0575,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3448,R0575,Food,Yes,Yes,Yes,Yes,No,Valid
+C3449,R0575,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3450,R0575,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3451,R0576,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3452,R0576,Electronics,Yes,No,Yes,Yes,No,Warning
+C3453,R0576,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3454,R0576,Food,Yes,Yes,Yes,Yes,No,Valid
+C3455,R0576,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3456,R0576,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3457,R0577,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3458,R0577,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3459,R0577,Automotive,Yes,No,Yes,Yes,No,Warning
+C3460,R0577,Food,Yes,Yes,Yes,Yes,No,Valid
+C3461,R0577,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3462,R0577,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3463,R0578,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3464,R0578,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3465,R0578,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3466,R0578,Food,Yes,Yes,Yes,Yes,No,Valid
+C3467,R0578,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3468,R0578,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3469,R0579,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3470,R0579,Electronics,Yes,Yes,Yes,No,No,Warning
+C3471,R0579,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3472,R0579,Food,Yes,Yes,Yes,Yes,No,Valid
+C3473,R0579,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3474,R0579,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C3475,R0580,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3476,R0580,Electronics,Yes,Yes,No,No,No,Warning
+C3477,R0580,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3478,R0580,Food,Yes,Yes,Yes,Yes,No,Valid
+C3479,R0580,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3480,R0580,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3481,R0581,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3482,R0581,Electronics,Yes,Yes,No,Yes,No,Warning
+C3483,R0581,Automotive,Yes,Yes,Yes,No,No,Warning
+C3484,R0581,Food,Yes,Yes,Yes,Yes,No,Valid
+C3485,R0581,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3486,R0581,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3487,R0582,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3488,R0582,Electronics,Yes,No,Yes,No,No,Warning
+C3489,R0582,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3490,R0582,Food,Yes,Yes,Yes,Yes,No,Valid
+C3491,R0582,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3492,R0582,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3493,R0583,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3494,R0583,Electronics,Yes,Yes,No,No,No,Warning
+C3495,R0583,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3496,R0583,Food,Yes,Yes,Yes,Yes,No,Valid
+C3497,R0583,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3498,R0583,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3499,R0584,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3500,R0584,Electronics,Yes,No,Yes,Yes,No,Warning
+C3501,R0584,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3502,R0584,Food,Yes,Yes,Yes,Yes,No,Valid
+C3503,R0584,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3504,R0584,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3505,R0585,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3506,R0585,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3507,R0585,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3508,R0585,Food,Yes,No,No,Yes,No,Warning
+C3509,R0585,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3510,R0585,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3511,R0586,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3512,R0586,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3513,R0586,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3514,R0586,Food,Yes,Yes,Yes,Yes,No,Valid
+C3515,R0586,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3516,R0586,Pharmaceuticals,Yes,Yes,No,No,No,Warning
+C3517,R0587,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3518,R0587,Electronics,Yes,No,No,Yes,No,Warning
+C3519,R0587,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3520,R0587,Food,Yes,Yes,Yes,No,No,Warning
+C3521,R0587,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3522,R0587,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3523,R0588,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3524,R0588,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C3525,R0588,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3526,R0588,Food,Yes,Yes,Yes,No,No,Warning
+C3527,R0588,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3528,R0588,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3529,R0589,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3530,R0589,Electronics,Yes,Yes,No,Yes,No,Warning
+C3531,R0589,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3532,R0589,Food,Yes,Yes,Yes,Yes,No,Valid
+C3533,R0589,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3534,R0589,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3535,R0590,General Cargo,Yes,Yes,Yes,No,No,Warning
+C3536,R0590,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3537,R0590,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3538,R0590,Food,Yes,Yes,Yes,Yes,No,Valid
+C3539,R0590,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3540,R0590,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3541,R0591,General Cargo,Yes,Yes,Yes,No,No,Warning
+C3542,R0591,Electronics,Yes,No,Yes,Yes,No,Warning
+C3543,R0591,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3544,R0591,Food,Yes,Yes,Yes,Yes,No,Valid
+C3545,R0591,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3546,R0591,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3547,R0592,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3548,R0592,Electronics,Yes,No,No,Yes,No,Warning
+C3549,R0592,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3550,R0592,Food,Yes,Yes,Yes,Yes,No,Valid
+C3551,R0592,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3552,R0592,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3553,R0593,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3554,R0593,Electronics,Yes,Yes,No,Yes,No,Warning
+C3555,R0593,Automotive,Yes,Yes,Yes,No,No,Warning
+C3556,R0593,Food,Yes,Yes,Yes,No,No,Warning
+C3557,R0593,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3558,R0593,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3559,R0594,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3560,R0594,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3561,R0594,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3562,R0594,Food,Yes,Yes,Yes,Yes,No,Valid
+C3563,R0594,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3564,R0594,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3565,R0595,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3566,R0595,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3567,R0595,Automotive,Yes,No,Yes,Yes,No,Warning
+C3568,R0595,Food,Yes,No,Yes,Yes,No,Warning
+C3569,R0595,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3570,R0595,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3571,R0596,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3572,R0596,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3573,R0596,Automotive,Yes,Yes,Yes,No,No,Warning
+C3574,R0596,Food,Yes,Yes,Yes,Yes,No,Valid
+C3575,R0596,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3576,R0596,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3577,R0597,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3578,R0597,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3579,R0597,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3580,R0597,Food,Yes,Yes,Yes,Yes,No,Valid
+C3581,R0597,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3582,R0597,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3583,R0598,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3584,R0598,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C3585,R0598,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3586,R0598,Food,Yes,Yes,Yes,Yes,No,Valid
+C3587,R0598,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3588,R0598,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3589,R0599,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3590,R0599,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3591,R0599,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3592,R0599,Food,Yes,Yes,Yes,Yes,No,Valid
+C3593,R0599,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3594,R0599,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3595,R0600,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3596,R0600,Electronics,Yes,Yes,No,Yes,No,Warning
+C3597,R0600,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3598,R0600,Food,Yes,Yes,Yes,Yes,No,Valid
+C3599,R0600,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3600,R0600,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3601,R0601,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3602,R0601,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3603,R0601,Automotive,Yes,Yes,No,Yes,No,Warning
+C3604,R0601,Food,Yes,Yes,Yes,Yes,No,Valid
+C3605,R0601,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3606,R0601,Pharmaceuticals,Yes,No,Yes,Yes,Yes,Restricted
+C3607,R0602,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3608,R0602,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3609,R0602,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3610,R0602,Food,Yes,Yes,Yes,Yes,No,Valid
+C3611,R0602,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3612,R0602,Pharmaceuticals,Yes,No,No,No,Yes,Restricted
+C3613,R0603,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3614,R0603,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3615,R0603,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3616,R0603,Food,Yes,No,Yes,Yes,No,Warning
+C3617,R0603,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3618,R0603,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3619,R0604,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3620,R0604,Electronics,Yes,Yes,No,Yes,No,Warning
+C3621,R0604,Automotive,Yes,Yes,Yes,No,No,Warning
+C3622,R0604,Food,Yes,Yes,Yes,Yes,No,Valid
+C3623,R0604,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3624,R0604,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3625,R0605,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3626,R0605,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3627,R0605,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3628,R0605,Food,Yes,Yes,Yes,No,No,Warning
+C3629,R0605,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3630,R0605,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3631,R0606,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3632,R0606,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3633,R0606,Automotive,Yes,Yes,Yes,No,No,Warning
+C3634,R0606,Food,Yes,Yes,Yes,Yes,No,Valid
+C3635,R0606,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3636,R0606,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3637,R0607,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3638,R0607,Electronics,Yes,Yes,No,Yes,No,Warning
+C3639,R0607,Automotive,Yes,Yes,No,Yes,No,Warning
+C3640,R0607,Food,Yes,Yes,Yes,Yes,No,Valid
+C3641,R0607,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3642,R0607,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3643,R0608,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3644,R0608,Electronics,Yes,Yes,No,Yes,No,Warning
+C3645,R0608,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3646,R0608,Food,Yes,Yes,Yes,Yes,No,Valid
+C3647,R0608,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3648,R0608,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3649,R0609,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3650,R0609,Electronics,Yes,Yes,No,Yes,No,Warning
+C3651,R0609,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3652,R0609,Food,Yes,No,Yes,Yes,No,Warning
+C3653,R0609,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3654,R0609,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3655,R0610,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3656,R0610,Electronics,Yes,Yes,Yes,No,No,Warning
+C3657,R0610,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3658,R0610,Food,Yes,Yes,Yes,Yes,No,Valid
+C3659,R0610,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3660,R0610,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3661,R0611,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3662,R0611,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3663,R0611,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3664,R0611,Food,Yes,Yes,No,Yes,No,Warning
+C3665,R0611,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3666,R0611,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3667,R0612,General Cargo,Yes,Yes,Yes,No,No,Warning
+C3668,R0612,Electronics,Yes,Yes,Yes,No,No,Warning
+C3669,R0612,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3670,R0612,Food,Yes,Yes,Yes,Yes,No,Valid
+C3671,R0612,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3672,R0612,Pharmaceuticals,Yes,Yes,Yes,No,Yes,Restricted
+C3673,R0613,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3674,R0613,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3675,R0613,Automotive,Yes,Yes,No,Yes,No,Warning
+C3676,R0613,Food,Yes,Yes,Yes,Yes,No,Valid
+C3677,R0613,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3678,R0613,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3679,R0614,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3680,R0614,Electronics,Yes,No,Yes,No,No,Warning
+C3681,R0614,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3682,R0614,Food,Yes,Yes,Yes,No,No,Warning
+C3683,R0614,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3684,R0614,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3685,R0615,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3686,R0615,Electronics,Yes,No,No,Yes,No,Warning
+C3687,R0615,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3688,R0615,Food,Yes,Yes,Yes,Yes,No,Valid
+C3689,R0615,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3690,R0615,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3691,R0616,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3692,R0616,Electronics,Yes,No,Yes,No,No,Warning
+C3693,R0616,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3694,R0616,Food,Yes,Yes,Yes,Yes,No,Valid
+C3695,R0616,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3696,R0616,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3697,R0617,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3698,R0617,Electronics,Yes,Yes,No,Yes,No,Warning
+C3699,R0617,Automotive,Yes,Yes,Yes,No,No,Warning
+C3700,R0617,Food,Yes,Yes,Yes,Yes,No,Valid
+C3701,R0617,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3702,R0617,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3703,R0618,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3704,R0618,Electronics,Yes,No,Yes,Yes,No,Warning
+C3705,R0618,Automotive,Yes,No,Yes,Yes,No,Warning
+C3706,R0618,Food,Yes,Yes,Yes,Yes,No,Valid
+C3707,R0618,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3708,R0618,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3709,R0619,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3710,R0619,Electronics,Yes,No,Yes,Yes,No,Warning
+C3711,R0619,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3712,R0619,Food,Yes,Yes,Yes,Yes,No,Valid
+C3713,R0619,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3714,R0619,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3715,R0620,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3716,R0620,Electronics,Yes,No,Yes,Yes,No,Warning
+C3717,R0620,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3718,R0620,Food,Yes,Yes,Yes,Yes,No,Valid
+C3719,R0620,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3720,R0620,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3721,R0621,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3722,R0621,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3723,R0621,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3724,R0621,Food,Yes,Yes,Yes,Yes,No,Valid
+C3725,R0621,Chemicals,Yes,No,Yes,No,No,Warning
+C3726,R0621,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3727,R0622,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3728,R0622,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3729,R0622,Automotive,Yes,Yes,No,Yes,No,Warning
+C3730,R0622,Food,Yes,Yes,Yes,Yes,No,Valid
+C3731,R0622,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3732,R0622,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C3733,R0623,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3734,R0623,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3735,R0623,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3736,R0623,Food,Yes,Yes,Yes,Yes,No,Valid
+C3737,R0623,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3738,R0623,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3739,R0624,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3740,R0624,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3741,R0624,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3742,R0624,Food,Yes,Yes,Yes,Yes,No,Valid
+C3743,R0624,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3744,R0624,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3745,R0625,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3746,R0625,Electronics,Yes,No,Yes,Yes,No,Warning
+C3747,R0625,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3748,R0625,Food,Yes,No,Yes,Yes,No,Warning
+C3749,R0625,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3750,R0625,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3751,R0626,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3752,R0626,Electronics,Yes,Yes,Yes,Yes,Yes,Restricted
+C3753,R0626,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3754,R0626,Food,Yes,Yes,Yes,Yes,No,Valid
+C3755,R0626,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3756,R0626,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3757,R0627,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3758,R0627,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3759,R0627,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3760,R0627,Food,Yes,Yes,Yes,Yes,No,Valid
+C3761,R0627,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3762,R0627,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3763,R0628,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3764,R0628,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3765,R0628,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3766,R0628,Food,Yes,Yes,Yes,Yes,No,Valid
+C3767,R0628,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3768,R0628,Pharmaceuticals,Yes,No,Yes,Yes,No,Warning
+C3769,R0629,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3770,R0629,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3771,R0629,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3772,R0629,Food,Yes,Yes,Yes,Yes,No,Valid
+C3773,R0629,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3774,R0629,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3775,R0630,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3776,R0630,Electronics,Yes,Yes,No,Yes,No,Warning
+C3777,R0630,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3778,R0630,Food,Yes,No,Yes,Yes,No,Warning
+C3779,R0630,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3780,R0630,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C3781,R0631,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3782,R0631,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3783,R0631,Automotive,Yes,Yes,No,Yes,No,Warning
+C3784,R0631,Food,Yes,Yes,Yes,Yes,No,Valid
+C3785,R0631,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3786,R0631,Pharmaceuticals,Yes,No,No,Yes,No,Warning
+C3787,R0632,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3788,R0632,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3789,R0632,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3790,R0632,Food,Yes,Yes,Yes,Yes,No,Valid
+C3791,R0632,Chemicals,Yes,No,Yes,No,No,Warning
+C3792,R0632,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3793,R0633,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3794,R0633,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3795,R0633,Automotive,Yes,Yes,Yes,No,No,Warning
+C3796,R0633,Food,Yes,Yes,Yes,Yes,No,Valid
+C3797,R0633,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3798,R0633,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3799,R0634,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3800,R0634,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3801,R0634,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3802,R0634,Food,Yes,Yes,No,Yes,No,Warning
+C3803,R0634,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3804,R0634,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3805,R0635,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3806,R0635,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3807,R0635,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3808,R0635,Food,Yes,Yes,Yes,Yes,No,Valid
+C3809,R0635,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3810,R0635,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3811,R0636,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3812,R0636,Electronics,Yes,Yes,No,Yes,No,Warning
+C3813,R0636,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3814,R0636,Food,Yes,Yes,Yes,Yes,No,Valid
+C3815,R0636,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3816,R0636,Pharmaceuticals,Yes,No,Yes,No,No,Warning
+C3817,R0637,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3818,R0637,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3819,R0637,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3820,R0637,Food,Yes,Yes,Yes,Yes,No,Valid
+C3821,R0637,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3822,R0637,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3823,R0638,General Cargo,Yes,No,Yes,Yes,No,Warning
+C3824,R0638,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3825,R0638,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3826,R0638,Food,Yes,No,Yes,Yes,No,Warning
+C3827,R0638,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3828,R0638,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3829,R0639,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3830,R0639,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3831,R0639,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3832,R0639,Food,Yes,Yes,No,Yes,No,Warning
+C3833,R0639,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3834,R0639,Pharmaceuticals,Yes,Yes,Yes,No,No,Warning
+C3835,R0640,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3836,R0640,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3837,R0640,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3838,R0640,Food,Yes,Yes,Yes,Yes,No,Valid
+C3839,R0640,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3840,R0640,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3841,R0641,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3842,R0641,Electronics,Yes,Yes,No,Yes,No,Warning
+C3843,R0641,Automotive,Yes,Yes,Yes,No,No,Warning
+C3844,R0641,Food,Yes,Yes,Yes,Yes,No,Valid
+C3845,R0641,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3846,R0641,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3847,R0642,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3848,R0642,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3849,R0642,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3850,R0642,Food,Yes,Yes,Yes,Yes,No,Valid
+C3851,R0642,Chemicals,Yes,No,Yes,No,No,Warning
+C3852,R0642,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3853,R0643,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3854,R0643,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3855,R0643,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3856,R0643,Food,Yes,No,Yes,Yes,No,Warning
+C3857,R0643,Chemicals,Yes,Yes,Yes,No,Yes,Restricted
+C3858,R0643,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3859,R0644,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3860,R0644,Electronics,Yes,No,Yes,Yes,No,Warning
+C3861,R0644,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3862,R0644,Food,Yes,Yes,Yes,No,No,Warning
+C3863,R0644,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3864,R0644,Pharmaceuticals,Yes,Yes,No,Yes,No,Warning
+C3865,R0645,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3866,R0645,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3867,R0645,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3868,R0645,Food,Yes,No,Yes,Yes,No,Warning
+C3869,R0645,Chemicals,Yes,No,No,No,No,Warning
+C3870,R0645,Pharmaceuticals,Yes,Yes,Yes,Yes,Yes,Restricted
+C3871,R0646,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3872,R0646,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3873,R0646,Automotive,Yes,Yes,No,Yes,No,Warning
+C3874,R0646,Food,Yes,No,Yes,Yes,No,Warning
+C3875,R0646,Chemicals,Yes,Yes,Yes,No,No,Warning
+C3876,R0646,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3877,R0647,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3878,R0647,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3879,R0647,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3880,R0647,Food,Yes,Yes,Yes,Yes,No,Valid
+C3881,R0647,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3882,R0647,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3883,R0648,General Cargo,Yes,Yes,No,Yes,No,Warning
+C3884,R0648,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3885,R0648,Automotive,Yes,No,Yes,Yes,No,Warning
+C3886,R0648,Food,Yes,Yes,Yes,Yes,No,Valid
+C3887,R0648,Chemicals,Yes,Yes,No,Yes,No,Warning
+C3888,R0648,Pharmaceuticals,Yes,Yes,No,Yes,Yes,Restricted
+C3889,R0649,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3890,R0649,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3891,R0649,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3892,R0649,Food,Yes,Yes,Yes,Yes,No,Valid
+C3893,R0649,Chemicals,Yes,Yes,Yes,Yes,No,Valid
+C3894,R0649,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid
+C3895,R0650,General Cargo,Yes,Yes,Yes,Yes,No,Valid
+C3896,R0650,Electronics,Yes,Yes,Yes,Yes,No,Valid
+C3897,R0650,Automotive,Yes,Yes,Yes,Yes,No,Valid
+C3898,R0650,Food,Yes,Yes,No,Yes,No,Warning
+C3899,R0650,Chemicals,Yes,No,Yes,Yes,No,Warning
+C3900,R0650,Pharmaceuticals,Yes,Yes,Yes,Yes,No,Valid

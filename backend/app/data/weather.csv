@@ -1,0 +1,651 @@
+route_id,region,wind_speed_knots,wave_height_m,visibility_km,storm_probability,weather_condition
+R0001,Mediterranean & Red Sea,19.9,2.5,13.7,17,Partly cloudy
+R0002,Mediterranean & Red Sea,15.3,1.7,16.4,8,Clear
+R0003,Mediterranean & Red Sea,23.2,3.1,11.9,24,Rough seas
+R0004,Mediterranean & Red Sea,24.9,3.5,10.9,27,Rough seas
+R0005,Mediterranean & Red Sea,15.7,1.7,16.2,9,Clear
+R0006,Indian Ocean,17.9,2.6,14.5,17,Partly cloudy
+R0007,Indian Ocean,27.3,4.3,9.1,36,Rough seas
+R0008,Indian Ocean,13.4,1.7,17.1,8,Clear
+R0009,Indian Ocean,15.7,2.2,15.7,13,Clear
+R0010,Indian Ocean,17.6,2.5,14.6,17,Partly cloudy
+R0011,Mediterranean & Red Sea,11.8,1.0,18.4,1,Clear
+R0012,Mediterranean & Red Sea,14.4,1.5,16.9,6,Clear
+R0013,Mediterranean & Red Sea,26.0,3.7,10.3,30,Rough seas
+R0014,Mediterranean & Red Sea,25.9,3.6,10.4,29,Rough seas
+R0015,Mediterranean & Red Sea,22.3,3.0,12.4,22,Rough seas
+R0016,Mediterranean & Red Sea,14.7,1.6,16.7,7,Clear
+R0017,Mediterranean & Red Sea,19.4,2.4,14.0,16,Partly cloudy
+R0018,Mediterranean & Red Sea,14.9,1.6,16.6,7,Clear
+R0019,Mediterranean & Red Sea,14.4,1.5,16.9,6,Clear
+R0020,Mediterranean & Red Sea,25.1,3.5,10.8,28,Rough seas
+R0021,Mediterranean & Red Sea,16.3,1.9,15.8,10,Partly cloudy
+R0022,Mediterranean & Red Sea,18.2,2.2,14.7,14,Partly cloudy
+R0023,Mediterranean & Red Sea,14.4,1.5,16.9,6,Clear
+R0024,Mediterranean & Red Sea,24.1,3.3,11.4,26,Rough seas
+R0025,Mediterranean & Red Sea,13.7,1.4,17.3,5,Clear
+R0026,Mediterranean & Red Sea,15.4,1.7,16.3,8,Clear
+R0027,Mediterranean & Red Sea,19.7,2.5,13.9,17,Partly cloudy
+R0028,Mediterranean & Red Sea,24.3,3.3,11.2,26,Rough seas
+R0029,Mediterranean & Red Sea,25.0,3.5,10.9,28,Rough seas
+R0030,Mediterranean & Red Sea,17.1,2.0,15.4,12,Partly cloudy
+R0031,Indian Ocean,13.9,1.8,16.8,9,Clear
+R0032,Indian Ocean,23.1,3.5,11.5,28,Rough seas
+R0033,Indian Ocean,16.5,2.3,15.3,15,Clear
+R0034,Indian Ocean,24.4,3.8,10.8,30,Rough seas
+R0035,Indian Ocean,20.8,3.1,12.9,23,Rough seas
+R0036,Indian Ocean,23.4,3.6,11.3,28,Rough seas
+R0037,Indian Ocean,26.7,4.2,9.4,35,Rough seas
+R0038,Indian Ocean,19.6,2.9,13.5,21,Partly cloudy
+R0039,Indian Ocean,15.6,2.1,15.8,13,Clear
+R0040,Indian Ocean,20.2,3.0,13.2,22,Rough seas
+R0041,Indian Ocean,20.8,3.1,12.8,23,Rough seas
+R0042,Indian Ocean,25.9,4.0,9.9,33,Rough seas
+R0043,Indian Ocean,16.3,2.3,15.4,14,Clear
+R0044,Indian Ocean,21.5,3.2,12.4,25,Rough seas
+R0045,Indian Ocean,23.6,3.6,11.2,29,Rough seas
+R0046,Indian Ocean,13.1,1.7,17.2,8,Clear
+R0047,Indian Ocean,20.1,3.0,13.2,22,Rough seas
+R0048,Indian Ocean,26.5,4.2,9.6,34,Rough seas
+R0049,Indian Ocean,18.0,2.6,14.4,18,Partly cloudy
+R0050,Indian Ocean,28.5,4.5,8.4,39,Rough seas
+R0051,East Asian Seas,24.0,3.5,9.7,34,Rough seas
+R0052,East Asian Seas,19.5,2.7,12.3,24,Clear
+R0053,East Asian Seas,18.7,2.6,12.7,23,Clear
+R0054,East Asian Seas,18.9,2.6,12.6,23,Clear
+R0055,East Asian Seas,26.7,4.0,8.2,39,Rough seas
+R0056,Indian Ocean,21.1,3.2,12.7,24,Rough seas
+R0057,Indian Ocean,19.8,2.9,13.4,21,Partly cloudy
+R0058,Indian Ocean,16.3,2.3,15.4,14,Clear
+R0059,Indian Ocean,24.7,3.8,10.6,31,Rough seas
+R0060,Indian Ocean,20.5,3.1,13.0,23,Rough seas
+R0061,Indian Ocean,21.5,3.2,12.4,25,Rough seas
+R0062,Indian Ocean,16.4,2.3,15.4,14,Clear
+R0063,Indian Ocean,22.8,3.5,11.7,27,Rough seas
+R0064,Indian Ocean,15.7,2.2,15.7,13,Clear
+R0065,Indian Ocean,18.7,2.7,14.0,19,Partly cloudy
+R0066,Indian Ocean,14.0,1.8,16.7,10,Clear
+R0067,Indian Ocean,17.5,2.5,14.7,17,Partly cloudy
+R0068,Indian Ocean,18.2,2.6,14.3,18,Partly cloudy
+R0069,Indian Ocean,18.6,2.7,14.1,19,Partly cloudy
+R0070,Indian Ocean,18.9,2.8,13.9,19,Partly cloudy
+R0071,Mediterranean & Red Sea,13.2,1.3,17.6,4,Clear
+R0072,Mediterranean & Red Sea,18.5,2.3,14.5,15,Partly cloudy
+R0073,Mediterranean & Red Sea,15.3,1.7,16.4,8,Clear
+R0074,Mediterranean & Red Sea,18.8,2.3,14.4,15,Partly cloudy
+R0075,Mediterranean & Red Sea,23.6,3.2,11.7,25,Rough seas
+R0076,Mediterranean & Red Sea,13.5,1.3,17.4,5,Clear
+R0077,Mediterranean & Red Sea,14.1,1.5,17.1,6,Clear
+R0078,Mediterranean & Red Sea,17.9,2.2,14.9,13,Partly cloudy
+R0079,Mediterranean & Red Sea,20.6,2.6,13.4,19,Partly cloudy
+R0080,Mediterranean & Red Sea,15.9,1.8,16.0,9,Clear
+R0081,Mediterranean & Red Sea,11.5,1.0,18.5,1,Clear
+R0082,Mediterranean & Red Sea,24.0,3.3,11.4,25,Rough seas
+R0083,Mediterranean & Red Sea,18.5,2.3,14.6,14,Partly cloudy
+R0084,Mediterranean & Red Sea,19.7,2.5,13.9,17,Partly cloudy
+R0085,Mediterranean & Red Sea,23.8,3.3,11.5,25,Rough seas
+R0086,Mediterranean & Red Sea,16.2,1.8,15.9,10,Partly cloudy
+R0087,Mediterranean & Red Sea,19.3,2.4,14.1,16,Partly cloudy
+R0088,Mediterranean & Red Sea,20.9,2.7,13.2,19,Partly cloudy
+R0089,Mediterranean & Red Sea,20.8,2.7,13.2,19,Partly cloudy
+R0090,Mediterranean & Red Sea,16.0,1.8,16.0,10,Partly cloudy
+R0091,Mediterranean & Red Sea,11.4,0.9,18.7,0,Clear
+R0092,Mediterranean & Red Sea,15.4,1.7,16.4,8,Clear
+R0093,Mediterranean & Red Sea,15.0,1.6,16.6,8,Clear
+R0094,Mediterranean & Red Sea,16.2,1.8,15.9,10,Partly cloudy
+R0095,Mediterranean & Red Sea,15.3,1.7,16.4,8,Clear
+R0096,Mediterranean & Red Sea,20.5,2.6,13.4,19,Partly cloudy
+R0097,Mediterranean & Red Sea,23.2,3.1,11.9,24,Rough seas
+R0098,Mediterranean & Red Sea,13.6,1.3,17.4,5,Clear
+R0099,Mediterranean & Red Sea,23.1,3.1,11.9,24,Rough seas
+R0100,Mediterranean & Red Sea,20.4,2.6,13.5,18,Partly cloudy
+R0101,Mediterranean & Red Sea,19.7,2.5,13.9,17,Partly cloudy
+R0102,Mediterranean & Red Sea,23.2,3.1,11.9,24,Rough seas
+R0103,Mediterranean & Red Sea,22.5,3.0,12.3,23,Rough seas
+R0104,Mediterranean & Red Sea,13.2,1.3,17.6,4,Clear
+R0105,Mediterranean & Red Sea,23.6,3.2,11.7,25,Rough seas
+R0106,Indian Ocean,12.3,1.5,17.7,6,Clear
+R0107,Indian Ocean,17.0,2.4,15.0,15,Clear
+R0108,Indian Ocean,25.9,4.1,9.9,33,Rough seas
+R0109,Indian Ocean,25.8,4.0,10.0,33,Rough seas
+R0110,Indian Ocean,20.4,3.0,13.1,22,Rough seas
+R0111,Indian Ocean,11.1,1.3,18.4,4,Clear
+R0112,Indian Ocean,26.8,4.2,9.4,35,Rough seas
+R0113,Indian Ocean,19.4,2.8,13.6,20,Partly cloudy
+R0114,Indian Ocean,25.3,3.9,10.3,32,Rough seas
+R0115,Indian Ocean,22.9,3.5,11.6,27,Rough seas
+R0116,Indian Ocean,16.0,2.2,15.6,14,Clear
+R0117,Indian Ocean,26.3,4.1,9.7,34,Rough seas
+R0118,Indian Ocean,26.2,4.1,9.7,34,Rough seas
+R0119,Indian Ocean,27.2,4.3,9.2,36,Rough seas
+R0120,Indian Ocean,16.7,2.4,15.2,15,Clear
+R0121,Indian Ocean,24.5,3.8,10.7,30,Rough seas
+R0122,Indian Ocean,18.5,2.7,14.2,18,Partly cloudy
+R0123,Indian Ocean,26.3,4.1,9.7,34,Rough seas
+R0124,Indian Ocean,14.6,2.0,16.4,11,Clear
+R0125,Indian Ocean,19.8,2.9,13.4,21,Partly cloudy
+R0126,Indian Ocean,12.4,1.6,17.6,6,Clear
+R0127,Indian Ocean,14.0,1.8,16.7,10,Clear
+R0128,Indian Ocean,26.3,4.1,9.7,34,Rough seas
+R0129,Indian Ocean,24.9,3.9,10.5,31,Rough seas
+R0130,Indian Ocean,14.7,2.0,16.3,11,Clear
+R0131,Indian Ocean,13.1,1.7,17.2,8,Clear
+R0132,Indian Ocean,14.8,2.0,16.3,11,Clear
+R0133,Indian Ocean,13.6,1.8,17.0,9,Clear
+R0134,Indian Ocean,24.0,3.7,11.0,30,Rough seas
+R0135,Indian Ocean,17.2,2.4,14.9,16,Partly cloudy
+R0136,Indian Ocean,23.3,3.6,11.4,28,Rough seas
+R0137,Indian Ocean,26.5,4.2,9.6,34,Rough seas
+R0138,Indian Ocean,25.5,4.0,10.2,32,Rough seas
+R0139,Indian Ocean,16.0,2.2,15.6,14,Clear
+R0140,Indian Ocean,25.8,4.0,10.0,33,Rough seas
+R0141,Indian Ocean,19.7,2.9,13.5,21,Partly cloudy
+R0142,Indian Ocean,15.7,2.2,15.7,13,Clear
+R0143,Indian Ocean,26.9,4.2,9.4,35,Rough seas
+R0144,Indian Ocean,22.5,3.4,11.8,27,Rough seas
+R0145,Indian Ocean,16.2,2.3,15.5,14,Clear
+R0146,Mediterranean & Red Sea,18.2,2.2,14.7,14,Partly cloudy
+R0147,Mediterranean & Red Sea,13.8,1.4,17.3,5,Clear
+R0148,Mediterranean & Red Sea,16.0,1.8,16.0,10,Partly cloudy
+R0149,Mediterranean & Red Sea,15.6,1.7,16.2,9,Clear
+R0150,Mediterranean & Red Sea,20.2,2.6,13.6,18,Partly cloudy
+R0151,Mediterranean & Red Sea,20.6,2.7,13.4,19,Partly cloudy
+R0152,Mediterranean & Red Sea,19.8,2.5,13.8,17,Partly cloudy
+R0153,Mediterranean & Red Sea,24.6,3.4,11.1,27,Rough seas
+R0154,Mediterranean & Red Sea,25.0,3.5,10.9,27,Rough seas
+R0155,Mediterranean & Red Sea,23.3,3.2,11.8,24,Rough seas
+R0156,Mediterranean & Red Sea,10.9,0.9,18.9,0,Clear
+R0157,Mediterranean & Red Sea,18.6,2.3,14.5,15,Partly cloudy
+R0158,Mediterranean & Red Sea,24.9,3.5,10.9,27,Rough seas
+R0159,Mediterranean & Red Sea,23.2,3.1,11.9,24,Rough seas
+R0160,Mediterranean & Red Sea,15.5,1.7,16.3,9,Clear
+R0161,Mediterranean & Red Sea,20.4,2.6,13.5,18,Partly cloudy
+R0162,Mediterranean & Red Sea,24.5,3.4,11.2,26,Rough seas
+R0163,Mediterranean & Red Sea,23.9,3.3,11.5,25,Rough seas
+R0164,Mediterranean & Red Sea,16.4,1.9,15.8,10,Partly cloudy
+R0165,Mediterranean & Red Sea,18.8,2.3,14.4,15,Partly cloudy
+R0166,Indian Ocean,10.8,1.2,18.5,3,Clear
+R0167,Indian Ocean,16.1,2.2,15.5,14,Clear
+R0168,Indian Ocean,26.3,4.1,9.7,34,Rough seas
+R0169,Indian Ocean,23.0,3.5,11.6,27,Rough seas
+R0170,Indian Ocean,17.5,2.5,14.7,16,Partly cloudy
+R0171,Indian Ocean,18.3,2.6,14.2,18,Partly cloudy
+R0172,Indian Ocean,15.5,2.1,15.9,12,Clear
+R0173,Indian Ocean,13.8,1.8,16.9,9,Clear
+R0174,Indian Ocean,16.8,2.4,15.1,15,Clear
+R0175,Indian Ocean,22.7,3.5,11.8,27,Rough seas
+R0176,Indian Ocean,24.6,3.8,10.6,31,Rough seas
+R0177,Indian Ocean,22.4,3.4,11.9,26,Rough seas
+R0178,Indian Ocean,25.1,3.9,10.4,32,Rough seas
+R0179,Indian Ocean,16.8,2.4,15.1,15,Clear
+R0180,Indian Ocean,23.9,3.7,11.0,29,Rough seas
+R0181,Mediterranean & Red Sea,18.8,2.3,14.4,15,Partly cloudy
+R0182,Mediterranean & Red Sea,22.7,3.0,12.2,23,Rough seas
+R0183,Mediterranean & Red Sea,25.2,3.5,10.7,28,Rough seas
+R0184,Mediterranean & Red Sea,25.6,3.6,10.5,29,Rough seas
+R0185,Mediterranean & Red Sea,15.5,1.7,16.3,9,Clear
+R0186,Mediterranean & Red Sea,10.0,0.7,19.4,0,Clear
+R0187,Mediterranean & Red Sea,17.3,2.0,15.3,12,Partly cloudy
+R0188,Mediterranean & Red Sea,15.3,1.7,16.4,8,Clear
+R0189,Mediterranean & Red Sea,26.7,3.8,9.9,31,Rough seas
+R0190,Mediterranean & Red Sea,20.9,2.7,13.2,19,Partly cloudy
+R0191,Indian Ocean,21.8,3.3,12.2,25,Rough seas
+R0192,Indian Ocean,24.0,3.7,11.0,30,Rough seas
+R0193,Indian Ocean,25.8,4.0,10.0,33,Rough seas
+R0194,Indian Ocean,24.3,3.7,10.8,30,Rough seas
+R0195,Indian Ocean,20.2,3.0,13.2,22,Rough seas
+R0196,Indian Ocean,22.7,3.5,11.8,27,Rough seas
+R0197,Indian Ocean,26.8,4.2,9.4,35,Rough seas
+R0198,Indian Ocean,18.0,2.6,14.4,18,Partly cloudy
+R0199,Indian Ocean,22.4,3.4,11.9,26,Rough seas
+R0200,Indian Ocean,27.0,4.2,9.3,35,Rough seas
+R0201,Indian Ocean,24.4,3.8,10.8,30,Rough seas
+R0202,Indian Ocean,18.6,2.7,14.1,19,Partly cloudy
+R0203,Indian Ocean,20.5,3.0,13.0,22,Rough seas
+R0204,Indian Ocean,26.4,4.1,9.6,34,Rough seas
+R0205,Indian Ocean,26.3,4.1,9.7,34,Rough seas
+R0206,Mediterranean & Red Sea,17.5,2.1,15.2,12,Partly cloudy
+R0207,Mediterranean & Red Sea,20.8,2.7,13.3,19,Partly cloudy
+R0208,Mediterranean & Red Sea,20.9,2.7,13.2,19,Partly cloudy
+R0209,Mediterranean & Red Sea,23.5,3.2,11.7,25,Rough seas
+R0210,Mediterranean & Red Sea,26.1,3.7,10.2,30,Rough seas
+R0211,Mediterranean & Red Sea,23.5,3.2,11.7,25,Rough seas
+R0212,Mediterranean & Red Sea,21.7,2.9,12.7,21,Partly cloudy
+R0213,Mediterranean & Red Sea,20.5,2.6,13.5,18,Partly cloudy
+R0214,Mediterranean & Red Sea,20.3,2.6,13.5,18,Partly cloudy
+R0215,Mediterranean & Red Sea,24.8,3.4,11.0,27,Rough seas
+R0216,Mediterranean & Red Sea,11.6,1.0,18.5,1,Clear
+R0217,Mediterranean & Red Sea,23.3,3.2,11.8,24,Rough seas
+R0218,Mediterranean & Red Sea,12.8,1.2,17.8,3,Clear
+R0219,Mediterranean & Red Sea,23.3,3.2,11.8,24,Rough seas
+R0220,Mediterranean & Red Sea,18.3,2.2,14.7,14,Partly cloudy
+R0221,Indian Ocean,12.3,1.5,17.7,6,Clear
+R0222,Indian Ocean,18.6,2.7,14.1,19,Partly cloudy
+R0223,Indian Ocean,26.1,4.1,9.8,34,Rough seas
+R0224,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0225,Indian Ocean,16.9,2.4,15.0,15,Clear
+R0226,Indian Ocean,22.6,3.4,11.8,27,Rough seas
+R0227,Indian Ocean,23.9,3.7,11.0,29,Rough seas
+R0228,Indian Ocean,13.8,1.8,16.8,9,Clear
+R0229,Indian Ocean,25.3,3.9,10.3,32,Rough seas
+R0230,Indian Ocean,26.1,4.1,9.8,34,Rough seas
+R0231,Indian Ocean,15.8,2.2,15.7,13,Clear
+R0232,Indian Ocean,16.0,2.2,15.6,14,Clear
+R0233,Indian Ocean,15.1,2.0,16.1,12,Clear
+R0234,Indian Ocean,21.9,3.3,12.2,25,Rough seas
+R0235,Indian Ocean,16.2,2.2,15.5,14,Clear
+R0236,Indian Ocean,23.6,3.6,11.3,29,Rough seas
+R0237,Indian Ocean,27.0,4.3,9.3,36,Rough seas
+R0238,Indian Ocean,21.6,3.3,12.4,25,Rough seas
+R0239,Indian Ocean,27.8,4.4,8.8,37,Rough seas
+R0240,Indian Ocean,23.7,3.6,11.2,29,Rough seas
+R0241,Indian Ocean,14.7,2.0,16.3,11,Clear
+R0242,Indian Ocean,23.9,3.7,11.1,29,Rough seas
+R0243,Indian Ocean,13.7,1.8,16.9,9,Clear
+R0244,Indian Ocean,21.2,3.2,12.6,24,Rough seas
+R0245,Indian Ocean,26.2,4.1,9.7,34,Rough seas
+R0246,Indian Ocean,20.6,3.1,13.0,23,Rough seas
+R0247,Indian Ocean,25.2,3.9,10.3,32,Rough seas
+R0248,Indian Ocean,23.5,3.6,11.3,29,Rough seas
+R0249,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0250,Indian Ocean,20.6,3.1,12.9,23,Rough seas
+R0251,Indian Ocean,23.3,3.6,11.4,28,Rough seas
+R0252,Indian Ocean,18.6,2.7,14.1,19,Partly cloudy
+R0253,Indian Ocean,18.0,2.6,14.4,18,Partly cloudy
+R0254,Indian Ocean,25.2,3.9,10.3,32,Rough seas
+R0255,Indian Ocean,27.7,4.4,8.9,37,Rough seas
+R0256,Indian Ocean,12.0,1.5,17.8,6,Clear
+R0257,Indian Ocean,17.1,2.4,15.0,16,Partly cloudy
+R0258,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0259,Indian Ocean,20.9,3.1,12.8,23,Rough seas
+R0260,Indian Ocean,18.3,2.6,14.2,18,Partly cloudy
+R0261,Indian Ocean,14.5,1.9,16.4,11,Clear
+R0262,Indian Ocean,25.4,4.0,10.2,32,Rough seas
+R0263,Indian Ocean,19.9,2.9,13.3,21,Partly cloudy
+R0264,Indian Ocean,15.6,2.1,15.8,13,Clear
+R0265,Indian Ocean,22.7,3.5,11.8,27,Rough seas
+R0266,East Asian Seas,24.8,3.7,9.3,35,Rough seas
+R0267,East Asian Seas,27.8,4.2,7.6,41,Stormy
+R0268,East Asian Seas,27.8,4.2,7.6,41,Stormy
+R0269,East Asian Seas,29.0,4.5,6.8,44,Stormy
+R0270,East Asian Seas,26.5,4.0,8.3,39,Rough seas
+R0271,Mediterranean & Red Sea,13.4,1.3,17.5,4,Clear
+R0272,Mediterranean & Red Sea,13.9,1.4,17.2,5,Clear
+R0273,Mediterranean & Red Sea,21.3,2.8,13.0,20,Partly cloudy
+R0274,Mediterranean & Red Sea,25.3,3.5,10.7,28,Rough seas
+R0275,Mediterranean & Red Sea,26.9,3.8,9.8,31,Rough seas
+R0276,Mediterranean & Red Sea,18.5,2.3,14.6,15,Partly cloudy
+R0277,Mediterranean & Red Sea,22.5,3.0,12.3,22,Rough seas
+R0278,Mediterranean & Red Sea,12.7,1.2,17.9,3,Clear
+R0279,Mediterranean & Red Sea,18.6,2.3,14.5,15,Partly cloudy
+R0280,Mediterranean & Red Sea,19.7,2.5,13.9,17,Partly cloudy
+R0281,Indian Ocean,22.1,3.3,12.1,26,Rough seas
+R0282,Indian Ocean,20.4,3.0,13.1,22,Rough seas
+R0283,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0284,Indian Ocean,17.0,2.4,15.0,16,Partly cloudy
+R0285,Indian Ocean,27.1,4.3,9.2,36,Rough seas
+R0286,Indian Ocean,23.4,3.6,11.3,28,Rough seas
+R0287,Indian Ocean,19.2,2.8,13.7,20,Partly cloudy
+R0288,Indian Ocean,15.5,2.1,15.8,13,Clear
+R0289,Indian Ocean,18.9,2.8,13.9,19,Partly cloudy
+R0290,Indian Ocean,23.9,3.7,11.1,29,Rough seas
+R0291,Indian Ocean,21.9,3.3,12.2,25,Rough seas
+R0292,Indian Ocean,19.5,2.9,13.6,20,Partly cloudy
+R0293,Indian Ocean,14.5,1.9,16.4,10,Clear
+R0294,Indian Ocean,24.9,3.9,10.5,31,Rough seas
+R0295,Indian Ocean,27.2,4.3,9.2,36,Rough seas
+R0296,Mediterranean & Red Sea,12.4,1.1,18.1,2,Clear
+R0297,Mediterranean & Red Sea,24.7,3.4,11.0,27,Rough seas
+R0298,Mediterranean & Red Sea,13.7,1.4,17.3,5,Clear
+R0299,Mediterranean & Red Sea,19.7,2.5,13.9,17,Partly cloudy
+R0300,Mediterranean & Red Sea,21.9,2.9,12.6,21,Partly cloudy
+R0301,Mediterranean & Red Sea,17.5,2.1,15.1,13,Partly cloudy
+R0302,Mediterranean & Red Sea,23.7,3.2,11.6,25,Rough seas
+R0303,Mediterranean & Red Sea,22.4,3.0,12.3,22,Rough seas
+R0304,Mediterranean & Red Sea,22.8,3.1,12.1,23,Rough seas
+R0305,Mediterranean & Red Sea,24.3,3.3,11.2,26,Rough seas
+R0306,Indian Ocean,18.6,2.7,14.1,19,Partly cloudy
+R0307,Indian Ocean,16.8,2.4,15.1,15,Clear
+R0308,Indian Ocean,19.2,2.8,13.8,20,Partly cloudy
+R0309,Indian Ocean,15.9,2.2,15.6,13,Clear
+R0310,Indian Ocean,24.1,3.7,10.9,30,Rough seas
+R0311,Indian Ocean,20.8,3.1,12.8,23,Rough seas
+R0312,Indian Ocean,23.1,3.5,11.5,28,Rough seas
+R0313,Indian Ocean,17.9,2.6,14.5,17,Partly cloudy
+R0314,Indian Ocean,17.4,2.5,14.8,16,Partly cloudy
+R0315,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0316,Indian Ocean,20.6,3.1,12.9,23,Rough seas
+R0317,Indian Ocean,18.4,2.7,14.2,18,Partly cloudy
+R0318,Indian Ocean,25.7,4.0,10.0,33,Rough seas
+R0319,Indian Ocean,18.8,2.7,14.0,19,Partly cloudy
+R0320,Indian Ocean,15.4,2.1,15.9,12,Clear
+R0321,Indian Ocean,14.9,2.0,16.2,11,Clear
+R0322,Indian Ocean,21.5,3.2,12.5,24,Rough seas
+R0323,Indian Ocean,19.8,2.9,13.4,21,Partly cloudy
+R0324,Indian Ocean,23.9,3.7,11.1,29,Rough seas
+R0325,Indian Ocean,19.4,2.8,13.7,20,Partly cloudy
+R0326,Indian Ocean,14.7,2.0,16.3,11,Clear
+R0327,Indian Ocean,22.0,3.3,12.1,26,Rough seas
+R0328,Indian Ocean,26.6,4.2,9.5,35,Rough seas
+R0329,Indian Ocean,14.6,2.0,16.3,11,Clear
+R0330,Indian Ocean,25.1,3.9,10.4,32,Rough seas
+R0331,Mediterranean & Red Sea,21.2,2.8,13.0,20,Partly cloudy
+R0332,Mediterranean & Red Sea,20.3,2.6,13.5,18,Partly cloudy
+R0333,Mediterranean & Red Sea,18.8,2.3,14.4,15,Partly cloudy
+R0334,Mediterranean & Red Sea,16.3,1.9,15.8,10,Partly cloudy
+R0335,Mediterranean & Red Sea,23.6,3.2,11.7,25,Rough seas
+R0336,Mediterranean & Red Sea,19.0,2.3,14.3,15,Partly cloudy
+R0337,Mediterranean & Red Sea,18.3,2.2,14.7,14,Partly cloudy
+R0338,Mediterranean & Red Sea,22.4,3.0,12.4,22,Rough seas
+R0339,Mediterranean & Red Sea,18.8,2.3,14.4,15,Partly cloudy
+R0340,Mediterranean & Red Sea,22.3,3.0,12.4,22,Rough seas
+R0341,Mediterranean & Red Sea,18.8,2.3,14.4,15,Partly cloudy
+R0342,Mediterranean & Red Sea,26.3,3.7,10.1,30,Rough seas
+R0343,Mediterranean & Red Sea,15.7,1.7,16.2,9,Clear
+R0344,Mediterranean & Red Sea,23.9,3.3,11.5,25,Rough seas
+R0345,Mediterranean & Red Sea,21.8,2.9,12.7,21,Partly cloudy
+R0346,Australasian Waters,23.5,3.5,11.4,25,Rough seas
+R0347,Australasian Waters,17.7,2.5,14.8,14,Clear
+R0348,Australasian Waters,19.1,2.7,13.9,17,Partly cloudy
+R0349,Australasian Waters,16.9,2.3,15.2,12,Clear
+R0350,Australasian Waters,24.4,3.7,10.9,27,Rough seas
+R0351,Indian Ocean,23.3,3.6,11.4,28,Rough seas
+R0352,Indian Ocean,19.1,2.8,13.8,20,Partly cloudy
+R0353,Indian Ocean,23.7,3.6,11.2,29,Rough seas
+R0354,Indian Ocean,22.6,3.4,11.8,27,Rough seas
+R0355,Indian Ocean,23.0,3.5,11.6,28,Rough seas
+R0356,Indian Ocean,21.2,3.2,12.6,24,Rough seas
+R0357,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0358,Indian Ocean,16.7,2.3,15.2,15,Clear
+R0359,Indian Ocean,20.1,3.0,13.3,22,Rough seas
+R0360,Indian Ocean,19.7,2.9,13.5,21,Partly cloudy
+R0361,Mediterranean & Red Sea,18.3,2.2,14.7,14,Partly cloudy
+R0362,Mediterranean & Red Sea,21.5,2.8,12.9,20,Partly cloudy
+R0363,Mediterranean & Red Sea,23.9,3.3,11.5,25,Rough seas
+R0364,Mediterranean & Red Sea,15.2,1.7,16.4,8,Clear
+R0365,Mediterranean & Red Sea,23.3,3.2,11.8,24,Rough seas
+R0366,Indian Ocean,24.2,3.7,10.9,30,Rough seas
+R0367,Indian Ocean,27.4,4.3,9.0,36,Rough seas
+R0368,Indian Ocean,20.8,3.1,12.9,23,Rough seas
+R0369,Indian Ocean,24.1,3.7,10.9,30,Rough seas
+R0370,Indian Ocean,28.1,4.5,8.6,38,Rough seas
+R0371,Indian Ocean,18.0,2.6,14.4,17,Partly cloudy
+R0372,Indian Ocean,14.0,1.8,16.7,9,Clear
+R0373,Indian Ocean,16.6,2.3,15.3,15,Clear
+R0374,Indian Ocean,20.0,3.0,13.3,22,Rough seas
+R0375,Indian Ocean,24.8,3.8,10.5,31,Rough seas
+R0376,Mediterranean & Red Sea,22.1,2.9,12.5,22,Partly cloudy
+R0377,Mediterranean & Red Sea,16.9,2.0,15.5,11,Partly cloudy
+R0378,Mediterranean & Red Sea,21.8,2.9,12.7,21,Partly cloudy
+R0379,Mediterranean & Red Sea,16.5,1.9,15.7,10,Partly cloudy
+R0380,Mediterranean & Red Sea,20.8,2.7,13.2,19,Partly cloudy
+R0381,Mediterranean & Red Sea,10.7,0.8,19.0,0,Clear
+R0382,Mediterranean & Red Sea,14.1,1.4,17.1,6,Clear
+R0383,Mediterranean & Red Sea,16.7,1.9,15.6,11,Partly cloudy
+R0384,Mediterranean & Red Sea,17.6,2.1,15.1,13,Partly cloudy
+R0385,Mediterranean & Red Sea,23.9,3.3,11.5,25,Rough seas
+R0386,Indian Ocean,23.7,3.6,11.2,29,Rough seas
+R0387,Indian Ocean,19.1,2.8,13.8,20,Partly cloudy
+R0388,Indian Ocean,14.4,1.9,16.5,10,Clear
+R0389,Indian Ocean,15.5,2.1,15.8,13,Clear
+R0390,Indian Ocean,17.6,2.5,14.7,17,Partly cloudy
+R0391,Indian Ocean,22.7,3.5,11.7,27,Rough seas
+R0392,Indian Ocean,15.4,2.1,15.9,12,Clear
+R0393,Indian Ocean,22.3,3.4,11.9,26,Rough seas
+R0394,Indian Ocean,25.0,3.9,10.4,32,Rough seas
+R0395,Indian Ocean,15.6,2.1,15.8,13,Clear
+R0396,Mediterranean & Red Sea,21.0,2.7,13.2,19,Partly cloudy
+R0397,Mediterranean & Red Sea,13.1,1.3,17.6,4,Clear
+R0398,Mediterranean & Red Sea,19.0,2.4,14.3,16,Partly cloudy
+R0399,Mediterranean & Red Sea,26.4,3.7,10.1,30,Rough seas
+R0400,Mediterranean & Red Sea,14.4,1.5,16.9,6,Clear
+R0401,Mediterranean & Red Sea,21.1,2.8,13.1,20,Partly cloudy
+R0402,Mediterranean & Red Sea,21.6,2.8,12.8,21,Partly cloudy
+R0403,Mediterranean & Red Sea,14.9,1.6,16.6,7,Clear
+R0404,Mediterranean & Red Sea,20.3,2.6,13.6,18,Partly cloudy
+R0405,Mediterranean & Red Sea,25.6,3.6,10.5,29,Rough seas
+R0406,Indian Ocean,15.4,2.1,15.9,12,Clear
+R0407,Indian Ocean,25.0,3.9,10.4,32,Rough seas
+R0408,Indian Ocean,25.8,4.0,10.0,33,Rough seas
+R0409,Indian Ocean,27.1,4.3,9.2,36,Rough seas
+R0410,Indian Ocean,20.5,3.0,13.0,22,Rough seas
+R0411,Indian Ocean,19.8,2.9,13.4,21,Partly cloudy
+R0412,Indian Ocean,14.8,2.0,16.2,11,Clear
+R0413,Indian Ocean,24.5,3.8,10.7,31,Rough seas
+R0414,Indian Ocean,23.7,3.6,11.2,29,Rough seas
+R0415,Indian Ocean,18.0,2.6,14.4,17,Partly cloudy
+R0416,Mediterranean & Red Sea,22.9,3.1,12.1,23,Rough seas
+R0417,Mediterranean & Red Sea,23.0,3.1,12.0,24,Rough seas
+R0418,Mediterranean & Red Sea,17.4,2.1,15.2,12,Partly cloudy
+R0419,Mediterranean & Red Sea,22.0,2.9,12.6,21,Partly cloudy
+R0420,Mediterranean & Red Sea,21.7,2.9,12.8,21,Partly cloudy
+R0421,Mediterranean & Red Sea,15.9,1.8,16.0,9,Clear
+R0422,Mediterranean & Red Sea,14.6,1.5,16.8,7,Clear
+R0423,Mediterranean & Red Sea,14.0,1.4,17.2,5,Clear
+R0424,Mediterranean & Red Sea,20.1,2.6,13.6,18,Partly cloudy
+R0425,Mediterranean & Red Sea,16.0,1.8,16.0,9,Clear
+R0426,Indian Ocean,15.6,2.1,15.8,13,Clear
+R0427,Indian Ocean,18.1,2.6,14.4,18,Partly cloudy
+R0428,Indian Ocean,23.3,3.6,11.4,28,Rough seas
+R0429,Indian Ocean,24.5,3.8,10.7,31,Rough seas
+R0430,Indian Ocean,27.8,4.4,8.8,37,Rough seas
+R0431,Mediterranean & Red Sea,14.0,1.4,17.1,5,Clear
+R0432,Mediterranean & Red Sea,15.0,1.6,16.6,7,Clear
+R0433,Mediterranean & Red Sea,22.4,3.0,12.3,22,Rough seas
+R0434,Mediterranean & Red Sea,22.8,3.1,12.1,23,Rough seas
+R0435,Mediterranean & Red Sea,16.8,1.9,15.5,11,Partly cloudy
+R0436,Indian Ocean,22.4,3.4,11.9,26,Rough seas
+R0437,Indian Ocean,16.2,2.2,15.5,14,Clear
+R0438,Indian Ocean,23.4,3.6,11.4,28,Rough seas
+R0439,Indian Ocean,21.1,3.2,12.7,24,Rough seas
+R0440,Indian Ocean,28.4,4.5,8.5,38,Rough seas
+R0441,Mediterranean & Red Sea,15.8,1.8,16.1,9,Clear
+R0442,Mediterranean & Red Sea,19.6,2.5,14.0,17,Partly cloudy
+R0443,Mediterranean & Red Sea,24.9,3.5,10.9,27,Rough seas
+R0444,Mediterranean & Red Sea,16.3,1.9,15.8,10,Partly cloudy
+R0445,Mediterranean & Red Sea,15.0,1.6,16.6,8,Clear
+R0446,Mediterranean & Red Sea,10.6,0.8,19.1,0,Clear
+R0447,Mediterranean & Red Sea,14.9,1.6,16.6,7,Clear
+R0448,Mediterranean & Red Sea,21.2,2.8,13.0,20,Partly cloudy
+R0449,Mediterranean & Red Sea,25.9,3.6,10.3,29,Rough seas
+R0450,Mediterranean & Red Sea,25.7,3.6,10.4,29,Rough seas
+R0451,Mediterranean & Red Sea,14.8,1.6,16.7,7,Clear
+R0452,Mediterranean & Red Sea,20.1,2.6,13.6,18,Partly cloudy
+R0453,Mediterranean & Red Sea,22.0,2.9,12.6,21,Partly cloudy
+R0454,Mediterranean & Red Sea,12.9,1.2,17.8,3,Clear
+R0455,Mediterranean & Red Sea,17.1,2.0,15.4,12,Partly cloudy
+R0456,Mediterranean & Red Sea,12.7,1.2,17.9,3,Clear
+R0457,Mediterranean & Red Sea,26.2,3.7,10.2,30,Rough seas
+R0458,Mediterranean & Red Sea,21.1,2.7,13.1,20,Partly cloudy
+R0459,Mediterranean & Red Sea,17.6,2.1,15.1,13,Partly cloudy
+R0460,Mediterranean & Red Sea,16.9,2.0,15.5,11,Partly cloudy
+R0461,Mediterranean & Red Sea,16.8,1.9,15.5,11,Partly cloudy
+R0462,Mediterranean & Red Sea,20.0,2.5,13.7,18,Partly cloudy
+R0463,Mediterranean & Red Sea,24.5,3.4,11.1,27,Rough seas
+R0464,Mediterranean & Red Sea,16.9,2.0,15.5,11,Partly cloudy
+R0465,Mediterranean & Red Sea,16.8,1.9,15.6,11,Partly cloudy
+R0466,Southern Africa Waters,23.5,3.5,13.3,23,Rough seas
+R0467,Southern Africa Waters,24.4,3.7,12.8,24,Rough seas
+R0468,Southern Africa Waters,26.1,4.0,11.8,28,Rough seas
+R0469,Southern Africa Waters,33.5,5.4,7.6,42,Stormy
+R0470,Southern Africa Waters,27.0,4.2,11.3,30,Rough seas
+R0471,Mediterranean & Red Sea,15.8,1.8,16.1,9,Clear
+R0472,Mediterranean & Red Sea,15.8,1.8,16.1,9,Clear
+R0473,Mediterranean & Red Sea,15.5,1.7,16.3,9,Clear
+R0474,Mediterranean & Red Sea,22.3,3.0,12.4,22,Rough seas
+R0475,Mediterranean & Red Sea,22.8,3.1,12.1,23,Rough seas
+R0476,Mediterranean & Red Sea,17.3,2.0,15.3,12,Partly cloudy
+R0477,Mediterranean & Red Sea,16.5,1.9,15.7,11,Partly cloudy
+R0478,Mediterranean & Red Sea,25.7,3.6,10.4,29,Rough seas
+R0479,Mediterranean & Red Sea,18.3,2.2,14.7,14,Partly cloudy
+R0480,Mediterranean & Red Sea,25.1,3.5,10.8,28,Rough seas
+R0481,Mediterranean & Red Sea,12.5,1.2,18.0,3,Clear
+R0482,Mediterranean & Red Sea,18.3,2.2,14.7,14,Partly cloudy
+R0483,Mediterranean & Red Sea,17.1,2.0,15.4,12,Partly cloudy
+R0484,Mediterranean & Red Sea,20.4,2.6,13.5,18,Partly cloudy
+R0485,Mediterranean & Red Sea,17.4,2.1,15.2,12,Partly cloudy
+R0486,North Atlantic,23.0,3.2,12.6,25,Rough seas
+R0487,North Atlantic,27.3,4.0,10.1,34,Rough seas
+R0488,North Atlantic,23.4,3.3,12.4,26,Rough seas
+R0489,North Atlantic,34.1,5.3,6.2,48,Stormy
+R0490,North Atlantic,34.5,5.4,6.0,49,Stormy
+R0491,North Atlantic,18.9,2.4,14.9,17,Clear
+R0492,North Atlantic,28.6,4.2,9.4,37,Rough seas
+R0493,North Atlantic,33.8,5.2,6.4,47,Stormy
+R0494,North Atlantic,32.9,5.1,6.9,45,Stormy
+R0495,North Atlantic,21.6,3.0,13.4,23,Rough seas
+R0496,North Atlantic,30.5,4.6,8.3,40,Stormy
+R0497,North Atlantic,33.8,5.2,6.4,47,Stormy
+R0498,North Atlantic,24.1,3.4,12.0,28,Rough seas
+R0499,North Atlantic,30.0,4.5,8.6,39,Rough seas
+R0500,North Atlantic,35.5,5.5,5.4,50,Stormy
+R0501,North Atlantic,30.1,4.5,8.5,40,Stormy
+R0502,North Atlantic,25.8,3.7,11.0,31,Rough seas
+R0503,North Atlantic,27.2,4.0,10.2,34,Rough seas
+R0504,North Atlantic,32.7,5.0,7.1,45,Stormy
+R0505,North Atlantic,33.6,5.2,6.5,47,Stormy
+R0506,North Atlantic,28.7,4.3,9.3,37,Rough seas
+R0507,North Atlantic,27.2,4.0,10.2,34,Rough seas
+R0508,North Atlantic,30.5,4.6,8.3,41,Stormy
+R0509,North Atlantic,31.3,4.8,7.8,42,Stormy
+R0510,North Atlantic,32.8,5.0,7.0,45,Stormy
+R0511,North Atlantic,18.2,2.3,15.3,16,Clear
+R0512,North Atlantic,34.3,5.3,6.1,48,Stormy
+R0513,North Atlantic,34.1,5.3,6.3,48,Stormy
+R0514,North Atlantic,23.6,3.3,12.2,27,Rough seas
+R0515,North Atlantic,35.4,5.5,5.5,50,Stormy
+R0516,North Atlantic,26.0,3.8,10.9,31,Rough seas
+R0517,North Atlantic,21.0,2.8,13.7,21,Clear
+R0518,North Atlantic,24.4,3.5,11.8,28,Rough seas
+R0519,North Atlantic,30.7,4.7,8.2,41,Stormy
+R0520,North Atlantic,26.0,3.8,10.9,31,Rough seas
+R0521,North Atlantic,23.1,3.2,12.5,26,Rough seas
+R0522,North Atlantic,24.7,3.5,11.6,29,Rough seas
+R0523,North Atlantic,29.1,4.3,9.1,38,Rough seas
+R0524,North Atlantic,23.6,3.3,12.2,27,Rough seas
+R0525,North Atlantic,22.4,3.1,12.9,24,Rough seas
+R0526,Pacific Ocean,21.2,3.1,13.5,20,Rough seas
+R0527,Pacific Ocean,23.4,3.6,12.2,24,Rough seas
+R0528,Pacific Ocean,22.9,3.5,12.5,23,Rough seas
+R0529,Pacific Ocean,29.0,4.6,9.0,36,Rough seas
+R0530,Pacific Ocean,22.7,3.4,12.6,23,Rough seas
+R0531,Southern Africa Waters,26.9,4.1,11.3,29,Rough seas
+R0532,Southern Africa Waters,32.7,5.2,8.1,41,Stormy
+R0533,Southern Africa Waters,31.3,5.0,8.8,38,Rough seas
+R0534,Southern Africa Waters,32.3,5.1,8.3,40,Stormy
+R0535,Southern Africa Waters,27.1,4.2,11.2,30,Rough seas
+R0536,Southern Africa Waters,27.8,4.3,10.9,31,Rough seas
+R0537,Southern Africa Waters,21.4,3.1,14.5,18,Rough seas
+R0538,Southern Africa Waters,30.3,4.8,9.4,36,Rough seas
+R0539,Southern Africa Waters,21.2,3.1,14.6,18,Rough seas
+R0540,Southern Africa Waters,28.1,4.4,10.7,32,Rough seas
+R0541,North Atlantic,19.9,2.6,14.3,19,Clear
+R0542,North Atlantic,33.1,5.1,6.8,46,Stormy
+R0543,North Atlantic,32.2,4.9,7.3,44,Stormy
+R0544,North Atlantic,23.9,3.4,12.1,27,Rough seas
+R0545,North Atlantic,33.7,5.2,6.5,47,Stormy
+R0546,North Atlantic,27.5,4.1,10.0,35,Rough seas
+R0547,North Atlantic,28.0,4.1,9.7,36,Rough seas
+R0548,North Atlantic,27.4,4.0,10.1,34,Rough seas
+R0549,North Atlantic,22.3,3.1,13.0,24,Rough seas
+R0550,North Atlantic,34.1,5.3,6.2,48,Stormy
+R0551,South Atlantic,22.7,3.5,12.3,24,Rough seas
+R0552,South Atlantic,14.9,2.0,16.8,8,Clear
+R0553,South Atlantic,22.3,3.4,12.5,23,Rough seas
+R0554,South Atlantic,16.8,2.4,15.7,12,Clear
+R0555,South Atlantic,17.0,2.4,15.6,13,Clear
+R0556,North Atlantic,22.8,3.2,12.7,25,Rough seas
+R0557,North Atlantic,23.8,3.4,12.1,27,Rough seas
+R0558,North Atlantic,20.4,2.7,14.0,20,Clear
+R0559,North Atlantic,25.1,3.6,11.4,30,Rough seas
+R0560,North Atlantic,26.0,3.8,10.9,31,Rough seas
+R0561,Southern Africa Waters,31.3,5.0,8.8,38,Rough seas
+R0562,Southern Africa Waters,31.2,4.9,8.9,38,Rough seas
+R0563,Southern Africa Waters,29.1,4.5,10.1,34,Rough seas
+R0564,Southern Africa Waters,30.9,4.9,9.0,37,Rough seas
+R0565,Southern Africa Waters,33.7,5.4,7.5,43,Stormy
+R0566,Southern Africa Waters,21.7,3.2,14.3,19,Rough seas
+R0567,Southern Africa Waters,34.7,5.6,6.9,45,Stormy
+R0568,Southern Africa Waters,22.0,3.2,14.2,19,Rough seas
+R0569,Southern Africa Waters,25.0,3.8,12.4,25,Rough seas
+R0570,Southern Africa Waters,23.6,3.5,13.2,23,Rough seas
+R0571,Indian Ocean,20.3,3.0,13.1,22,Rough seas
+R0572,Indian Ocean,23.9,3.7,11.1,29,Rough seas
+R0573,Indian Ocean,18.2,2.6,14.3,18,Partly cloudy
+R0574,Indian Ocean,20.1,3.0,13.2,22,Rough seas
+R0575,Indian Ocean,20.3,3.0,13.1,22,Rough seas
+R0576,Southern Africa Waters,23.2,3.5,13.4,22,Rough seas
+R0577,Southern Africa Waters,26.4,4.1,11.6,28,Rough seas
+R0578,Southern Africa Waters,24.2,3.6,12.9,24,Rough seas
+R0579,Southern Africa Waters,30.1,4.7,9.5,36,Rough seas
+R0580,Southern Africa Waters,27.1,4.2,11.2,30,Rough seas
+R0581,Indian Ocean,20.2,3.0,13.2,22,Rough seas
+R0582,Indian Ocean,14.4,1.9,16.5,10,Clear
+R0583,Indian Ocean,18.2,2.6,14.3,18,Partly cloudy
+R0584,Indian Ocean,15.9,2.2,15.7,13,Clear
+R0585,Indian Ocean,20.2,3.0,13.2,22,Rough seas
+R0586,Mediterranean & Red Sea,18.4,2.2,14.6,14,Partly cloudy
+R0587,Mediterranean & Red Sea,14.4,1.5,16.9,6,Clear
+R0588,Mediterranean & Red Sea,17.7,2.1,15.0,13,Partly cloudy
+R0589,Mediterranean & Red Sea,19.6,2.5,13.9,17,Partly cloudy
+R0590,Mediterranean & Red Sea,27.0,3.8,9.7,31,Rough seas
+R0591,Mediterranean & Red Sea,16.3,1.9,15.8,10,Partly cloudy
+R0592,Mediterranean & Red Sea,20.8,2.7,13.2,19,Partly cloudy
+R0593,Mediterranean & Red Sea,17.0,2.0,15.4,11,Partly cloudy
+R0594,Mediterranean & Red Sea,21.7,2.9,12.7,21,Partly cloudy
+R0595,Mediterranean & Red Sea,20.3,2.6,13.6,18,Partly cloudy
+R0596,Australasian Waters,20.6,3.0,13.1,20,Rough seas
+R0597,Australasian Waters,16.6,2.2,15.4,12,Clear
+R0598,Australasian Waters,19.6,2.8,13.7,18,Partly cloudy
+R0599,Australasian Waters,19.1,2.7,13.9,17,Partly cloudy
+R0600,Australasian Waters,23.7,3.6,11.3,26,Rough seas
+R0601,Australasian Waters,16.7,2.3,15.3,12,Clear
+R0602,Australasian Waters,28.5,4.5,8.6,35,Rough seas
+R0603,Australasian Waters,21.2,3.1,12.7,21,Rough seas
+R0604,Australasian Waters,19.9,2.9,13.5,18,Partly cloudy
+R0605,Australasian Waters,28.5,4.5,8.5,36,Rough seas
+R0606,Indian Ocean,16.3,2.3,15.4,14,Clear
+R0607,Indian Ocean,21.4,3.2,12.5,24,Rough seas
+R0608,Indian Ocean,19.5,2.9,13.6,20,Partly cloudy
+R0609,Indian Ocean,22.2,3.4,12.0,26,Rough seas
+R0610,Indian Ocean,21.1,3.2,12.6,24,Rough seas
+R0611,Australasian Waters,18.1,2.5,14.5,15,Clear
+R0612,Australasian Waters,28.0,4.4,8.8,35,Rough seas
+R0613,Australasian Waters,21.9,3.2,12.3,22,Rough seas
+R0614,Australasian Waters,16.5,2.2,15.4,12,Clear
+R0615,Australasian Waters,25.8,4.0,10.1,30,Rough seas
+R0616,Australasian Waters,16.5,2.2,15.4,12,Clear
+R0617,Australasian Waters,27.7,4.3,9.1,34,Rough seas
+R0618,Australasian Waters,16.7,2.3,15.3,12,Clear
+R0619,Australasian Waters,24.8,3.8,10.7,28,Rough seas
+R0620,Australasian Waters,28.9,4.5,8.3,36,Rough seas
+R0621,Australasian Waters,26.2,4.0,9.9,31,Rough seas
+R0622,Australasian Waters,17.1,2.4,15.1,13,Clear
+R0623,Australasian Waters,26.7,4.1,9.6,32,Rough seas
+R0624,Australasian Waters,22.9,3.4,11.7,24,Rough seas
+R0625,Australasian Waters,16.7,2.3,15.3,12,Clear
+R0626,Australasian Waters,15.7,2.1,15.9,10,Clear
+R0627,Australasian Waters,27.8,4.3,8.9,34,Rough seas
+R0628,Australasian Waters,21.0,3.1,12.9,20,Rough seas
+R0629,Australasian Waters,19.8,2.8,13.6,18,Partly cloudy
+R0630,Australasian Waters,22.1,3.3,12.2,23,Rough seas
+R0631,Australasian Waters,16.3,2.2,15.6,11,Clear
+R0632,Australasian Waters,18.5,2.6,14.3,16,Clear
+R0633,Australasian Waters,15.4,2.0,16.1,9,Clear
+R0634,Australasian Waters,29.4,4.6,8.1,37,Rough seas
+R0635,Australasian Waters,20.9,3.1,12.9,20,Rough seas
+R0636,East Asian Seas,16.5,2.2,14.0,19,Clear
+R0637,East Asian Seas,19.4,2.7,12.3,24,Clear
+R0638,East Asian Seas,29.6,4.6,6.5,45,Stormy
+R0639,East Asian Seas,26.5,4.0,8.3,39,Rough seas
+R0640,East Asian Seas,30.3,4.7,6.1,46,Stormy
+R0641,North Atlantic,23.6,3.3,12.2,27,Rough seas
+R0642,North Atlantic,21.7,3.0,13.3,23,Rough seas
+R0643,North Atlantic,26.1,3.8,10.8,32,Rough seas
+R0644,North Atlantic,27.2,4.0,10.1,34,Rough seas
+R0645,North Atlantic,22.9,3.2,12.7,25,Rough seas
+R0646,North Atlantic,22.1,3.0,13.1,24,Rough seas
+R0647,North Atlantic,27.2,4.0,10.2,34,Rough seas
+R0648,North Atlantic,21.6,3.0,13.4,23,Rough seas
+R0649,North Atlantic,29.3,4.4,9.0,38,Rough seas
+R0650,North Atlantic,22.2,3.1,13.0,24,Rough seas
