@@ -65,3 +65,17 @@ Customers never see our cost or profit. Prices are always recalculated on the se
 
 ## 8. Tests
 `python tests/test_flow.py` runs the whole flow (sign-up, OTP, compare, quote, approve, PDF, tracking, margins, admins) with e-mail captured in memory.
+
+## Tideline Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin.png)
+
+### Quotation Page
+![Quotation Page](screenshots/quote.png)
+
+### Route Comparison
+![Route Comparison](screenshots/routes.png)
