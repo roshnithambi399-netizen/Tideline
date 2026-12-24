@@ -26,7 +26,7 @@ Open http://localhost:5173
 |---|---|
 | `JWT_SECRET` | Any long random text |
 | `ADMIN_INITIAL_PASSWORD` | Password of the main admin (`MAIN_ADMIN_EMAIL`, default tideline.ai@gmail.com). Only used the first time the database is created |
-| E-mail | **Needed for OTP.** Easiest: Gmail SMTP. Turn on 2-step verification on the sender account, create an *App password* and put it in `SMTP_PASSWORD`. Or use Brevo / Resend (`EMAIL_PROVIDER=brevo` or `resend` + API key) |
+| E-mail | **Needed for OTP.** Easiest: Gmail SMTP. Turn on 2-step verification on the sender account, create an *App password* and put it in `SMTP_PASSWORD`. 
 | `GEMINI_API_KEY` | Free key from https://aistudio.google.com/apikey - powers the chatbot and the natural-language quote builder. Without it the chat says it needs a key, and the quote builder falls back to a simple pattern reader |
 
 If e-mail is not set up the app refuses to send codes and says so. It never shows a code on screen.
@@ -54,7 +54,7 @@ Customers never see our cost or profit. Prices are always recalculated on the se
 * Route score = Transit 40% + Distance 25% + Stops 35% (0-100). `python validate_data.py` checks that all files line up.
 
 ## 6. Honest limits
-* Sea lanes are **estimated** from a waypoint graph (Suez, Malacca, Cape, Panama...). The `distance_nm` values in `routes.csv` are teaching data and do not match real geography, so a drawn lane's length differs from them. Routes that share a lane are drawn identically and the app says so.
+* Sea lanes are **estimated** from a graph (Suez, Malacca, Cape, Panama...). The `distance_nm` values in `routes.csv` are teaching data and do not match real geography, so a drawn lane's length differs from them. Routes that share a lane are drawn identically and the app says so.
 * Port congestion is a repeatable **estimate**, not live data. Weather comes from `weather.csv`.
 * CO2 = distance x 0.045 kg per container-km + 0.02 t per stop (editable in `quotation_service.py`).
 * Document "upload" only records that the customer has the document. It is not a legal compliance check.
